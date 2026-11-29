@@ -1442,6 +1442,11 @@
      "date": "2026-11-13",
      "q": "Q12",
      "result": "pending"
+    },
+    {
+     "date": "2026-11-29",
+     "q": "Q21",
+     "result": "pending"
     }
    ]
   },
@@ -2350,7 +2355,13 @@
    ],
    "fact": "Early Aug 2026 (SCC blog 4 Aug): SC (Sanjay Karol, N. Kotiswar Singh JJ) — IPC 498-A (= BNS 85) applies to a man in a live-in relationship in the nature of marriage (intent to marry intrinsic), consenting adults only; extended reading limited to 498-A; Arnesh Kumar (2014) arrest safeguards apply strictly",
    "sources": "SCC Online blog 4 Aug & 9 Sep 2026 (2026 SCC OnLine SC 1470)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-11-29",
+     "q": "Q15",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261113-2",
@@ -2369,7 +2380,13 @@
    ],
    "fact": "5 Aug 2026: RBI MPC (Governor Sanjay Malhotra) kept repo at 5.25%, neutral stance; FY27 GDP projection raised to 6.7%. MPC: 6 members (3 RBI incl. Governor, 3 Centre-appointed), Governor casting vote; RBI Act s. 45ZB; target 4% CPI ±2%",
    "sources": "SCC Online blog 10 Aug 2026; IIFL 5 Aug 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-11-29",
+     "q": "Q16",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261113-3",
@@ -2435,7 +2452,13 @@
    ],
    "fact": "4 Nov 2026: SC (P. S. Narasimha, Alok Aradhe JJ), Mangala Bhimrao Ingle (2026 INSC 1193) — Sarpanch disqualified under s. 14(1)(j-1) MVP Act for >2 children; Court said such laws have lost relevance and referred the precedent upholding them to a larger bench (validity not challenged). Hook Art 243F (State law disqualifications); Javed (2003) leading earlier ruling",
    "sources": "Verdictum weekly overview 2–6 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-11-29",
+     "q": "Q17",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261113-6",
@@ -2453,7 +2476,13 @@
    ],
    "fact": "21st G20 leaders' summit at Trump National Doral, Miami, 14–15 Dec 2026 (US presidency); South Africa not invited (Trump, 27 Nov 2025); Poland invited guest; Modi expected. G20 from 1999, leaders' summits from 2008; AU permanent member since New Delhi 2023",
    "sources": "Wikipedia '2026 G20 Miami summit'; Business Today 23 Sep 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-11-29",
+     "q": "Q18",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "static-preamble-42",
@@ -2495,7 +2524,13 @@
    ],
    "fact": "18 Sep 2026: SC (J. B. Pardiwala, K. Vinod Chandran JJ), M/s Balaji Formalin Pvt Ltd v. UoI, 2026 INSC 1009 — Rules 18A and 18B of the Maharashtra Poisons Rules 1972 (methanol denaturation) struck down as violating Arts 14 and 19(1)(g); fail proportionality",
    "sources": "Verdictum weekly overview 14–18 Sep 2026 (21 Sep 2026)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-11-29",
+     "q": "Q19",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261114-2",
@@ -5031,6 +5066,159 @@
     }
    ],
    "logged": "2026-11-28"
+  },
+  {
+   "id": "ca-20261129-1",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Art 14",
+    "Art 21",
+    "Art 72",
+    "Art 161",
+    "CrPC 432",
+    "BNSS 473",
+    "CrPC 433A",
+    "BNSS 475",
+    "Person: Anand Mohan",
+    "Event: Remission"
+   ],
+   "fact": "26 Nov 2026: Dipankar Datta & Sheel Nagu JJ, plea of Umadevi Krishnaiah (widow of IAS officer G. Krishnaiah, killed 5 Dec 1994). April 2023 Bihar Prison Manual amendment deleting 'murder of a public servant on duty' from remission exclusions quashed as manifestly arbitrary (Art 14); Anand Mohan's premature release set aside, surrender within a month. Identifiable victims must get an opportunity to be heard before premature release (read into Prison Manual); no veto. Art 21 covers victim's dignity/freedom from fear.",
+   "sources": "Deccan Herald (27 Nov 2026); ThePrint (27 Nov 2026); LiveLaw headline 27 Nov 2026",
+   "logged": "2026-11-29",
+   "tests": []
+  },
+  {
+   "id": "ca-20261129-2",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Art 227 is supervisory, not appellate — trust-land sale sanction restored (Destini RealPro v. Makhecha, 2026 INSC 1278, 26 Nov 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Art 227",
+    "Art 226",
+    "Case: Destini RealPro v. Aniruddh Nikhil Makhecha",
+    "Case: L. Chandra Kumar v. Union of India",
+    "Act: Maharashtra Public Trusts Act 1950"
+   ],
+   "fact": "26 Nov 2026: P. S. Narasimha & Alok Aradhe JJ set aside two Bombay HC judgments that quashed the Charity Commissioner's reasoned s. 36(1)(a) MPT Act sanctions to sell Thane trust land; HC 'virtually acted like an Appellate Court' — under Art 227 cannot reappreciate evidence; s. 36(2) proviso: revocation after conveyance only for fraud. Art 227(4) excludes armed-forces tribunals; Arts 226/227 review is basic structure (L. Chandra Kumar 1997).",
+   "sources": "LawTrend (27 Nov 2026); LawChakra; LiveLaw round-up 27 Nov 2026",
+   "logged": "2026-11-29",
+   "tests": []
+  },
+  {
+   "id": "ca-20261129-3",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Constitution (131st Amendment) Bill 2026 (LS to 850 + women's quota via delimitation) fails special majority in Lok Sabha (Apr 2026); revised bill to special sitting from 30 Nov",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 368",
+    "Art 108",
+    "Art 81",
+    "Art 82",
+    "Art 334A",
+    "Act: Constitution (131st Amendment) Bill 2026",
+    "Event: Special session of Parliament"
+   ],
+   "fact": "April 2026 special session: 131st Amendment Bill (Lok Sabha up to 850 seats, delimitation-linked women's reservation) failed to secure the Art 368(2) special majority in the Lok Sabha; Centre withdrew the Delimitation Bill 2026. Revised version cleared by Cabinet 27 Nov 2026, special sitting from 30 Nov. Static: no joint sitting (Art 108) for amendments; change in States' representation in Parliament also needs ratification by half the State legislatures (Art 368(2) proviso).",
+   "sources": "LiveLaw; Bar & Bench; SCC Online blog (18 Apr 2026); The News Minute (Nov 2026)",
+   "logged": "2026-11-29",
+   "tests": []
+  },
+  {
+   "id": "ca-20261129-4",
+   "kind": "brief",
+   "category": "economy/trade",
+   "label": "India–EU FTA to be signed 16 Dec 2026 in Brussels during PM Modi's visit (EU envoy Jean-Eric Paquet, 27 Nov 2026)",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Treaty: India–EU FTA",
+    "Body: European Union",
+    "Person: Jean-Eric Paquet",
+    "Event: Modi visit to Brussels"
+   ],
+   "fact": "27 Nov 2026 (ANI): EU Ambassador Jean-Eric Paquet — FTA ready, signing 16 Dec 2026 in Brussels during PM Modi's visit; entry into force hoped H1 2027 after European Parliament approval; Indian wine tariff 150% → 75%; goods trade ~€118 bn (2025); Investment Protection Agreement still pending. Static: talks relaunched June 2022 (suspended 2013); EU 27 members.",
+   "sources": "Vinetur (28 Nov 2026, ANI interview); Asianet Newsable",
+   "logged": "2026-11-29",
+   "tests": []
+  },
+  {
+   "id": "ca-20261129-5",
+   "kind": "brief",
+   "category": "international/appointments",
+   "label": "Pablo Hernández de Cos recommended as next ECB President by euro-area leaders (26 Nov 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Pablo Hernández de Cos",
+    "Body: European Central Bank",
+    "Person: Christine Lagarde"
+   ],
+   "fact": "26 Nov 2026: euro-area leaders agreed to recommend Pablo Hernández de Cos (ex-Governor, Banco de España) as ECB President. Static: ECB HQ Frankfurt; President appointed by European Council for a non-renewable 8-year term; incumbent Christine Lagarde.",
+   "sources": "BankExamsToday one-liners 28 Nov 2026 (single source for the recommendation); SwissInfo (candidacy)",
+   "logged": "2026-11-29",
+   "tests": []
+  },
+  {
+   "id": "ca-20261129-6",
+   "kind": "brief",
+   "category": "awards/books",
+   "label": "Sam Dalrymple wins Kamaladevi Chattopadhyay NIF Book Prize 2026 for 'Shattered Lands' (announced 27 Nov 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Sam Dalrymple",
+    "Body: New India Foundation",
+    "Event: Kamaladevi Chattopadhyay NIF Book Prize"
+   ],
+   "fact": "27 Nov 2026: Sam Dalrymple won the 2026 Kamaladevi Chattopadhyay NIF Book Prize for 'Shattered Lands' (on the partitions that remade Asia); to be presented at the Bangalore Literature Festival on 12 Dec. Prize by New India Foundation for non-fiction on modern/contemporary India.",
+   "sources": "BankExamsToday 28 Nov 2026 (winner); Deccan Chronicle and Outlook (shortlist)",
+   "logged": "2026-11-29",
+   "tests": []
+  },
+  {
+   "id": "static-dpsp-amendments",
+   "kind": "static",
+   "category": "polity",
+   "label": "DPSP amendment map — 42nd: 39(f), 39A, 43A, 48A; 44th: 38(2); 86th: Art 45; 97th: 43B",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 39A",
+    "Art 43A",
+    "Art 43B",
+    "Art 48A",
+    "Art 38",
+    "Art 45",
+    "Act: 42nd Amendment",
+    "Act: 97th Amendment"
+   ],
+   "fact": "42nd Am. 1976 added 39(f), 39A, 43A, 48A; 44th Am. 1978 added 38(2); 86th Am. 2002 substituted Art 45; 97th Am. 2011 added 43B (co-operative societies).",
+   "sources": "Constitution of India (text)",
+   "logged": "2026-11-29",
+   "tests": [
+    {
+     "date": "2026-11-29",
+     "q": "Q20",
+     "result": "pending"
+    }
+   ]
   }
  ]
 }

@@ -1,5 +1,34 @@
 # Readiness report
 
+## Sunday refresh — 2026-11-29 (no new graded data since 12 Nov)
+
+**CLAT readiness: Not ready** (Legal and Quant: insufficient data). The indicative figure is ≈ 79%; the last CLAT-pattern surprise you sent back scored 62.5%. **7 days to go.**
+**AILET readiness: Strong (provisional)** — projected 78% on 12 Nov data, with Reasoning coverage only 4/7 and no AILET surprise test ever returned. **14 days to go.**
+
+Seventeen sets in a row (12–28 Nov) are unanswered, including two CLAT surprise tests (24 and 28 Nov) and the AILET surprise (21 Nov). Every figure is still the 12 Nov one.
+That is not a verdict on your ability; it means the model has nothing new to measure. The gaps are unchanged:
+- LEG-CRIM and LEG-CONST: 0 graded attempts (CLAT Legal coverage 2/5).
+- LEG-TORT: only 3 attempts. Quant coverage 0/2.
+- LR-ANA 56% on 9 questions — the weakest graded AILET reasoning topic.
+
+| Exam | Date | Days left | Level | Change since 22 Nov |
+|---|---|---|---|---|
+| CLAT 2027 | 6 Dec 2026 | 7 | Not ready (Legal 2/5 & Quant 0/2 coverage) | none — no data |
+| AILET 2027 | 13 Dec 2026 | 14 | Strong (provisional; Reasoning coverage 4/7) | none — no data |
+| CUET PG LLB | Mar 2027 | ~93 | Not ready (Aptitude insufficient data; Reasoning Amber) | none |
+| NLSAT-LLB | 25 Apr 2027 | 147 | Not ready (Part B untested) | none; Sunday writing tasks begin 20 Dec (6 and 13 Dec are exam days) |
+
+Cut-off comparison: `research/cutoffs.md` still lacks sourced figures, so bands remain provisional.
+
+**Weekly reading check.** No drills since 11 Nov. Last 115 wpm (374 words), best 175 wpm (10 Nov). Level stays **1 (180 wpm)**; technique stays week 4, **chunking**, until a drill comes back.
+
+**This week's action list**
+1. **Sit one full-length CLAT mock (120 min) before Wednesday** and send the five section scores. With 7 days left it is the single most useful number.
+2. **Send today's 21 answers** (or just Q7–12: puzzle + private defence). Those six questions alone would give LEG-CRIM its first real reading.
+3. **Exam logistics now, not Saturday:** CLAT admit card printed, centre route checked, original photo ID in the bag; gate closes 2:15 PM on 6 Dec.
+
+---
+
 ## Sunday refresh — 2026-11-22 (no new graded data since 12 Nov)
 
 **CLAT readiness: Not ready** (Legal and Quant: insufficient data). The indicative figure is ≈ 79%; the last CLAT-pattern surprise scored 62.5%. **14 days to go.**
