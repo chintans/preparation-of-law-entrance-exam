@@ -1,6 +1,6 @@
 # Exam calendar
 
-Last verified: **2026-11-29** (web search; official sites to be re-checked each Monday)
+Last verified: **2026-11-30** (web search; official sites to be re-checked each Monday)
 
 Status key: **Confirmed** = stated in official notice or consistently reported from it · **Announced** =
 exam date published, other dates pending · **Tentative** = expected from past cycles.
@@ -24,9 +24,9 @@ exam date published, other dates pending · **Tentative** = expected from past c
 | NLSAT-LLB 2027 | Offers | end May 2027 | Reported | Careers360 |
 | LSAT India | — | Discontinued after May 2024 | Confirmed | LSAC notice (via AglaSem) |
 
-## Days to exam (as of 2026-11-29)
+## Days to exam (as of 2026-11-30)
 
-CLAT 7 · AILET 14 · CUET PG ~93 (to 2 Mar) · NLSAT 147
+CLAT 6 · AILET 13 · CUET PG ~92 (to 2 Mar) · NLSAT 146
 
 ## Change log
 
@@ -71,3 +71,4 @@ CLAT 7 · AILET 14 · CUET PG ~93 (to 2 Mar) · NLSAT 147
 - 2026-11-27 (Day 39 run) — CLAT within 21 days. Careers360, Deccan Herald, Bar & Bench, LiveLaw, FPJ CLAT 2027 pages: exam Sun 6 Dec 2026, 2–4 PM, unchanged; CLAT (21 Nov) and AILET (24 Nov) admit cards already out. No CUET PG or NLSAT news. No date changes.
 - 2026-11-28 (Day 40 run) — CLAT within 21 days. Careers360, Deccan Herald, Bar & Bench, LiveLaw CLAT 2027 pages: exam Sun 6 Dec 2026, 2–4 PM, unchanged; no new AILET (13 Dec), CUET PG or NLSAT notice seen. No date changes.
 - 2026-11-29 (Day 41 run, Sunday) — CLAT and AILET within 21 days. Careers360, Deccan Herald, Bar & Bench, LiveLaw CLAT 2027 pages: Sun 6 Dec 2026, 2–4 PM, unchanged; Bar & Bench, LiveLaw, Careers360 AILET pages: Sun 13 Dec 2026 unchanged. A Careers360 headline mentions an AILET application extension to 13 Nov (earlier logged as no extension) — moot, registration closed. No CUET PG or NLSAT notice. No date changes.
+- 2026-11-30 (Day 42 run, Monday) — CLAT and AILET within 21 days. Careers360, Deccan Herald, Bar & Bench, LiveLaw CLAT 2027 pages: Sun 6 Dec 2026, 2–4 PM, unchanged; Bar & Bench, LiveLaw, Careers360, Deccan Herald AILET pages: Sun 13 Dec 2026 unchanged. Careers360 CUET PG 2027 (upd. 26 Oct): registration still 'expected December 2026', not open. No date changes.
