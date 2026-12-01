@@ -1447,6 +1447,11 @@
      "date": "2026-11-29",
      "q": "Q21",
      "result": "pending"
+    },
+    {
+     "date": "2026-12-01",
+     "q": "Q17",
+     "result": "pending"
     }
    ]
   },
@@ -2620,7 +2625,13 @@
    ],
    "fact": "4 Nov 2026: 7-judge SC bench (CJI Surya Kant, Bhatti, Bagchi, Anjaria, Palli, V. Mohana, Viswanathan JJ), Arjun Flour Mills v. State of Odisha, 2026 INSC 1192 — reference on surcharge on sales tax closed as infructuous: MADA v SAIL (2024, 9 judges) held royalty not a tax, overruling India Cement (1990) to that extent; S. Kodar v State of Kerala (1974) holds the field; Entry 54 List II substituted by 101st Am. 2016",
    "sources": "Verdictum weekly overview 2–6 Nov 2026 (10 Nov 2026)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-01",
+     "q": "Q15",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261114-6",
@@ -2714,7 +2725,13 @@
    ],
    "fact": "Mid-Oct 2026 (week of 12-16 Oct; SCC report 23 Oct): SC (J. B. Pardiwala, K. Vinod Chandran JJ), 2026 SCC OnLine SC 2205 — right to access and use the internet is a fundamental right under Art 21 r/w 19(1)(a); children too; target harmful material, not access; national hash & URL database, time-bound reporting, intermediary accountability; compliance affidavit, next hearing 10 Dec 2026",
    "sources": "SCC Online October 2026 roundup (4 Nov 2026); Verdictum weekly overview 12-16 Oct 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-01",
+     "q": "Q14",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261115-2",
@@ -5392,6 +5409,176 @@
     {
      "date": "2026-11-30",
      "q": "Q17",
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261201-1",
+   "logged": "2026-12-01",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Shaheen Malik v Union of India",
+    "Case: Laxmi v Union of India (2013)",
+    "Act: Poisons Act 1919",
+    "BNS 124",
+    "IPC 326A",
+    "IPC 326B",
+    "Act: Criminal Law (Amendment) Act 2013",
+    "Person: Surya Kant"
+   ],
+   "fact": "Order 23 Nov 2026 (reported 28–30 Nov), W.P.(C) 1112/2025, CJI Surya Kant, Bagchi, V. Mohana JJ: Union/States to consider complete ban on retail (incl. online, door-delivery) sale of acid by private persons; medical sale only via govt-hospital pharmacies with CMO/Civil Surgeon approval; buyer form with photo ID and purpose; vicarious buyer liability for misuse, possible attachment of property; Laxmi (18 Jul 2013) directions and Poisons Act 1919 rules to be strictly enforced meanwhile; Centre affidavit in 2 weeks, next hearing 14 Dec.",
+   "sources": "LiveLaw 30 Nov 2026 (…-560589); Deccan Herald 28 Nov 2026 (…-4234227)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261201-2",
+   "logged": "2026-12-01",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "SC declines plea to lower minimum age for contesting LS/Assembly polls (28 Nov 2026) — withdrawn, no ruling on merits",
+   "topics": [
+    "LEG-NEW",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 84",
+    "Art 173",
+    "Art 326",
+    "Amendment: 61st"
+   ],
+   "fact": "28 Nov 2026: SC refused to entertain a plea to reduce the minimum age (25) for contesting Lok Sabha and Assembly elections; petition withdrawn; matter for Parliament. Art 84(b): 25 LS / 30 RS; Art 173(b): 25 Assembly / 30 Council; voting age 18 under Art 326 by 61st Am. 1988.",
+   "sources": "ETV Bharat 28 Nov 2026; The Federal; BankExamsToday 29–30 Nov",
+   "tests": []
+  },
+  {
+   "id": "ca-20261201-3",
+   "logged": "2026-12-01",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Lok Sabha passes motion for leave to introduce Constitution (132nd Amendment) Bill + Delimitation (Second) + UT Laws (Second) Bills; 14 hours for debate (30 Nov 2026)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 368",
+    "Art 81",
+    "Art 82",
+    "Art 330A",
+    "Art 108",
+    "Amendment: 132nd Bill"
+   ],
+   "fact": "30 Nov 2026: Lok Sabha passed the motion to introduce the Constitution (132nd Amendment) Bill 2026, the Delimitation Second Bill 2026 and the UT Laws Amendment Second Bill 2026; Speaker allotted 14 hours (extendable). Amendment Bills: either House, no prior Presidential recommendation, Art 368(2) special majority in each House, no joint sitting.",
+   "sources": "LiveLaw Breaking News Alerts 30 Nov 2026 (…-560501)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261201-4",
+   "logged": "2026-12-01",
+   "kind": "brief",
+   "category": "economy",
+   "label": "FPIs invest record ₹1.54 lakh cr in Indian equities in Nov 2026 (2–27 Nov, NSDL); previous record ₹60,358 cr (Nov 2020)",
+   "topics": [
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Body: SEBI",
+    "Body: NSDL",
+    "Act: SEBI (FPI) Regulations 2019"
+   ],
+   "fact": "NSDL data: net FPI equity inflow ₹1.54 lakh cr, 2–27 Nov 2026 — highest monthly ever (prev ₹60,358 cr, Nov 2020); outflows ₹35,861 cr Sept, ₹34,843 cr Oct. 10%+ stake in a listed company = FDI.",
+   "sources": "Deccan Herald (…-4235203); Millennium Post; cracktarget 30 Nov 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261201-5",
+   "logged": "2026-12-01",
+   "kind": "brief",
+   "category": "international",
+   "label": "India–Denmark Joint Action Plan 2027–31 (Jaishankar–Løkke Rasmussen, New Delhi, 28 Nov 2026) under Green Strategic Partnership",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Treaty: India–Denmark Joint Action Plan 2027–31",
+    "Event: Green Strategic Partnership (2020)",
+    "Person: S. Jaishankar",
+    "Person: Lars Løkke Rasmussen"
+   ],
+   "fact": "28 Nov 2026, New Delhi: EAM Jaishankar and Danish FM Lars Løkke Rasmussen adopted JAP 2027–31, extending the Green Strategic Partnership (Sept 2020 virtual summit) into defence, space, quantum tech plus energy, water, maritime.",
+   "sources": "ANI 28 Nov 2026; ETV Bharat 28 Nov 2026; Asianet Newsable",
+   "tests": []
+  },
+  {
+   "id": "ca-20261201-6",
+   "logged": "2026-12-01",
+   "kind": "brief",
+   "category": "sports",
+   "label": "India beat China 3-1 to win record 4th Women's Asian Champions Trophy, Bhopal (28 Nov 2026) — hat-trick 2023/2024/2026",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: Women's Asian Champions Trophy 2026",
+    "Body: Asian Hockey Federation"
+   ],
+   "fact": "Final 28 Nov 2026, International Sports Complex, Bhopal: India 3-1 China — 4th title (2016, 2023, 2024, 2026), third in a row.",
+   "sources": "The Tribune; ANI; India TV (28 Nov 2026); Outlook 19 Nov (venue)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261201-L1",
+   "logged": "2026-12-01",
+   "kind": "lesson",
+   "category": "legal/judgments",
+   "label": "Vande Mataram six-stanza orders & amended s. 3 National Honour Act — SC refuses interim stay (30 Nov 2026); Bijoe Emmanuel to govern",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Act: Prevention of Insults to National Honour Act 1971",
+    "Case: Bijoe Emmanuel v State of Kerala (1986)",
+    "Art 19(1)(a)",
+    "Art 25",
+    "Art 51A"
+   ],
+   "fact": "30 Nov 2026: SC (Joymalya Bagchi, V. Mohana JJ) refused interim stay of the 2026 amendment to s. 3 (now also covers the national song; up to 3 yrs/fine) and MHA orders (28 Jan, 9 Jul 2026) on singing all six stanzas; merits need counter and hearing. On 22 Sep the Court said a conscientious objector should not be punished and Bijoe Emmanuel (1986: standing respectfully without singing is no offence; 19(1)(a) includes right to silence; Art 25) will govern. Petitioners include T. M. Krishna.",
+   "sources": "Verdictum 30 Nov 2026; ThePrint/PTI 30 Nov 2026",
+   "tests": [
+    {
+     "date": "2026-12-01",
+     "q": "Q4–6",
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-minerva-balance",
+   "logged": "2026-12-01",
+   "kind": "static",
+   "category": "polity",
+   "label": "Minerva Mills (1980) — FR–DPSP balance and limited amending power are basic structure; Art 368(4)-(5) and 42nd Am. Art 31C extension struck",
+   "topics": [
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Case: Minerva Mills (1980)",
+    "Art 368",
+    "Art 31C",
+    "Amendment: 42nd"
+   ],
+   "fact": "Minerva Mills v UoI (1980, 5 judges): harmony/balance between Parts III and IV is basic structure; limited amending power is basic structure; struck Art 368(4)-(5) and s. 4 of the 42nd Am. (Art 31C widened to all DPSPs).",
+   "sources": "Constitution; Minerva Mills (1980)",
+   "tests": [
+    {
+     "date": "2026-12-01",
+     "q": "Q16",
      "result": "pending"
     }
    ]
