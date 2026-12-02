@@ -1,19 +1,19 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-01",
-   "day": 43,
+   "as_of": "2026-12-02",
+   "day": 44,
    "streak": 0,
    "sessions_graded": 23,
    "reading_level": 1,
    "target_wpm": 180,
-   "days_clat": 5,
+   "days_clat": 4,
    "level_clat": "Not ready",
-   "days_ailet": 12,
+   "days_ailet": 11,
    "level_ailet": "Strong",
-   "days_cuet": 91,
+   "days_cuet": 90,
    "level_cuet": "Not ready",
-   "days_nlsat": 145,
+   "days_nlsat": 144,
    "level_nlsat": "Not ready",
    "clat_indicative": 0.7943
   }
