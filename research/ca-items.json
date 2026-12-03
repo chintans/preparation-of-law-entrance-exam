@@ -2781,7 +2781,13 @@
       ],
       "fact": "9 Oct 2026: MPC (Governor Sanjay Malhotra) raised repo 5.25% -> 5.50%; stance to calibrated tightening; FY27 GDP forecast 7.1%, CPI projection ~5.2%; corridor SDF 5.25 / MSF 5.75. 12 Nov 2026: MoSPI Oct CPI 6.09% (base 2024=100), above 6% upper band (Sept 5.54%). MPC s. 45ZB (6 members, Governor casting vote); target 4% +/-2 (s. 45ZA)",
       "sources": "SCC Online blog 9 Oct 2026; Free Press Journal; Open magazine; Swarajya; EduDose & CrackTarget 12 Nov 2026 (CPI)",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-03",
+          "q": "Q15",
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261115-4",
@@ -2821,7 +2827,13 @@
       ],
       "fact": "1-4 Nov 2026: 28th Commonwealth Heads of Government Meeting, St John's, Antigua and Barbuda (smallest host ever); chair PM Gaston Browne; theme \"Accelerating Partnerships and Investment for a Prosperous Commonwealth\"; first CHOGM of SG Shirley Ayorkor Botchwey (Ghana, from 1 Apr 2025); India led by EAM S. Jaishankar. Static: 56 members (Gabon, Togo 2022); Marlborough House London; head King Charles III; CHOGM 2024 Apia, Samoa",
       "sources": "Wikipedia (2026 CHOGM); thecommonwealth.org; EduDose 12 Nov; AffairsCloud 10 Nov",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-03",
+          "q": "Q16",
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261115-6",
@@ -5760,6 +5772,178 @@
         {
           "date": "2026-12-02",
           "q": "Q16",
+          "result": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ca-20261203-1",
+      "logged": "2026-12-03",
+      "kind": "brief",
+      "category": "legal",
+      "label": "TET mandatory before regularising SSA contract teachers; exemption only if NCTE qualifications held at recruitment; last chance to 31 Aug 2028 (State of Tripura v. Sajal Deb, 2026 INSC 1306, 1 Dec 2026)",
+      "topics": [
+        "LEG-NEW"
+      ],
+      "hooks": [
+        "Art 21A",
+        "Amendment: 86th",
+        "Act: RTE Act 2009",
+        "RTE 23",
+        "Body: NCTE",
+        "Art 142",
+        "Case: State of Tripura v. Sajal Deb",
+        "Person: Dipankar Datta",
+        "Person: Sheel Nagu"
+      ],
+      "fact": "SC (Datta & Nagu JJ), 1 Dec 2026: TET a condition precedent for regularisation of contractual SSA teachers in Tripura; Tripura HC DB (16 Jul 2024) set aside; Clause 4(a) NCTE 2010 exemption only if NCTE Regulations 2001 minimum qualifications held at recruitment; later D.El.Ed/B.Ed does not cure; Art 142 last chance to clear TET by 31 Aug 2028; State to hold T-TET twice a year. RTE Act s. 23: NCTE academic authority for teacher qualifications.",
+      "sources": "Verdictum 2 Dec 2026; Deccan Herald 1 Dec 2026; LiveLaw",
+      "tests": []
+    },
+    {
+      "id": "ca-20261203-2",
+      "logged": "2026-12-03",
+      "kind": "brief",
+      "category": "legal",
+      "label": "Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026)",
+      "topics": [
+        "LEG-NEW",
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 324",
+        "Art 326",
+        "Art 226",
+        "Act: RP Act 1950",
+        "RPA1950 21",
+        "Body: ECI",
+        "Event: SIR West Bengal",
+        "Person: Rai Chattopadhyay"
+      ],
+      "fact": "1 Dec 2026, Justice Rai Chattopadhyay (single judge), Calcutta HC: interim order — police may not demand documents or make doorstep visits connected with the voter list or appeals pending before SIR appellate tribunals, till 7 Dec 2026; 'Police can only call for verification of documents for the purpose of investigation.' State said it was birth-certificate checks.",
+      "sources": "Bar & Bench 1 Dec 2026; Millennium Post; Legacy IAS (The Hindu 2 Dec)",
+      "tests": []
+    },
+    {
+      "id": "ca-20261203-3",
+      "logged": "2026-12-03",
+      "kind": "brief",
+      "category": "polity",
+      "label": "Rajya Sabha special sitting (2–3 Dec 2026) takes up Constitution (132nd Amendment) Bill — 16 hours debate, vote 3 Dec; LS 363–166, 1 abstention (529 voting, needed 353)",
+      "topics": [
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 368",
+        "Art 108",
+        "Bill: 132nd Amendment",
+        "Body: Rajya Sabha",
+        "Event: Delimitation"
+      ],
+      "fact": "RS special two-day sitting 2–3 Dec 2026 on the Constitution (132nd Amendment) Bill, Delimitation (Second Amendment) Bill and UT Laws (Second Amendment) Bill; 16 hours allotted; vote scheduled evening 3 Dec. LS on 1 Dec: 363 for, 166 against, 1 abstention — abstainers not 'present and voting' (529), 2/3 = 353, cleared by 10. Needs half the State legislatures (representation of States). No joint sitting for amendments.",
+      "sources": "Sentinel Assam 2 Dec 2026; KhanList/The Hindu live 3 Dec; Legacy IAS 2 Dec",
+      "tests": []
+    },
+    {
+      "id": "ca-20261203-4",
+      "logged": "2026-12-03",
+      "kind": "brief",
+      "category": "economy",
+      "label": "Gross GST Nov 2026 ₹2.16 lakh cr (+27.2%, fastest in 4+ years); net ₹1.78 lakh cr (+16.8%); refunds ₹38,865 cr",
+      "topics": [
+        "GK-ECO"
+      ],
+      "hooks": [
+        "Act: GST",
+        "Amendment: 101st",
+        "Art 246A",
+        "Art 269A",
+        "Art 279A",
+        "Body: GST Council",
+        "Body: GSTN"
+      ],
+      "fact": "GSTN data released 1 Dec 2026: Nov 2026 gross GST ₹2,16,548 cr (Nov 2025 ₹1,70,276 cr) +27.2%; net ₹1,77,682 cr +16.8%; refunds ₹38,865 cr; IGST ₹1,25,702 cr; Oct 2026 gross ₹2.31 lakh cr; Apr–Nov 2026 gross ₹16.94 lakh cr (+14.8%).",
+      "sources": "TaxGST.in 2 Dec 2026; Adda247; webindia123/IANS 1 Dec 2026",
+      "tests": []
+    },
+    {
+      "id": "ca-20261203-5",
+      "logged": "2026-12-03",
+      "kind": "brief",
+      "category": "international",
+      "label": "Oxford Word of the Year 2026 — 'slopaganda' (OUP, 1 Dec 2026); 2025 Oxford 'rage bait', Merriam-Webster 2025 'slop'",
+      "topics": [
+        "GK-CA"
+      ],
+      "hooks": [
+        "Body: Oxford University Press",
+        "Event: Word of the Year"
+      ],
+      "fact": "OUP named 'slopaganda' (AI-generated 'slop' used as propaganda) its Word of the Year 2026 on 1 Dec 2026; shortlist doomerism, microdrama, post-literate. Oxford 2025: 'rage bait'; Merriam-Webster 2025: 'slop'.",
+      "sources": "NBC News; ABC News; The Register 2 Dec 2026; AffairsCloud 2 Dec; PBS (2025)",
+      "tests": []
+    },
+    {
+      "id": "ca-20261203-6",
+      "logged": "2026-12-03",
+      "kind": "brief",
+      "category": "sports",
+      "label": "Ethan Vaz (15y 2m) youngest-ever World Junior U20 chess champion; Savitha Shri Baskar girls' title — India's first double since 2008 (Caracas, 18–27 Nov 2026)",
+      "topics": [
+        "GK-CA"
+      ],
+      "hooks": [
+        "Person: Ethan Vaz",
+        "Person: Savitha Shri Baskar",
+        "Body: FIDE",
+        "Event: World Junior Chess Championship"
+      ],
+      "fact": "World Junior U20, Caracas, Venezuela, 18–27 Nov 2026: GM Ethan Vaz (Goa, b. 3 Sep 2011) 9/11, youngest ever (beat Joel Lautier 1988); IM Savitha Shri Baskar 9.5/11 unbeaten; bronzes Prraneeth Vuppala, Nivedita V.C.; last Indian double 2008 (Abhijeet Gupta, Harika Dronavalli). Anand World Junior 1987, India's first GM 1988.",
+      "sources": "ChessBase India 28 Nov 2026; The Logical Indian; Asianet Newsable",
+      "tests": []
+    },
+    {
+      "id": "static-art4-not-amendment",
+      "logged": "2026-12-03",
+      "kind": "static",
+      "category": "polity",
+      "label": "Art 4(2) — laws under Arts 2/3 (new States, boundaries, names) are not Art 368 amendments; simple majority",
+      "topics": [
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 4",
+        "Art 3",
+        "Art 368"
+      ],
+      "fact": "Art 4(2): no law under Art 2 or 3 shall be deemed an amendment of the Constitution for Art 368; passed by simple majority (Presidential recommendation and State's views under Art 3 proviso).",
+      "sources": "Constitution of India",
+      "tests": [
+        {
+          "date": "2026-12-03",
+          "q": "Q17",
+          "result": "pending"
+        }
+      ]
+    },
+    {
+      "id": "static-art360-indefinite",
+      "logged": "2026-12-03",
+      "kind": "static",
+      "category": "polity",
+      "label": "Art 360 — Financial Emergency approved within two months, then continues until revoked; no maximum, no repeat approval",
+      "topics": [
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 360"
+      ],
+      "fact": "Art 360(2): proclamation laid before each House; ceases after two months unless approved by resolutions of both Houses (simple majority); once approved, continues indefinitely until revoked — no six-monthly renewal, no maximum period.",
+      "sources": "Constitution of India",
+      "tests": [
+        {
+          "date": "2026-12-03",
+          "q": "Q18",
           "result": "pending"
         }
       ]
