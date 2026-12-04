@@ -1452,6 +1452,11 @@
           "date": "2026-12-01",
           "q": "Q17",
           "result": "pending"
+        },
+        {
+          "date": "2026-12-04",
+          "q": 19,
+          "result": "pending"
         }
       ]
     },
@@ -2808,7 +2813,13 @@
       ],
       "fact": "2 Nov 2026: SC (J. B. Pardiwala, Manmohan JJ), Matin Shankarrao Bhosale v State of Maharashtra, 2026 INSC 1198 — criminal case vs school management over child killed by pillar collapse quashed; breach of duty of care is not culpable homicide (s. 304) without knowledge death likely; for s. 304A negligence must be direct, proximate and efficient cause (causa causans, not causa sine qua non); contractor's intervening negligence broke the chain. IPC 304A -> BNS 106(1) (up to 5 yrs); IPC 304 -> BNS 105",
       "sources": "Verdictum weekly overview 2-6 Nov 2026 (10 Nov 2026)",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-04",
+          "q": 7,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261115-5",
@@ -2850,7 +2861,13 @@
       ],
       "fact": "9 Nov 2026 (London): M. John Harrison (British, 81) won the Booker Prize 2026 for The End of Everything — oldest winner, first science-fiction winner; GBP 50,000. Static: Booker 2025 David Szalay (Flesh); International Booker 2025 Banu Mushtaq, Heart Lamp (Kannada; tr. Deepa Bhasthi)",
       "sources": "thebookerprizes.com press release; NPR 9 Nov 2026; IBTimes",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-04",
+          "q": 8,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261115-7",
@@ -2954,7 +2971,13 @@
       ],
       "fact": "13 Nov 2026: Rule 4 DPDP Rules 2025 + ss. 6(9), 27(1)(d) DPDP Act 2023 in force — consent managers must register with the Data Protection Board; Indian company, net worth ≥ ₹2 crore; MeitY Secretary S. Krishnan launched portal; Rules notified 13 Nov 2025 (G.S.R. 846(E)); rights/penalty provisions from 13 May 2027",
       "sources": "Corpseed (11 Nov 2026); Elets eGov (14 Nov 2026)",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-04",
+          "q": 9,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261116-2",
@@ -2974,7 +2997,13 @@
       ],
       "fact": "3 Nov 2026: SC (Sandeep Mehta, Devendra Kumar Upadhyaya JJ), Goverdhan v State of Rajasthan, 2026 INSC 1190 — handwriting expert's report cannot prove authorship unless the expert is examined and cross-examined; not admissible under s. 293 CrPC (now s. 329 BNSS)",
       "sources": "Verdictum weekly overview Nov 2–6, 2026 (single source)",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-04",
+          "q": 10,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261116-3",
@@ -3028,7 +3057,13 @@
       ],
       "fact": "12 Nov 2026: WHO Global TB Report 2026 — 10.6 mn fell ill in 2025, 1.13 mn deaths; India 25% of cases (highest burden), 23% of deaths; India TB mortality −38% since 2015 (global −35%); then Indonesia 10%, Philippines 6.8%, China 6.5%, Pakistan 6.4%; WHO HQ Geneva",
       "sources": "Business Standard (13 Nov 2026); The South First (14 Nov 2026)",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-04",
+          "q": 11,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261116-6",
@@ -3149,7 +3184,13 @@
       ],
       "fact": "11 Nov 2026: SC (J. B. Pardiwala, Manmohan JJ) — public servant in judicial custody > 48 hours is under deemed suspension, no order needed; restored bail in PC Act s. 7 case (bribe amount alone no ground to cancel bail)",
       "sources": "Verdictum (11 Nov 2026)",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-04",
+          "q": 12,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261117-2",
@@ -5944,6 +5985,162 @@
         {
           "date": "2026-12-03",
           "q": "Q18",
+          "result": "pending"
+        }
+      ]
+    },
+    {
+      "id": "ca-20261204-1",
+      "logged": "2026-12-04",
+      "kind": "brief",
+      "category": "legal/judgments",
+      "label": "Investigation by officer below prescribed rank no ground to quash SC/ST Act charges — prejudice test; reinvestigation cures (Shivmurat Saket, 2 Dec 2026)",
+      "topics": [
+        "LEG-NEW"
+      ],
+      "hooks": [
+        "Case: Shivmurat Saket v State of MP (2026)",
+        "Case: H. N. Rishbud v State of Delhi (1955)",
+        "Act: SC/ST (Prevention of Atrocities) Act 1989",
+        "CrPC 482",
+        "BNSS 528",
+        "CrPC 465",
+        "BNSS 511",
+        "IPC 307",
+        "BNS 109",
+        "Person: J. B. Pardiwala",
+        "Person: K. Vinod Chandran"
+      ],
+      "fact": "2 Dec 2026: SC (J. B. Pardiwala, K. Vinod Chandran JJ; Chandran J), Shivmurat Saket v State of M.P., 2026 LiveLaw (SC) 1240 — MP HC had quashed charges (IPC 294, 307/34, 506; SC/ST Act 3(1)(r),(s), 3(2)(v)) because an Inspector, not a Dy.SP (Rule 7 SC/ST PoA Rules 1995), investigated; SC: defect in investigation does not vitiate unless prejudice shown; raised early → cured by reinvestigation (H. N. Rishbud); remitted to Special Judge, Singrauli. CrPC 482 → BNSS 528; CrPC 465 → BNSS 511; IPC 307 → BNS 109",
+      "sources": "LiveLaw 2 Dec 2026; LawTrend",
+      "tests": []
+    },
+    {
+      "id": "ca-20261204-2",
+      "logged": "2026-12-04",
+      "kind": "brief",
+      "category": "legal/judgments",
+      "label": "SC declines to bar MPs facing defection petitions from Delimitation Bill vote; Priya Mishra plea dismissed (3 Dec 2026)",
+      "topics": [
+        "LEG-NEW",
+        "GK-POL"
+      ],
+      "hooks": [
+        "Tenth Schedule",
+        "Art 102",
+        "Case: Kihoto Hollohan v Zachillhu (1992)",
+        "Case: Priya Mishra v Union of India (2026)",
+        "Person: Sanjay Singh",
+        "Person: C. P. Radhakrishnan",
+        "Person: Vikram Nath",
+        "Body: Rajya Sabha"
+      ],
+      "fact": "3 Dec 2026: Justice Vikram Nath refused AAP MP Sanjay Singh's plea to bar 7 RS MPs who moved from AAP to BJP from voting on the Delimitation Bill ('raise the issue before the House'); disqualification petition pending before RS Chairman C. P. Radhakrishnan (AAP-to-BJP 'merger' claim, Tenth Schedule para 4). Same day a 3-judge bench (Vikram Nath, Sandeep Mehta, Aparesh Kumar Singh JJ) dismissed Priya Mishra v Union of India seeking to void votes of rebel MPs. Para 6: Speaker/Chairman decides; Kihoto Hollohan: review only after decision",
+      "sources": "LiveLaw 3 Dec 2026 (two reports; single outlet for plea details); FPJ (Chairman)",
+      "tests": []
+    },
+    {
+      "id": "ca-20261204-3",
+      "logged": "2026-12-04",
+      "kind": "brief",
+      "category": "polity",
+      "label": "Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65 (3 Dec 2026); 242 voting, needed 162; LS cap 850, Assemblies 650, freeze to 2051; next: half the States ratify",
+      "topics": [
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 368",
+        "Art 81",
+        "Art 82",
+        "Art 170",
+        "Art 330A",
+        "Art 334A",
+        "Act: Constitution (132nd Amendment) Bill 2026",
+        "Act: Delimitation (Second) Bill 2026",
+        "Act: Constitution (106th Amendment) Act 2023",
+        "Body: Delimitation Commission",
+        "Body: Rajya Sabha"
+      ],
+      "fact": "3 Dec 2026: RS passed the Constitution (132nd Amendment) Bill 177–65 (242 present and voting; 2/3 = 162), plus Delimitation (Second) Bill and UT Laws (Amendment) Second Bill. LS passed it 363–166 on 1 Dec. LS max 850; State Assembly cap 500 → 650; inter-State LS seat freeze extended to 2051; operationalises 33% women's reservation (106th Am. 2023, Arts 330A/332A/334A) aimed at 2029. 131st Amendment Bill had failed Apr 2026 (298–230). Next: ratification by ≥ half the States (Art 368(2) proviso — representation of States in Parliament), then President 'shall' assent (24th Am. 1971)",
+      "sources": "LiveLaw 3 Dec 2026; The Week 3 Dec 2026; Daily Pioneer",
+      "tests": []
+    },
+    {
+      "id": "ca-20261204-4",
+      "logged": "2026-12-04",
+      "kind": "brief",
+      "category": "economy",
+      "label": "HSBC India Manufacturing PMI Nov 2026 at 9-month high 55.7 (Oct 54.7); output-price inflation weakest in 6+ years (1 Dec 2026)",
+      "topics": [
+        "GK-ECO"
+      ],
+      "hooks": [
+        "Report: HSBC India Manufacturing PMI",
+        "Body: S&P Global",
+        "Person: Pranjul Bhandari"
+      ],
+      "fact": "1 Dec 2026: HSBC India Manufacturing PMI (compiled by S&P Global, ~400 firms) 55.7 in Nov 2026, up from 54.7, highest since February; new orders fastest since Feb; input-cost inflation 11-month low; selling-price inflation weakest in over six years. PMI > 50 = expansion. Contrast IIP (MoSPI)",
+      "sources": "News On AIR 1 Dec 2026; Siasat (PTI) 1 Dec 2026",
+      "tests": []
+    },
+    {
+      "id": "ca-20261204-5",
+      "logged": "2026-12-04",
+      "kind": "brief",
+      "category": "reports/indices",
+      "label": "UNDP HDR 2026 — India 127/193, HDI 0.700, enters High category for first time (1 Dec 2026)",
+      "topics": [
+        "GK-CA"
+      ],
+      "hooks": [
+        "Report: Human Development Report 2026",
+        "Body: UNDP",
+        "Person: Mahbub ul Haq"
+      ],
+      "fact": "1 Dec 2026 (New Delhi release): UNDP Human Development Report 2026 'Thriving Together: Advancing Human Development on a Shared Path for People and Nature' — India ranked 127 of 193, HDI 0.700 (0.632 in 2015), first time in 'High' band (0.700–0.799); life expectancy 72.5 yrs; inequality loss 30% (33% in 2015); new Nature Relationship Index. UNDP HQ New York; HDI by Mahbub ul Haq with Amartya Sen, first HDR 1990",
+      "sources": "UNDP India press release; Business Today 2 Dec 2026",
+      "tests": []
+    },
+    {
+      "id": "ca-20261204-6",
+      "logged": "2026-12-04",
+      "kind": "brief",
+      "category": "appointments",
+      "label": "Jagannath Nayak takes over as DRDO Chairman (2 Dec 2026); post vacant since Samir V. Kamat retired May 2026",
+      "topics": [
+        "GK-CA"
+      ],
+      "hooks": [
+        "Body: DRDO",
+        "Person: Jagannath Nayak",
+        "Person: Samir V. Kamat",
+        "Body: Appointments Committee of the Cabinet"
+      ],
+      "fact": "2 Dec 2026: Dr Jagannath Nayak (ex-DG Missiles & Strategic Systems, Hyderabad; led first directed-energy weapon system) took over as Chairman, DRDO, approved by ACC at Secretary rank; not made Secretary DDR&D (Defence Secretary holds that charge). Post vacant since Samir V. Kamat retired May 2026. DRDO: MoD, est. 1958, HQ New Delhi",
+      "sources": "PIB 2 Dec 2026; The Tribune 2 Dec 2026",
+      "tests": []
+    },
+    {
+      "id": "static-kesavananda",
+      "logged": "2026-12-04",
+      "kind": "static",
+      "category": "polity",
+      "label": "Kesavananda Bharati (1973) — 13 judges, 7:6; basic structure; Golaknath 11 judges 6:5",
+      "topics": [
+        "LEG-CONST",
+        "GK-POL"
+      ],
+      "hooks": [
+        "Case: Kesavananda Bharati v State of Kerala (1973)",
+        "Case: Golaknath v State of Punjab (1967)",
+        "Art 368"
+      ],
+      "fact": "Kesavananda Bharati v State of Kerala (24 Apr 1973): 13-judge bench, 7:6 — Parliament may amend any part of the Constitution but not its basic structure. Golaknath (1967): 11 judges, 6:5. I. R. Coelho (2007): 9 judges, unanimous",
+      "sources": "Constitution track unit 13; standard",
+      "tests": [
+        {
+          "date": "2026-12-04",
+          "q": 20,
           "result": "pending"
         }
       ]

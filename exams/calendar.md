@@ -1,6 +1,6 @@
 # Exam calendar
 
-Last verified: **2026-12-03** (web search; official sites to be re-checked each Monday)
+Last verified: **2026-12-04** (web search; official sites to be re-checked each Monday)
 
 Status key: **Confirmed** = stated in official notice or consistently reported from it · **Announced** =
 exam date published, other dates pending · **Tentative** = expected from past cycles.
@@ -24,9 +24,9 @@ exam date published, other dates pending · **Tentative** = expected from past c
 | NLSAT-LLB 2027 | Offers | end May 2027 | Reported | Careers360 |
 | LSAT India | — | Discontinued after May 2024 | Confirmed | LSAC notice (via AglaSem) |
 
-## Days to exam (as of 2026-12-03)
+## Days to exam (as of 2026-12-04)
 
-CLAT 3 · AILET 10 · CUET PG ~89 (to 2 Mar) · NLSAT 143
+CLAT 2 · AILET 9 · CUET PG ~88 (to 2 Mar) · NLSAT 142
 
 ## Change log
 
@@ -75,3 +75,4 @@ CLAT 3 · AILET 10 · CUET PG ~89 (to 2 Mar) · NLSAT 143
 - 2026-12-01 (Day 43 run) — CLAT and AILET within 21 days. Careers360, Bar & Bench, LiveLaw, FPJ CLAT/AILET pages: CLAT Sun 6 Dec 2026 2–4 PM, AILET Sun 13 Dec 2026, unchanged. No CUET PG 2027 registration notice or NLSAT change found. No date changes.
 - 2026-12-02 (Day 44 run) — Careers360, Bar & Bench, LiveLaw, Deccan Herald CLAT 2027 pages: CLAT Sun 6 Dec 2026 2–4 PM offline, unchanged; AILET 13 Dec unchanged. No CUET PG 2027 registration notice found. No changes.
 - 2026-12-03 (Day 45 run) — LawBhoomi, Careers360, CareerIndia CLAT 2027 admit-card pages: exam Sun 6 Dec 2026 unchanged. Careers360/Shiksha AILET pages: 13 Dec unchanged. PW/Careers360 CUET PG 2027: registration not yet open. No changes.
+- 2026-12-04 (Day 46 run) — CLAT within 21 days. Searched CLAT 2027 exam-day guidelines (Careers360, CareerIndia, CollegeDekho; consortiumofnlus.ac.in CLAT 2027 instructions page in results): exam Sun 6 Dec 2026, 2–4 PM, unchanged; AILET 13 Dec unchanged; no CUET PG 2027 registration notice. No changes.
