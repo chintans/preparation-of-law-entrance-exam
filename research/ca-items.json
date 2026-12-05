@@ -3233,7 +3233,13 @@
       ],
       "fact": "16 Nov 2026: SC (Joymalya Bagchi, V. Mohana JJ) upheld Maharashtra 2025 rotation rules for SC/ST-reserved ZP/PS seats — no vested right to a reserved constituency; Art 243D reservation by rotation (1/3 women); LS/Assembly seats (330/332) not rotated",
       "sources": "Verdictum (16 Nov 2026)",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-05",
+          "q": 5,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261117-4",
@@ -3363,7 +3369,13 @@
       ],
       "fact": "Reported 17 Nov 2026: SC (K. V. Viswanathan, Alok Aradhe JJ) — City Survey Officer accused of conspiring to forge land-mutation records cannot claim prior sanction under s. 197 CrPC; forgery not in discharge of official duty; Bombay HC quashing set aside, cases restored (relied on Om Prakash Yadav 2024)",
       "sources": "LiveLaw 17 Nov 2026, 2026 LiveLaw (SC) 1164",
-      "tests": []
+      "tests": [
+        {
+          "date": "2026-12-05",
+          "q": 6,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261118-2",
@@ -5138,6 +5150,11 @@
           "date": "2026-11-28",
           "q": "Q20",
           "result": "pending"
+        },
+        {
+          "date": "2026-12-05",
+          "q": 8,
+          "result": "pending"
         }
       ],
       "logged": "2026-11-28"
@@ -6141,6 +6158,31 @@
         {
           "date": "2026-12-04",
           "q": 20,
+          "result": "pending"
+        }
+      ]
+    },
+    {
+      "id": "static-art368-ratification",
+      "logged": "2026-12-05",
+      "kind": "static",
+      "category": "polity",
+      "label": "Art 368(2) proviso — ratification by ≥ half the States when representation of States in Parliament (or other federal provisions) changes",
+      "topics": [
+        "GK-POL",
+        "LEG-CONST"
+      ],
+      "hooks": [
+        "Art 368",
+        "Art 81",
+        "Event: Constitution (132nd Amendment) Bill 2026"
+      ],
+      "fact": "Art 368(2) proviso: an amendment changing (a) Arts 54, 55, 73, 162, 241 or 279A, (b) Part V ch. IV, Part VI ch. V or Part XI ch. I, (c) any Seventh Schedule list, (d) the representation of States in Parliament, or (e) Art 368 itself must also be ratified by the legislatures of not less than half the States before presentation for assent. The 132nd Amendment Bill 2026 (LS seat redistribution) falls under (d).",
+      "sources": "Constitution of India, Art 368(2) proviso; Constitution track unit 14",
+      "tests": [
+        {
+          "date": "2026-12-05",
+          "q": 7,
           "result": "pending"
         }
       ]
