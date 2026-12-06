@@ -1,5 +1,26 @@
 # Readiness report
 
+## Headline update — after the Day-26 NLSAT set (14 Nov, graded 2026-12-06, CLAT day)
+
+**NLSAT readiness: Not ready** (Part B untested) — and Part A **CA/GK has slipped Green → Amber** (64% accuracy, projected 55%) as the late-graded
+sets brought in CA misses. English (81%, proj. 76%) and Reasoning (81%, proj. 76%) stay Green. **CLAT: Borderline (CA Amber) — projected 74.4%**
+(from 75.3%). **AILET: Borderline (CA & GK Amber) — projected 75.7%** (from 74.5%). Reading 170 wpm on 400 words (level 1 target 180).
+
+| Exam | Section | Accuracy (last 40) | Projected | Coverage | RAG |
+|---|---|---|---|---|---|
+| CLAT | English | 81% | 77% | 1/1 | Green |
+| CLAT | Current Affairs | 64% | 55% | 3/3 | **Amber** |
+| CLAT | Legal | 90% | 87% | 4/5 | Green |
+| CLAT | Logical | 81% | 76% | 1/2 | Green (coverage at the bar) |
+| CLAT | Quant | 87% | 83% | 1/2 | Green |
+| AILET | English | 83% | 79% | 2/3 | Green |
+| AILET | CA & GK | 62% | 52% | 4/4 | **Amber** |
+| AILET | Reasoning | 87% | 83% | 6/7 | Green |
+| NLSAT | English | 81% | 76% | 1/1 | Green |
+| NLSAT | CA/GK | 64% | 55% | 3/3 | **Amber** (was Green) |
+| NLSAT | Reasoning | 81% | 76% | 2/3 | Green |
+| NLSAT | Part B | — | — | 0/2 | Untested |
+
 ## Headline update — after the Day-25 set (13 Nov, graded 2026-12-06, CLAT day)
 
 **CLAT readiness: Borderline (Amber in CA) — projected 75.3%** (from 74.7%). **AILET readiness: Borderline (CA & GK Amber) — projected 74.5%** (from 72.7%).
