@@ -1,6 +1,6 @@
 # Hook map
 
-Generated 2026-12-05 by `tools/hookmap.py` from `research/ca-items.json` — do not edit by hand.
+Generated 2026-12-06 by `tools/hookmap.py` from `research/ca-items.json` — do not edit by hand.
 Record: ✓ right · ✗ wrong · – left blank · … awaiting answers · · never tested.
 
 Use: before writing a CA or polity question, look up its hook here — test a **neighbour** of a hook he has

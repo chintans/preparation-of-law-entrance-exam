@@ -8,7 +8,7 @@
     "CLAT": {
       "date": "2026-12-06",
       "priority": 1.0,
-      "status": "confirmed",
+      "status": "confirmed — exam taken Sun 6 Dec 2026, 2–4 PM (re-verified 6 Dec)",
       "marking": "+1/-0.25",
       "registration": "closed 2026-11-07 (extended); correction window closed 2026-11-10",
       "admit_card": "RELEASED Sat 21 Nov 2026 (~10 AM IST) at consortiumofnlus.ac.in (mobile + password); entry from 1 PM, gate closes 2:15 PM; Consortium warns fake question-paper claims (CareerIndia, Careers360, Toprankers 21 Nov)"
@@ -35,17 +35,17 @@
       "application": "OPEN (nlsatadmissions.nls.ac.in, seen 6 Nov 2026); closes 2027-03-23 (Careers360)"
     }
   },
-  "calendar_last_verified": "2026-12-05",
+  "calendar_last_verified": "2026-12-06",
   "sessions_completed": 23,
   "streak": 0,
   "last_session": "2026-11-11",
-  "pending_session": "2026-12-05",
+  "pending_session": null,
   "sessions_since_surprise": 1,
-  "last_session_type": "day-before",
+  "last_session_type": "exam-day",
   "recent_topics": [
-    "LR-ANA",
     "MIXED (NLSAT surprise)",
-    "REVISION (CLAT day-before)"
+    "REVISION (CLAT day-before)",
+    "EXAM DAY (CLAT)"
   ],
   "topics": {
     "ENG-RC": {
@@ -1591,6 +1591,11 @@
       "date": "2026-12-04",
       "exam": "NLSAT",
       "topic": "MIXED (surprise)"
+    },
+    {
+      "date": "2026-12-05",
+      "exam": "CLAT",
+      "topic": "REVISION (day-before)"
     }
   ],
   "ca": {

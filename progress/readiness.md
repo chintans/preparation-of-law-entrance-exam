@@ -1,5 +1,18 @@
 # Readiness report
 
+## Sunday refresh — 2026-12-06 (CLAT exam day; no new graded data since 12 Nov)
+
+**CLAT readiness: Not ready** (Legal 2/5 and Quant 0/2 coverage; indicative ≈ 79%). It is exam day, so this is the final pre-exam reading.
+**AILET readiness: Strong (provisional)**: projected 78% on 12 Nov data. **7 days to go.**
+No test has been answered since 12 Nov (24 sets in a row), so every figure is still the 12 Nov one. The gaps are the same as on 29 Nov.
+
+| Exam | Date | Days left | Level |
+|---|---|---|---|
+| CLAT 2027 | 6 Dec 2026 | today | Not ready (insufficient Legal/Quant data) |
+| AILET 2027 | 13 Dec 2026 | 7 | Strong (provisional) |
+| CUET PG LLB | Mar 2027 | ~86 | Not ready |
+| NLSAT-LLB | 25 Apr 2027 | 140 | Not ready (Part B untested) |
+
 ## Sunday refresh — 2026-11-29 (no new graded data since 12 Nov)
 
 **CLAT readiness: Not ready** (Legal and Quant: insufficient data). The indicative figure is ≈ 79%; the last CLAT-pattern surprise you sent back scored 62.5%. **7 days to go.**
