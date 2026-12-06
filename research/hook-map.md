@@ -46,6 +46,11 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 - 2026-11-10 · Ashutosh Dixit 29th Chief of Air Staff: chose **28th, succeeding V. R. Chaudhari (A. P. Singh's entry)**
 - 2026-11-10 · Art 356 — Parliament approval within 2 months: chose **six months**
 - 2026-11-10 · IEA Paris vs IAEA Vienna: chose **UNEP–Nairobi (a correct pair) as the mismatch; IEA–Vienna was wrong**
+- 2026-11-12 · Karnataka validation Act struck down: chose **Telangana**
+- 2026-11-12 · Foreign divorce no shield to bigamy: chose **s. 9 Hindu Marriage Act**
+- 2026-11-12 · UGC Equity Regulations 2026 stayed: chose **Art 226**
+- 2026-11-12 · Art 356 — Parliament approval within 2 months: chose **one month (Art 352 window)**
+- 2026-11-12 · Art 141 — law declared by SC binds all courts: chose **Art 144**
 
 ## Constitution
 
@@ -55,7 +60,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 4 | West Bengal cabinet approves renaming the State 'Paschim Banga' (23 Nov 2026) — Art 3 `ca-20261125-3` ·; Art 4(2) — laws under Arts 2/3 (new States, boundaries, names) are not Art 368 amendments; simple majority `static-art4-not-amendment` … |
 | Art 11 | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` · |
 | Art 12 | Jodhpur Discoms — s. 197 sanction test `ca-20261104-7` ✓✗; National Book Trust is 'State' (Art 12) `ca-20261107-4` …; Art 12 'State' ≠ government servant `static-art12` ✗✓ |
-| Art 14 | UGC Equity Regulations 2026 stayed `ca-20261105-1` …; s. 17A PC Act split verdict `ca-20261106-1` …; CBI inquiry into Arunachal contracts (Art 14) `ca-20261109-1` …; SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` …; Maharashtra Poisons Rules 18A/18B (methanol) struck down — Arts 14, 19(1)(g) (Balaji Formalin, 18 Sep 2026) `ca-20261114-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; Maneka Gandhi (1978) — Art 21 procedure must be just, fair, reasonable `static-maneka` …; Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` · |
+| Art 14 | UGC Equity Regulations 2026 stayed `ca-20261105-1` ✗; s. 17A PC Act split verdict `ca-20261106-1` …; CBI inquiry into Arunachal contracts (Art 14) `ca-20261109-1` …; SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` …; Maharashtra Poisons Rules 18A/18B (methanol) struck down — Arts 14, 19(1)(g) (Balaji Formalin, 18 Sep 2026) `ca-20261114-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; Maneka Gandhi (1978) — Art 21 procedure must be just, fair, reasonable `static-maneka` …; Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` · |
 | Art 15 | SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; 103rd Am. 2019 — EWS in Arts 15(6) and 16(6), up to 10% `static-ews-103` … |
 | Art 15(4) | Conversion does not carry backward-class status — TN G.O. 314 quashing upheld (Sameer Ahamed, 15 Oct 2026) `ca-20261115-2` … |
 | Art 16 | SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; 103rd Am. 2019 — EWS in Arts 15(6) and 16(6), up to 10% `static-ews-103` … |
@@ -105,8 +110,8 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 131 | Art 131 — Union–State original suit `static-art131` ✗✓✓; Bhakra-Beas power arrears to Himachal (SC, 6 Nov 2026) `ca-20261109-4` …; Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓ |
 | Art 136 | Art 136 not a regular appeal — Chaitanya Baghel bail upheld (Jul 2026) `ca-20261112-2` … |
 | Art 137 | Thiruparankundram Deepathoon lamp — SC one-time permission (20 Nov); TN HR&CE review petition (22 Nov 2026) `ca-20261124-2` · |
-| Art 141 | Art 141 — law declared by SC binds all courts `static-art141` …; Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` …… |
-| Art 142 | UGC Equity Regulations 2026 stayed `ca-20261105-1` …; Saharanpur mosque demolition contempt plea relegated to Allahabad HC (SC, 23 Nov 2026); 2024 demolition guidelines `ca-20261124-1` ·; TET mandatory before regularising SSA contract teachers; exemption only if NCTE qualifications held at recruitment; last chance to 31 Aug 2028 (State of Tripura v. Sajal Deb, 2026 INSC 1306, 1 Dec 2026) `ca-20261203-1` · |
+| Art 141 | Art 141 — law declared by SC binds all courts `static-art141` ✗; Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` …… |
+| Art 142 | UGC Equity Regulations 2026 stayed `ca-20261105-1` ✗; Saharanpur mosque demolition contempt plea relegated to Allahabad HC (SC, 23 Nov 2026); 2024 demolition guidelines `ca-20261124-1` ·; TET mandatory before regularising SSA contract teachers; exemption only if NCTE qualifications held at recruitment; last chance to 31 Aug 2028 (State of Tripura v. Sajal Deb, 2026 INSC 1306, 1 Dec 2026) `ca-20261203-1` · |
 | Art 143 | 16th Presidential Reference answered `ca-20261026-1` ✗✗✗✗✓✓; Art 131 — Union–State original suit `static-art131` ✗✓✓; Art 143 reference — bench of ≥5 (Art 145(3)); Court may decline `static-art145-3` ✗✓✓ |
 | Art 145 | 16th Presidential Reference answered `ca-20261026-1` ✗✗✗✗✓✓; Art 143 reference — bench of ≥5 (Art 145(3)); Court may decline `static-art145-3` ✗✓✓ |
 | Art 145(3) | Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` ……; CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` · |
@@ -151,7 +156,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 344 | West Bengal to push Rajbanshi for the Eighth Schedule (reported 26 Nov 2026); 22 languages; 92nd Am. 2003 `ca-20261127-3` · |
 | Art 351 | West Bengal to push Rajbanshi for the Eighth Schedule (reported 26 Nov 2026); 22 languages; 92nd Am. 2003 `ca-20261127-3` · |
 | Art 352 | Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` ……; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 358 — Art 19 suspended automatically only for war/external aggression `static-art358` …; Art 352 — approval by each House within 1 month, special majority `static-art352-approval` ……; 44th Am. 1978 — "armed rebellion" replaced "internal disturbance" in Art 352 `static-art352-armed-rebellion` …; Art 360 — financial emergency approved by both Houses within 2 months, simple majority `static-art360-approval` …; Art 352(3) — Emergency only on Union Cabinet's decision communicated in writing (44th Am. 1978) `static-art352-cabinet` …; Art 352(7)/(8) — Lok Sabha can revoke National Emergency by simple-majority disapproval; 1/10 members can seek special sitting (44th Am.) `static-art352-revoke` … |
-| Art 356 | Art 356 — Parliament approval within 2 months `static-art356` ✗✗……………; Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 356(5) — beyond 1 year needs National Emergency + EC certificate `static-art356-1yr` …; S. R. Bommai (1994, 9 judges) — Art 356 reviewable; floor test `static-bommai` …; Art 356(5) — President's Rule beyond one year only with National Emergency + EC certificate (44th Am.) `static-art356-5` …; Art 356(4) proviso — President's Rule max 3 years with six-monthly approvals `static-art356-3yr` …… |
+| Art 356 | Art 356 — Parliament approval within 2 months `static-art356` ✗✗✗…………; Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 356(5) — beyond 1 year needs National Emergency + EC certificate `static-art356-1yr` …; S. R. Bommai (1994, 9 judges) — Art 356 reviewable; floor test `static-bommai` …; Art 356(5) — President's Rule beyond one year only with National Emergency + EC certificate (44th Am.) `static-art356-5` …; Art 356(4) proviso — President's Rule max 3 years with six-monthly approvals `static-art356-3yr` …… |
 | Art 358 | Art 358 — Art 19 suspended automatically only for war/external aggression `static-art358` … |
 | Art 359 | Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` …… |
 | Art 360 | Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 360 — financial emergency approved by both Houses within 2 months, simple majority `static-art360-approval` …; Art 360(4)(b) — during Financial Emergency President may direct reduction of salaries of Union employees incl. SC and HC judges `static-art360-salaries` …; Art 360 — Financial Emergency approved within two months, then continues until revoked; no maximum, no repeat approval `static-art360-indefinite` … |
@@ -171,7 +176,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | BNS 303 | BNS replaced IPC (1 Jul 2024) `ca-20261020-1` ✓ |
 | BNS 319 | Digital-arrest frauds — SC suo motu: banks failing due diligence may compensate (Oct 2026) `ca-20261123-L1` … |
 | BNS 80 | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` … |
-| BNS 82 | Foreign divorce no shield to bigamy `ca-20261104-4` … |
+| BNS 82 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | BNS 85 | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` …; s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` … |
 | BNS 86 | s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` … |
 | BNSS 173 | BNSS 173 zero FIR & preliminary enquiry `ca-20261108-7` ✗✓✓✗✓ |
@@ -192,7 +197,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | BSA 116 | Delhi HC: child's right to know biological father can outweigh father's privacy (DNA test upheld) `ca-20261122-1` · |
 | BSA 39 | Handwriting expert must be examined — not a s. 293 CrPC / s. 329 BNSS report (Goverdhan, 3 Nov 2026) `ca-20261116-2` …; Courts must compare signatures themselves; expert only in real doubt — s. 72 BSA (SC, Amanullah & Manmohan JJ, reported 6 Oct 2026) `ca-20261126-1` · |
 | BSA 72 | Courts must compare signatures themselves; expert only in real doubt — s. 72 BSA (SC, Amanullah & Manmohan JJ, reported 6 Oct 2026) `ca-20261126-1` · |
-| CPC 13 | Foreign divorce no shield to bigamy `ca-20261104-4` … |
+| CPC 13 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | CrPC 154 | BNSS 173 zero FIR & preliminary enquiry `ca-20261108-7` ✗✓✓✗✓ |
 | CrPC 156(3) | Forging records not official duty — no s. 197 sanction (Ashok v Mahesh) `ca-20261118-1` … |
 | CrPC 161 | Police statement cannot override sworn testimony — contradiction only impeaches credit (Naresh v State of Haryana, 16 Nov 2026) `ca-20261125-1` · |
@@ -213,7 +218,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | IPC 326A | SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` · |
 | IPC 326B | SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` · |
 | IPC 419 | Digital-arrest frauds — SC suo motu: banks failing due diligence may compensate (Oct 2026) `ca-20261123-L1` … |
-| IPC 494 | Foreign divorce no shield to bigamy `ca-20261104-4` … |
+| IPC 494 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | IPC 498A | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` …; s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` … |
 
 ## Acts
@@ -256,7 +261,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Explosives Act 1884 | NCDRC upholds CCPA ₹10 lakh × 2 penalty on ExportersIndia for explosives listings (12 Nov 2026) `ca-20261117-2` · |
 | Forest Rights Act 2006 | Commercial cultivation not a forest right (FRA) `ca-20261108-4` …; Cultivation alone ≠ forest dweller under FRA (A. John Kennedy, 6 Nov 2026) `ca-20261114-4` … |
 | GST | Gross GST Nov 2026 ₹2.16 lakh cr (+27.2%, fastest in 4+ years); net ₹1.78 lakh cr (+16.8%); refunds ₹38,865 cr `ca-20261203-4` · |
-| Hindu Marriage Act 1955 | Foreign divorce no shield to bigamy `ca-20261104-4` … |
+| Hindu Marriage Act 1955 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | Hindu Succession Act 1956 | No birthright in father's HSA s. 8 share (J. Rajesh, 6 Nov 2026) `ca-20261113-4` … |
 | IT Act 2000 | Shreya Singhal (2015) — s. 66A IT Act struck: vague, outside Art 19(2) `static-art19-66a` … |
 | Income-tax Act 2025 | Union Budget 2026-27 (FD 4.3%) `ca-20261107-2` … |
@@ -464,7 +469,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | IRENA | International Solar Alliance HQ Gurugram `static-isa` ✗✓ |
 | ISRO | NVS-03 / NavIC `ca-20261104-6` ✓; ISRO ground-tests upgraded PSLV third stage PS3 (12 Nov 2026) `ca-20261123-6` · |
 | ITU | India re-elected to ITU Council 2027–30 (PP-26, Doha) `ca-20261118-5` ·; India to host ITU Plenipotentiary Conference 2030 (PP-30) — accepted at PP-26 Doha (closed 27 Nov 2026) `ca-20261130-5` · |
-| International Big Cat Alliance | 23rd India–Russia summit `ca-20261103-3` …… |
+| International Big Cat Alliance | 23rd India–Russia summit `ca-20261103-3` ✓✓ |
 | International Seabed Authority | MATSYA-6000 completes unmanned trials (early Nov 2026) `ca-20261115-8` …… |
 | International Solar Alliance | International Solar Alliance HQ Gurugram `static-isa` ✗✓ |
 | JAXA | BepiColombo (ESA–JAXA) enters Mercury orbit (21 Nov 2026) `ca-20261125-6` · |
@@ -515,7 +520,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Supreme Court | Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` … |
 | Supreme Court of India | SC upholds end of Karnataka bike-taxi ban — "better to regulate than ban" (20 Nov 2026) `ca-20261121-1` · |
 | TN HR&CE Department | Thiruparankundram Deepathoon lamp — SC one-time permission (20 Nov); TN HR&CE review petition (22 Nov 2026) `ca-20261124-2` · |
-| UGC | UGC Equity Regulations 2026 stayed `ca-20261105-1` … |
+| UGC | UGC Equity Regulations 2026 stayed `ca-20261105-1` ✗ |
 | UN SDSN | World Happiness Report 2026 — India 116 `ca-20261108-3` … |
 | UNDP | UNDP HDR 2026 — India 127/193, HDI 0.700, enters High category for first time (1 Dec 2026) `ca-20261204-5` · |
 | UNESCO | Mahabharata, Arthashastra, Rajatarangini on UNESCO MOWCAP register `ca-20261110-6` … |
@@ -702,7 +707,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 
 | Hook | Items (record) |
 |---|---|
-| separation of powers | Karnataka validation Act struck down `ca-20261103-5` … |
+| separation of powers | Karnataka validation Act struck down `ca-20261103-5` ✗ |
 
 ## Other
 
@@ -788,8 +793,8 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 
 ## Item-level record by topic (first topic only; blank counts as a miss)
 
-- GK-CA: 7/13
+- GK-CA: 9/15
 - GK-ECO: 1/3
-- GK-POL: 17/24
+- GK-POL: 17/27
 - GK-STA: 3/5
-- LEG-NEW: 13/21
+- LEG-NEW: 13/23

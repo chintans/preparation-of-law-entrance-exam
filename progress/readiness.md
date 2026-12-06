@@ -1,5 +1,33 @@
 # Readiness report
 
+## After the Day-24 CLAT surprise (graded 2026-12-06, CLAT day)
+
+**CLAT readiness: Borderline (Amber in CA) — projected 74.7%.** Bands are provisional; `research/cutoffs.md` is still the benchmark to compare against.
+**AILET readiness: Borderline (CA & GK Amber) — projected 72.7%** (was Strong/77.6% on 12 Nov). **7 days to go.**
+
+| Exam | Section | Accuracy (last 40) | Projected | Coverage | RAG |
+|---|---|---|---|---|---|
+| CLAT | English | 81% | 77% | 1/1 | Green |
+| CLAT | Current Affairs | 68% | 60% | 3/3 | **Amber** |
+| CLAT | Legal | 87% | 84% | 3/5 | Green |
+| CLAT | Logical | 80% | 75% | 1/2 | Green (coverage at the bar) |
+| CLAT | Quant | 86% | 82% | 1/2 | Green (only 7 graded Q) |
+| AILET | English | 83% | 79% | 2/3 | Green |
+| AILET | CA & GK | 68% | 60% | 4/4 | **Amber** |
+| AILET | Reasoning | 79% | 74% | 5/7 | Green |
+
+What moved: the first criminal-law questions (3/3) lifted Legal coverage to 3/5, and Quant/Logical crossed the 50% coverage bar — so CLAT now
+has real data in every section. CA is the drag: 2/5 today, and the misses are hook recall (which State, which Article, which section).
+Constitution recall 0/2 — Art 356 two-month approval missed a third time; Art 141 confused with 144.
+
+Honest caveat: this is one 22-question set answered after 24 days of no practice; the Logical and Quant figures rest on very few questions.
+
+**Action list (AILET, 13 Dec):**
+1. CA hooks: one 10-minute pass a day of the hook map's ✗ items (Karnataka validation Act, Art 142, s. 13 CPC, Art 141).
+2. Constitution: say "352 one, 356 two, six each, three max" aloud daily until it is automatic; units 1 and 3 back on the weak list.
+3. NOT/EXCEPT stems: mark each option T/F against the passage before choosing — this cost you on 3 Nov, 10 Nov, 8 Nov and again today.
+
+
 ## Sunday refresh — 2026-12-06 (CLAT exam day; no new graded data since 12 Nov)
 
 **CLAT readiness: Not ready** (Legal 2/5 and Quant 0/2 coverage; indicative ≈ 79%). It is exam day, so this is the final pre-exam reading.
