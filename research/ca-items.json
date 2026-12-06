@@ -423,7 +423,7 @@
     {
      "date": "2026-11-13",
      "q": "Q9",
-     "result": "pending"
+     "result": "right"
     }
    ]
   },
@@ -710,7 +710,8 @@
     {
      "date": "2026-11-13",
      "q": "Q10",
-     "result": "pending"
+     "result": "wrong",
+     "chose": "Uday Kotak (Padma Bhushan) for Padma Vibhushan"
     }
    ]
   },
@@ -1445,7 +1446,7 @@
     {
      "date": "2026-11-13",
      "q": "Q12",
-     "result": "pending"
+     "result": "right"
     },
     {
      "date": "2026-11-29",
@@ -2518,7 +2519,7 @@
     {
      "date": "2026-11-13",
      "q": "Q11",
-     "result": "pending"
+     "result": "right"
     }
    ]
   },

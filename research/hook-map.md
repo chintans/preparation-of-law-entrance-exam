@@ -51,6 +51,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 - 2026-11-12 · UGC Equity Regulations 2026 stayed: chose **Art 226**
 - 2026-11-12 · Art 356 — Parliament approval within 2 months: chose **one month (Art 352 window)**
 - 2026-11-12 · Art 141 — law declared by SC binds all courts: chose **Art 144**
+- 2026-11-13 · Padma Awards 2026 (131): chose **Uday Kotak (Padma Bhushan) for Padma Vibhushan**
 
 ## Constitution
 
@@ -66,7 +67,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 16 | SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; 103rd Am. 2019 — EWS in Arts 15(6) and 16(6), up to 10% `static-ews-103` … |
 | Art 16(4) | Conversion does not carry backward-class status — TN G.O. 314 quashing upheld (Sameer Ahamed, 15 Oct 2026) `ca-20261115-2` … |
 | Art 17 | SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` … |
-| Art 18 | Padma Awards 2026 (131) `ca-20261105-3` …; Art 18 — Bharat Ratna/Padma not titles (Balaji Raghavan 1996) `static-art18-titles` … |
+| Art 18 | Padma Awards 2026 (131) `ca-20261105-3` ✗; Art 18 — Bharat Ratna/Padma not titles (Balaji Raghavan 1996) `static-art18-titles` … |
 | Art 19 | Right to walk on footpaths is a fundamental right `ca-20261111-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; Shreya Singhal (2015) — s. 66A IT Act struck: vague, outside Art 19(2) `static-art19-66a` …; Art 19(2) — eight grounds; 'interests of the general public' is 19(5)/(6), not 19(2) `static-art19-2-grounds` …; Art 358 — Art 19 suspended automatically only for war/external aggression `static-art358` …; SC upholds end of Karnataka bike-taxi ban — "better to regulate than ban" (20 Nov 2026) `ca-20261121-1` ·; Romesh Thappar (1950) — press freedom within Art 19(1)(a) `static-art19-press` …; Maneka Gandhi (1978) — Art 21 procedure must be just, fair, reasonable `static-maneka` … |
 | Art 19(1)(g) | Maharashtra Poisons Rules 18A/18B (methanol) struck down — Arts 14, 19(1)(g) (Balaji Formalin, 18 Sep 2026) `ca-20261114-1` …; SC upholds end of Karnataka bike-taxi ban — "better to regulate than ban" (20 Nov 2026) `ca-20261121-1` · |
 | Art 19(6) | Maharashtra Poisons Rules 18A/18B (methanol) struck down — Arts 14, 19(1)(g) (Balaji Formalin, 18 Sep 2026) `ca-20261114-1` … |
@@ -156,7 +157,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 344 | West Bengal to push Rajbanshi for the Eighth Schedule (reported 26 Nov 2026); 22 languages; 92nd Am. 2003 `ca-20261127-3` · |
 | Art 351 | West Bengal to push Rajbanshi for the Eighth Schedule (reported 26 Nov 2026); 22 languages; 92nd Am. 2003 `ca-20261127-3` · |
 | Art 352 | Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` ……; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 358 — Art 19 suspended automatically only for war/external aggression `static-art358` …; Art 352 — approval by each House within 1 month, special majority `static-art352-approval` ……; 44th Am. 1978 — "armed rebellion" replaced "internal disturbance" in Art 352 `static-art352-armed-rebellion` …; Art 360 — financial emergency approved by both Houses within 2 months, simple majority `static-art360-approval` …; Art 352(3) — Emergency only on Union Cabinet's decision communicated in writing (44th Am. 1978) `static-art352-cabinet` …; Art 352(7)/(8) — Lok Sabha can revoke National Emergency by simple-majority disapproval; 1/10 members can seek special sitting (44th Am.) `static-art352-revoke` … |
-| Art 356 | Art 356 — Parliament approval within 2 months `static-art356` ✗✗✗…………; Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 356(5) — beyond 1 year needs National Emergency + EC certificate `static-art356-1yr` …; S. R. Bommai (1994, 9 judges) — Art 356 reviewable; floor test `static-bommai` …; Art 356(5) — President's Rule beyond one year only with National Emergency + EC certificate (44th Am.) `static-art356-5` …; Art 356(4) proviso — President's Rule max 3 years with six-monthly approvals `static-art356-3yr` …… |
+| Art 356 | Art 356 — Parliament approval within 2 months `static-art356` ✗✗✗✓………; Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 356(5) — beyond 1 year needs National Emergency + EC certificate `static-art356-1yr` …; S. R. Bommai (1994, 9 judges) — Art 356 reviewable; floor test `static-bommai` …; Art 356(5) — President's Rule beyond one year only with National Emergency + EC certificate (44th Am.) `static-art356-5` …; Art 356(4) proviso — President's Rule max 3 years with six-monthly approvals `static-art356-3yr` …… |
 | Art 358 | Art 358 — Art 19 suspended automatically only for war/external aggression `static-art358` … |
 | Art 359 | Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` …… |
 | Art 360 | Art 352 one month vs Art 356 two months (approval) `static-art352-356` ✓…; Art 360 — financial emergency: approval in 2 months, then until revoked `static-art360` …; Art 360 — financial emergency approved by both Houses within 2 months, simple majority `static-art360-approval` …; Art 360(4)(b) — during Financial Emergency President may direct reduction of salaries of Union employees incl. SC and HC judges `static-art360-salaries` …; Art 360 — Financial Emergency approved within two months, then continues until revoked; no maximum, no repeat approval `static-art360-indefinite` … |
@@ -252,7 +253,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Contempt of Courts Act 1971 | SC contempt notice to Kerala Congress (Art 129) `ca-20261110-4` … |
 | Copyright Act 1957 | Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` · |
 | Criminal Law (Amendment) Act 2013 | SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` · |
-| DPDP Act 2023 | DPDP Rules 2025 (MeitY) `ca-20261027-1` ✓; DPDP journalism-exemption plea `ca-20261103-4` …; DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` … |
+| DPDP Act 2023 | DPDP Rules 2025 (MeitY) `ca-20261027-1` ✓; DPDP journalism-exemption plea `ca-20261103-4` ✓; DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` … |
 | DPDP Rules 2025 | DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` … |
 | DSPE Act 1946 | s. 17A PC Act split verdict `ca-20261106-1` …; CBI inquiry into Arunachal contracts (Art 14) `ca-20261109-1` … |
 | Delimitation (Second) Bill 2026 | Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65 (3 Dec 2026); 242 voting, needed 162; LS cap 850, Assemblies 650, freeze to 2051; next: half the States ratify `ca-20261204-3` · |
@@ -738,7 +739,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | PC Act 13(1)(d) | Recovery of tainted money alone cannot prove bribery; trap officer's account of panch = hearsay (Har Parsad Gaur, 17 Nov 2026) `ca-20261125-2` · |
 | PC Act 20 | Recovery of tainted money alone cannot prove bribery; trap officer's account of panch = hearsay (Har Parsad Gaur, 17 Nov 2026) `ca-20261125-2` · |
 | PC Act 7 | Custody > 48 hours = deemed suspension (Vishwajeet Singh, 11 Nov 2026) `ca-20261117-1` …; Recovery of tainted money alone cannot prove bribery; trap officer's account of panch = hearsay (Har Parsad Gaur, 17 Nov 2026) `ca-20261125-2` · |
-| Preamble | Preamble — 42nd Am. added socialist, secular, integrity `static-preamble-42` … |
+| Preamble | Preamble — 42nd Am. added socialist, secular, integrity `static-preamble-42` ✓ |
 | RBI Act 42 | RBI cuts daily CRR maintenance floor 99% → 90% (27 Nov 2026, from fortnight of 1 Dec) `ca-20261128-3` · |
 | RBI Act 45ZB | RBI holds repo 5.25%, FY27 GDP 6.7% (MPC, 5 Aug 2026) `ca-20261113-2` … |
 | RFCTLARR 24 | Land Acquisition Act 1894 s. 23(1A) 12% additional amount runs from date of local public notice, not Gazette date (SC, reported 29 Nov 2026) `ca-20261130-1` · |
@@ -761,7 +762,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | 106th | Lok Sabha passes Constitution (132nd Amendment) Bill 363–166 after paper-ballot recount (1 Dec 2026); RS special sitting 2 Dec `ca-20261202-3` · |
 | 132nd Bill | Lok Sabha passes motion for leave to introduce Constitution (132nd Amendment) Bill + Delimitation (Second) + UT Laws (Second) Bills; 14 hours for debate (30 Nov 2026) `ca-20261201-3` ·; Lok Sabha passes Constitution (132nd Amendment) Bill 363–166 after paper-ballot recount (1 Dec 2026); RS special sitting 2 Dec `ca-20261202-3` · |
 | 24th | Art 368(2) — special majority: majority of total membership AND 2/3 of present & voting, each House; half the States ratify federal provisions `static-art368-special-majority` … |
-| 42nd | Preamble — 42nd Am. added socialist, secular, integrity `static-preamble-42` …; Minerva Mills (1980) — FR–DPSP balance and limited amending power are basic structure; Art 368(4)-(5) and 42nd Am. Art 31C extension struck `static-minerva-balance` … |
+| 42nd | Preamble — 42nd Am. added socialist, secular, integrity `static-preamble-42` ✓; Minerva Mills (1980) — FR–DPSP balance and limited amending power are basic structure; Art 368(4)-(5) and 42nd Am. Art 31C extension struck `static-minerva-balance` … |
 | 44th | Right to property — Art 300A (44th Am. 1978 deleted 19(1)(f), 31) `static-art300a` …; Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` ……; 44th Am. 1978 — "armed rebellion" replaced "internal disturbance" in Art 352 `static-art352-armed-rebellion` … |
 | 61st | SC declines plea to lower minimum age for contesting LS/Assembly polls (28 Nov 2026) — withdrawn, no ruling on merits `ca-20261201-2` · |
 | 73rd | Two-child norm 'lost relevance' — referred to larger bench (Mangala Ingle, 4 Nov 2026) `ca-20261113-5` … |
@@ -793,8 +794,8 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 
 ## Item-level record by topic (first topic only; blank counts as a miss)
 
-- GK-CA: 9/15
+- GK-CA: 9/16
 - GK-ECO: 1/3
-- GK-POL: 17/27
+- GK-POL: 19/29
 - GK-STA: 3/5
-- LEG-NEW: 13/23
+- LEG-NEW: 14/24

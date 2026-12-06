@@ -1,5 +1,22 @@
 # Readiness report
 
+## Headline update — after the Day-25 set (13 Nov, graded 2026-12-06, CLAT day)
+
+**CLAT readiness: Borderline (Amber in CA) — projected 75.3%** (from 74.7%). **AILET readiness: Borderline (CA & GK Amber) — projected 74.5%** (from 72.7%).
+No RAG change. Legal 89% (proj. 87%), coverage 4/5 (LEG-CRIM now 8/8). CA still Amber at 68% (proj. 60%) — today's only miss was a CA tier swap
+(Padma Vibhushan vs Bhushan). Reading 208 wpm on 405 words (first drill above the 180 target).
+
+| Exam | Section | Accuracy (last 40) | Projected | Coverage | RAG |
+|---|---|---|---|---|---|
+| CLAT | English | 81% | 77% | 1/1 | Green |
+| CLAT | Current Affairs | 68% | 60% | 3/3 | **Amber** |
+| CLAT | Legal | 89% | 87% | 4/5 | Green |
+| CLAT | Logical | 80% | 75% | 1/2 | Green (coverage at the bar) |
+| CLAT | Quant | 87% | 83% | 1/2 | Green |
+| AILET | English | 83% | 79% | 2/3 | Green |
+| AILET | CA & GK | 66% | 57% | 4/4 | **Amber** |
+| AILET | Reasoning | 83% | 78% | 6/7 | Green |
+
 ## After the Day-24 CLAT surprise (graded 2026-12-06, CLAT day)
 
 **CLAT readiness: Borderline (Amber in CA) — projected 74.7%.** Bands are provisional; `research/cutoffs.md` is still the benchmark to compare against.
