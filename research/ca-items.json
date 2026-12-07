@@ -2349,6 +2349,11 @@
      "q": "Q22",
      "result": "wrong",
      "chose": "Art 144"
+    },
+    {
+     "date": "2026-12-07",
+     "q": "Q20",
+     "result": "pending"
     }
    ],
    "logged": "2026-11-12"
@@ -2723,6 +2728,11 @@
      "date": "2026-11-20",
      "q": "Q14",
      "result": "pending"
+    },
+    {
+     "date": "2026-12-07",
+     "q": "Q19",
+     "result": "pending"
     }
    ]
   },
@@ -3030,7 +3040,13 @@
    ],
    "fact": "13 Nov 2026 MHA gazette: 3-member commission on May 2023 Manipur violence (set up 4 Jun 2023) gets 7th six-month extension, report by 20 May 2027; first head Ajai Lamba (ex-CJ Gauhati HC, resigned 28 Feb 2026); chaired since 1 Mar 2026 by ex-SC judge B. S. Chauhan (chaired 21st Law Commission); CoI Act 1952",
    "sources": "Deccan Chronicle, NorthEast Now, ETV Bharat/PTI (13 Nov 2026)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-07",
+     "q": "Q7",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261116-4",
@@ -3220,7 +3236,13 @@
    ],
    "fact": "12 Nov 2026: NCDRC dismissed Weblink.In (ExportersIndia.com) appeals vs CCPA orders — ₹10 lakh each (₹20 lakh) for listing ammonium nitrate, PETN, picric acid without PESO licences (misleading ad/unfair trade practice); IT Act s. 79 safe harbour rejected; Dial4Trade, Just Dial also penalised",
    "sources": "CrackTarget (16 Nov 2026; single source)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-07",
+     "q": "Q8",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261117-3",
@@ -3286,7 +3308,13 @@
    ],
    "fact": "Mexico-led UN moratorium resolution passed 133–33–16 (as reported); India voted against, as on every such resolution since 2007; rarest-of-rare test — Bachan Singh (1980)",
    "sources": "JKAD World (16 Nov 2026); NEXT IAS headline list (vote count single source)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-07",
+     "q": "Q9",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261117-6",
@@ -3303,7 +3331,13 @@
    ],
    "fact": "Announced 16 Nov 2026 after ICC Board meetings in Bali: Jay Shah re-elected unopposed for a second term (first took office 1 Dec 2024); India hosts 2029 Champions Trophy, co-hosts 2031 ODI WC with Bangladesh; ICC HQ Dubai, founded 1909",
    "sources": "SSBCrack (16 Nov 2026; single source)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-07",
+     "q": "Q10",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261117-7",
@@ -6194,6 +6228,134 @@
      "result": "pending"
     }
    ]
+  },
+  {
+   "id": "ca-20261207-1",
+   "logged": "2026-12-07",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Trial court must ensure legal aid when no lawyer comes forward — sentence suspended, compensation show-cause (Saddam v State of UP, SC 4 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Art 39A",
+    "Art 22",
+    "Art 21",
+    "Amendment: 42nd",
+    "Case: Hussainara Khatoon v State of Bihar (1979)",
+    "Act: Legal Services Authorities Act 1987",
+    "Body: NALSA",
+    "BNS 108",
+    "IPC 306",
+    "IT Act 66D",
+    "Person: J. B. Pardiwala",
+    "Person: K. Vinod Chandran"
+   ],
+   "fact": "4 Dec 2026, Pardiwala & K. Vinod Chandran JJ (MA 3205/2026 in Crl.A. 4621/2026): accused granted SC bail stayed jailed because no lawyer would furnish bail bonds; trial court convicted him (BNS s. 108 abetment of suicide = IPC 306; IT Act s. 66D; 5 yrs RI) the day the release order was passed. SC: trial court had a duty to ensure legal aid; sentence suspended, release on ₹10,000 personal bond; State to show cause on compensation for illegal detention; trial record and report called, listed 14 Dec; copy to Allahabad HC CJ. Static hooks: Art 39A (42nd Am. 1976), Art 22(1), Hussainara Khatoon (1979), LSA Act 1987/NALSA.",
+   "sources": "Verdictum, 4 Dec 2026 — https://www.verdictum.in/supreme-court/no-lawyer-take-up-his-case-government-pleader-1627052",
+   "tests": []
+  },
+  {
+   "id": "ca-20261207-2",
+   "logged": "2026-12-07",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "SC dismisses Art 32 \"short-cut\" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Art 32",
+    "Art 142",
+    "Art 226",
+    "IPC 498A",
+    "BNS 85",
+    "IPC 406",
+    "BNS 316",
+    "Body: Supreme Court Legal Services Committee",
+    "Person: B. V. Nagarathna"
+   ],
+   "fact": "5 Dec 2026, Nagarathna & Devendra Kumar Upadhyaya JJ, W.P.(Crl.) 490/2026: couple and husband's relatives sought, under Arts 32 and 142, quashing of FIR (IPC 498A/406/34 = BNS 85/316(2)/3(5)) and mutual-consent divorce while matters pending before Family Court and HC; held \"a gross abuse of the process\", \"There cannot be a short cut method\"; dismissed with ₹10,000 costs to SC Legal Services Committee within four weeks.",
+   "sources": "Verdictum, 5 Dec 2026 — https://www.verdictum.in/supreme-court/imposes-costs-couple-article-32-plea-matters-pending-family-court-high-court-1627149",
+   "tests": []
+  },
+  {
+   "id": "ca-20261207-3",
+   "logged": "2026-12-07",
+   "kind": "brief",
+   "category": "polity",
+   "label": "132nd Amendment Bill sent to States for ratification (RS Secretariat, announced 4 Dec 2026) — ≥14 of 28 States, UTs excluded, no deadline",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 368",
+    "Event: Constitution (132nd Amendment) Bill 2026",
+    "Person: Kiren Rijiju",
+    "Body: Rajya Sabha"
+   ],
+   "fact": "After LS (1 Dec) and RS (3 Dec) passage, the Rajya Sabha Secretariat asked State legislatures to ratify (announced by Kiren Rijiju, 4 Dec 2026). Art 368(2) proviso: not less than half the States = 14 of 28; UTs do not count; no time limit; ratification by resolution, text cannot be changed; then to the President, who shall assent (24th Am.). New development of ca-20261204-3.",
+   "sources": "ETV Bharat (4–5 Dec 2026) — https://www.etvbharat.com/en/bharat/after-parliament-nod-rajya-sabha-secretariat-asks-states-to-ratify-constitution-132nd-amendment-bill-2026-kiren-rijiju-enn26120500816 ; NationPress 4 Dec 2026 — https://www.nationpress.com/national/132nd-amendment-bill-goes-to-states",
+   "tests": []
+  },
+  {
+   "id": "ca-20261207-4",
+   "logged": "2026-12-07",
+   "kind": "brief",
+   "category": "economy",
+   "label": "RBI hikes repo 50 bps to 6.00% (MPC 2–4 Dec 2026); SDF 5.75, MSF/Bank Rate 6.25; FY27 GDP 7.5%, CPI 5.3%",
+   "topics": [
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Body: RBI",
+    "Body: MPC",
+    "Act: RBI Act 1934",
+    "RBI Act 45ZB",
+    "RBI Act 45ZA",
+    "Person: Sanjay Malhotra"
+   ],
+   "fact": "4 Dec 2026: MPC (Governor Sanjay Malhotra) raised repo by 50 bps from 5.50% to 6.00%; stance calibrated tightening; SDF 5.75%, MSF and Bank Rate 6.25%; FY27 projections GDP 7.5%, CPI 5.3%; penal rates on CRR/SLR shortfall raised. Path: 5.25% (Dec 2025) → 5.50% (9 Oct 2026) → 6.00%. MPC s. 45ZB (6 members, Governor casting vote); target 4% ± 2% (s. 45ZA). Vote split not reported in sources.",
+   "sources": "TaxGuru — https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html ; Upstox live blog 4 Dec 2026 ; Goodreturns (headline 6%, sub-headline inconsistent)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261207-5",
+   "logged": "2026-12-07",
+   "kind": "brief",
+   "category": "reports/indices",
+   "label": "IIAS Governance Index 2026 (first edition) — India 52/164; Denmark 1, Australia 2, Norway 3 (Seoul, Nov 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: IIAS",
+    "Report: IIAS Governance Index"
+   ],
+   "fact": "First IIAS Governance Index unveiled at IIAS conference, Seoul (17–20 Nov 2026), reported 5 Dec: 164 countries, 50 indicators (digital public institutions, trust in governance, public administration, SDGs, rule of law & democracy); Denmark 1, Australia 2, Norway 3, Estonia 4, Finland 5; US 32, Bhutan 43, India 52, China 98, Pakistan 113. IIAS = International Institute of Administrative Sciences, Brussels, founded 1930; India holds IIAS presidency from June 2025 (3 yrs).",
+   "sources": "GKToday 5 Dec 2026 — https://www.gktoday.in/india-ranks-52nd-in-inaugural-iias-governance-index/ ; Adda247 5 Dec 2026 — https://currentaffairs.adda247.com/india-ranks-52nd-in-iias-governance-index-2026-denmark-tops/",
+   "tests": []
+  },
+  {
+   "id": "ca-20261207-6",
+   "logged": "2026-12-07",
+   "kind": "brief",
+   "category": "sports",
+   "label": "Suruchi wins bronze at ISSF World Cup Final, Rome (reported 4 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: ISSF",
+    "Body: NRAI",
+    "Person: Suruchi",
+    "Event: ISSF World Cup Final 2026"
+   ],
+   "fact": "Indian shooter Suruchi won bronze at the season-ending ISSF World Cup Final in Rome (reported 4 Dec 2026; event not stated in source). ISSF HQ Munich; NRAI runs the sport in India.",
+   "sources": "ESPN Indian Sports live, 5 Dec 2026 (single source) — https://www.espn.com/espn/story/_/id/50685435/",
+   "tests": []
   }
  ]
 }

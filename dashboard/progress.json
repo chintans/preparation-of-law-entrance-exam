@@ -1,19 +1,19 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-06",
-   "day": 48,
+   "as_of": "2026-12-07",
+   "day": 49,
    "streak": 3,
    "sessions_graded": 26,
    "reading_level": 1,
    "target_wpm": 180,
-   "days_clat": 0,
+   "days_clat": -1,
    "level_clat": "Borderline",
-   "days_ailet": 7,
+   "days_ailet": 6,
    "level_ailet": "Borderline",
-   "days_cuet": 86,
+   "days_cuet": 85,
    "level_cuet": "Not ready",
-   "days_nlsat": 140,
+   "days_nlsat": 139,
    "level_nlsat": "Not ready",
    "clat_indicative": 0.7437
   }
@@ -433,7 +433,7 @@
    "attempts": 20,
    "correct": 13,
    "next_review": "2026-12-07",
-   "due": false
+   "due": true
   },
   {
    "topic": "LEG-NEW",
