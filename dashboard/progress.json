@@ -1,19 +1,19 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-07",
-   "day": 49,
-   "streak": 3,
+   "as_of": "2026-12-08",
+   "day": 50,
+   "streak": 0,
    "sessions_graded": 26,
    "reading_level": 1,
    "target_wpm": 180,
-   "days_clat": -1,
+   "days_clat": -2,
    "level_clat": "Borderline",
-   "days_ailet": 6,
+   "days_ailet": 5,
    "level_ailet": "Borderline",
-   "days_cuet": 85,
+   "days_cuet": 84,
    "level_cuet": "Not ready",
-   "days_nlsat": 139,
+   "days_nlsat": 138,
    "level_nlsat": "Not ready",
    "clat_indicative": 0.7437
   }
@@ -503,7 +503,7 @@
    "attempts": 43,
    "correct": 34,
    "next_review": "2026-12-08",
-   "due": false
+   "due": true
   },
   {
    "topic": "LEG-CRIM",
