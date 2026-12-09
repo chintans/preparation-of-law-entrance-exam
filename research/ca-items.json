@@ -3465,7 +3465,13 @@
    ],
    "fact": "16 Nov 2026: SC (Dipankar Datta, Sheel Nagu JJ) — discharge of probationer for 'unsuitability' not punitive/stigmatic; stigma only if foundation is misconduct and it carries civil consequences. Art 311(2) inquiry + reasonable opportunity; Art 310 doctrine of pleasure",
    "sources": "LiveLaw 17 Nov 2026, 2026 LiveLaw (SC) 1158",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-09",
+     "q": "surprise Q10",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261118-4",
@@ -3499,7 +3505,13 @@
    ],
    "fact": "Nov 2026: India re-elected to 48-member ITU Council for 2027–30 at PP-26, Doha; on Council since 1952. ITU HQ Geneva, founded 1865 Paris, 194 member States, UN specialised agency",
    "sources": "SSBCrack 17 Nov 2026; INSIGHTS 17 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-09",
+     "q": "surprise Q9",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261118-6",
@@ -3582,7 +3594,13 @@
    ],
    "fact": "18 Nov 2026: SC (Dipankar Datta, Augustine George Masih JJ), UP govt appeals re HC stay of conviction of Abdullah Azam Khan / Tazeen Fatma — stay of conviction cannot be sought merely to contest elections or for political ambition; discretion under s. 389(1) CrPC (s. 430 BNSS) used sparingly; RPA s. 8(3) disqualifies on conviction with ≥2 yrs sentence (+6 yrs after release); Lily Thomas 2013 struck s. 8(4)",
    "sources": "ZoomNews 18 Nov 2026; LiveLaw round-up 18 Nov 2026 (headline); Deccan Herald (headline)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-09",
+     "q": "surprise Q7",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261119-2",
@@ -3623,7 +3641,13 @@
    ],
    "fact": "18 Nov 2026: in the Uddhav faction's challenge to the Maharashtra Speaker's refusal to disqualify Shinde-camp MLAs, Shinde argued skipping a party meeting is not 'voluntarily giving up membership' (Tenth Schedule para 2(1)(a)); para 2(1)(b) whip; para 4 merger 2/3; Speaker decides (Kihoto Hollohan 1992)",
    "sources": "LiveLaw round-up 18 Nov 2026 (headline); Bar & Bench (hearing)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-09",
+     "q": "surprise Q8",
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261119-4",
@@ -4881,6 +4905,11 @@
     {
      "date": "2026-11-26",
      "q": "Q14",
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-09",
+     "q": "surprise Q20",
      "result": "pending"
     }
    ],
@@ -6530,6 +6559,145 @@
     {
      "date": "2026-12-08",
      "q": 18,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261209-1",
+   "kind": "brief",
+   "category": "legal",
+   "label": "CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 324",
+    "Act: CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act 2023",
+    "Case: Anoop Baranwal v Union of India",
+    "Body: Election Commission of India",
+    "Body: Supreme Court"
+   ],
+   "fact": "8 Dec 2026: 5-judge bench (M. M. Sundresh, Manoj Misra, P. B. Varale, Vijay Bishnoi, D. K. Upadhyaya JJ) began hearing challenges to the 2023 Act; committee = PM + Union Cabinet Minister nominated by PM + LoP (LS); CJI dropped. Referred 23 Sep 2026 (Datta/S. C. Sharma JJ split on need); CJI Surya Kant recused. Anoop Baranwal (Mar 2023, 5 judges): PM + LoP + CJI until a law is made. Art 324(2) appointment by President subject to law; 324(5) CEC removal like SC judge.",
+   "sources": "LiveLaw live updates 8 Dec 2026; Dainik Jagran English 8 Dec 2026",
+   "logged": "2026-12-09",
+   "tests": []
+  },
+  {
+   "id": "ca-20261209-2",
+   "kind": "brief",
+   "category": "legal/international",
+   "label": "India–Kenya Extradition Treaty signed; Kenya joins IBCA and ISA (reported 8 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Act: Extradition Act 1962",
+    "Treaty: India–Kenya Extradition Treaty",
+    "Body: International Big Cat Alliance",
+    "Body: International Solar Alliance"
+   ],
+   "fact": "Signed after 4th India–Kenya Joint Commission, New Delhi (reported 8 Dec 2026); Kenya joined IBCA (launched by India 2023, 7 big cats) and ISA (HQ Gurugram; India–France, COP21 2015). Extradition in India: Extradition Act 1962, via MEA; dual criminality. Single source.",
+   "sources": "C4S Courses DCA 8 Dec 2026 (single source)",
+   "logged": "2026-12-09",
+   "tests": []
+  },
+  {
+   "id": "ca-20261209-3",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Commemorative coin for Potti Sriramulu's 125th birth anniversary → Andhra State 1953, first linguistic State",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 3",
+    "Person: Potti Sriramulu",
+    "Act: States Reorganisation Act 1956",
+    "Report: States Reorganisation Commission (Fazl Ali)"
+   ],
+   "fact": "Early Dec 2026: Centre notified a commemorative coin for Potti Sriramulu's 125th birth anniversary (b. 16 Mar 1901); AP CM Naidu welcomed it. He fasted 58 days, died 15 Dec 1952; Andhra State formed 1 Oct 1953 (capital Kurnool), first linguistic State → SRC (Fazl Ali, Panikkar, Kunzru) → SR Act 1956 / 7th Am. (14 States, 6 UTs). New States under Art 3 by simple majority.",
+   "sources": "BankExamsToday 8 Dec 2026; Telangana Today 6 Dec 2026; Deccan Chronicle (headlines); static facts standard reference",
+   "logged": "2026-12-09",
+   "tests": []
+  },
+  {
+   "id": "ca-20261209-4",
+   "kind": "brief",
+   "category": "national/science",
+   "label": "23 more UG quantum teaching labs → 46 (National Quantum Mission, 5 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: Department of Science & Technology",
+    "Person: Jitendra Singh",
+    "Event: National Quantum Mission"
+   ],
+   "fact": "5 Dec 2026: Dr Jitendra Singh launched 23 more undergraduate quantum teaching labs (total 46; reported 17 States + 2 UTs, ~₹1 cr seed each); 1,000-km quantum-secure network. NQM approved Apr 2023, ₹6,003.65 cr, 2023-24 to 2030-31, DST, four thematic hubs.",
+   "sources": "News On AIR 5 Dec 2026; BankExamsToday 8 Dec 2026",
+   "logged": "2026-12-09",
+   "tests": []
+  },
+  {
+   "id": "ca-20261209-5",
+   "kind": "brief",
+   "category": "international/appointments",
+   "label": "Christine Lagarde elected WEF chair (4 Dec 2026); takes over second half of March 2027",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Christine Lagarde",
+    "Body: World Economic Forum",
+    "Body: European Central Bank"
+   ],
+   "fact": "4 Dec 2026: WEF board unanimously chose Lagarde as chair; to take over second half of March 2027 subject to ECB ethics committee; leaves ECB Feb 2027 (before term ends); Larry Fink and André Hoffmann interim co-chairs; Klaus Schwab left Apr 2025. WEF founded 1971, HQ Cologny (Geneva), annual meeting Davos; ECB Frankfurt; Lagarde IMF MD 2011–19.",
+   "sources": "Al Jazeera 4 Dec 2026; The National 4 Dec 2026",
+   "logged": "2026-12-09",
+   "tests": []
+  },
+  {
+   "id": "ca-20261209-6",
+   "kind": "brief",
+   "category": "sports/appointments",
+   "label": "R. P. Singh elected Hockey India President (5 Dec 2026), beat Hitesh Sindwani 48–2",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: R. P. Singh",
+    "Body: Hockey India",
+    "Body: FIH"
+   ],
+   "fact": "5 Dec 2026, New Delhi: former India forward R. P. Singh (UP Hockey; 1986, 1990 World Cups; Asian Games medals 1982/86/90) beat Hitesh Sindwani 48–2; succeeds Dilip Tirkey; term 2026–30; Bhola Nath Singh re-elected Secretary General unopposed; Sekar J Manoharan treasurer. Hockey India formed 2009 (replaced IHF); FIH HQ Lausanne.",
+   "sources": "Outlook India 5 Dec 2026; OdishaBytes 5 Dec 2026",
+   "logged": "2026-12-09",
+   "tests": []
+  },
+  {
+   "id": "static-art143-may",
+   "kind": "static",
+   "category": "polity/static",
+   "label": "Art 143(1) — SC 'may' report its opinion (can decline; Ismail Faruqui 1994); 143(2) 'shall'",
+   "topics": [
+    "GK-POL",
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Art 143",
+    "Case: Ismail Faruqui v Union of India",
+    "Body: Supreme Court"
+   ],
+   "fact": "Art 143(1): on a Presidential reference on a question of law/fact of public importance the SC may report its opinion — discretionary; declined in the Ayodhya reference (Ismail Faruqui, 1994). Art 143(2): pre-Constitution treaty disputes — SC shall report. Opinion is advisory.",
+   "sources": "Constitution of India, Art 143",
+   "logged": "2026-12-09",
+   "tests": [
+    {
+     "date": "2026-12-09",
+     "q": "surprise Q19",
      "result": "pending"
     }
    ]

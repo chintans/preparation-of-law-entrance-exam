@@ -1,19 +1,19 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-08",
-   "day": 50,
+   "as_of": "2026-12-09",
+   "day": 51,
    "streak": 0,
    "sessions_graded": 26,
    "reading_level": 1,
    "target_wpm": 180,
-   "days_clat": -2,
+   "days_clat": -3,
    "level_clat": "Borderline",
-   "days_ailet": 5,
+   "days_ailet": 4,
    "level_ailet": "Borderline",
-   "days_cuet": 84,
+   "days_cuet": 83,
    "level_cuet": "Not ready",
-   "days_nlsat": 138,
+   "days_nlsat": 137,
    "level_nlsat": "Not ready",
    "clat_indicative": 0.7437
   }
@@ -443,7 +443,7 @@
    "attempts": 30,
    "correct": 20,
    "next_review": "2026-12-09",
-   "due": false
+   "due": true
   },
   {
    "topic": "GK-POL",
@@ -453,7 +453,7 @@
    "attempts": 29,
    "correct": 18,
    "next_review": "2026-12-09",
-   "due": false
+   "due": true
   },
   {
    "topic": "GK-ECO",
