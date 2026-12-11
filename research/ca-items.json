@@ -3671,7 +3671,13 @@
    ],
    "fact": "17 Nov 2026: CAQM sub-committee revoked GRAP Stage III (imposed 6 Nov) as AQI fell to 204; Stage I-II continue; 30 Oct construction-dust curb continues. GRAP: I Poor 201-300, II Very Poor 301-400, III Severe 401-450, IV Severe+ >450",
    "sources": "PIB 17 Nov 2026 (PRID 2337619)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-11",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261119-5",
@@ -3803,7 +3809,13 @@
    ],
    "fact": "SC (Dipankar Datta, Satish Chandra Sharma JJ; 2026 INSC 1244, reported 19 Nov 2026) quashed acquisition in 3 villages of Sundergarh, Odisha for Dalmia Cement mining: prior Gram Sabha consent under s. 41(3) RFCTLARR Act 2013 mandatory in Scheduled Areas; s. 2(2)(b) private-company acquisition needs 80% affected families' consent (PPP 70%); Orissa HC 6 Sep 2024 set aside; fresh acquisition allowed",
    "sources": "Verdictum; LiveLaw; Millennium Post",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-11",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261120-2",
@@ -3822,7 +3834,13 @@
    ],
    "fact": "19 Nov 2026: CJI Surya Kant, Joymalya Bagchi, V. Mohana JJ refused to extend to 2026 graduates the one-time deemed one-year practice concession (Bhumika Trust) given to 2025 graduates for Civil Judge (Jr Div); appeal from AP HC; Art 234 recruitment of judicial officers other than district judges, Art 233 district judges",
    "sources": "ThePrint/PTI; LiveLaw",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-11",
+     "q": 9,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261120-3",
@@ -6883,6 +6901,177 @@
     {
      "date": "2026-12-10",
      "q": "Q18",
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261211-1",
+   "logged": "2026-12-11",
+   "kind": "brief",
+   "category": "legal",
+   "label": "Union of India v Mansukh Shah HUF — PMLA s. 42 limitation runs from communication of Tribunal order, not pronouncement/upload (reported 10 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: PMLA 2002",
+    "PMLA 42",
+    "Case: Union of India v Mansukh Shah HUF",
+    "Case: Vijay Madanlal Choudhary v UoI",
+    "Act: Limitation Act 1963",
+    "Act: General Clauses Act 1897"
+   ],
+   "fact": "Bagchi & V. Mohana JJ (2026 LiveLaw (SC) 1276): s. 42 PMLA appeal to HC within 60 days of communication of Appellate Tribunal order (+60 days for sufficient cause, outer 120); communication = delivery/registered post/affixation, email can count; registered post to correct address deemed served on dispatch (s. 27 GCA); appeal filed on date of presentation; PMLA special law under s. 29(2) Limitation Act; Gujarat HC orders set aside, remanded.",
+   "sources": "Verdictum 10 Dec 2026; LiveLaw 10 Dec 2026; Deccan Herald 10 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261211-2",
+   "logged": "2026-12-11",
+   "kind": "brief",
+   "category": "legal",
+   "label": "CJI Surya Kant: 'high time' for an All India Judicial Service (10 Dec 2026) — Art 312",
+   "topics": [
+    "LEG-NEW",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 312",
+    "Art 233",
+    "Art 234",
+    "Art 236",
+    "Body: All India Judicial Service",
+    "Person: Surya Kant",
+    "Event: 42nd Amendment"
+   ],
+   "fact": "10 Dec 2026, CJI Surya Kant, Bagchi & V. Mohana JJ, hearing UP Higher Judicial Service direct-recruitment plea (83 vacancies, few selected): UPSC-like body could hold all-India exam with State consent; no direction, matter back to HC. Art 312: RS resolution by 2/3 present & voting; 42nd Am. 1976 added AIJS; 312(3) no post below district judge (Art 236); Art 233 district judges appointed by Governor in consultation with HC.",
+   "sources": "Bar & Bench 10 Dec 2026; Deccan Herald 10 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261211-3",
+   "logged": "2026-12-11",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Winter Session summoned for 21–30 Dec 2026; Monsoon Session prorogued (announced 5 Dec 2026) — Art 85",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 85",
+    "Art 107",
+    "Person: Kiren Rijiju",
+    "Person: Droupadi Murmu",
+    "Event: Winter Session 2026"
+   ],
+   "fact": "5 Dec 2026: Rijiju announced President-approved Winter Session 21–30 Dec 2026 (RS meets 21 Dec 11 AM); Monsoon Session prorogued (NationPress). Art 85(1) President summons, gap ≤ 6 months; 85(2) President prorogues and dissolves LS; adjournment sine die by presiding officer; prorogation does not lapse Bills, LS dissolution does (Art 107(5)). New development of ca-20261124-3.",
+   "sources": "NationPress 5 Dec 2026; The News Mill 5 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261211-4",
+   "logged": "2026-12-11",
+   "kind": "brief",
+   "category": "economy",
+   "label": "Cabinet approves Sagarmala 2.0 — ₹8,872.85 cr over 10 years (FY27–FY36) (9 Dec 2026)",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: Ministry of Ports, Shipping and Waterways",
+    "Event: Sagarmala 2.0",
+    "Event: Sagarmala"
+   ],
+   "fact": "9 Dec 2026 Cabinet: Sagarmala 2.0, ₹8,872.85 crore, FY 2026-27 to 2035-36; central assistance up to 50% of project cost (100% island development), challenge mode with State/UT MoUs; ~160 MTPA new port capacity, 18 island projects (A&N, Lakshadweep). Sagarmala approved 2015, port-led development.",
+   "sources": "Legacy IAS PIB summaries 10 Dec 2026 (PIB)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261211-5",
+   "logged": "2026-12-11",
+   "kind": "brief",
+   "category": "international",
+   "label": "Navi Pillay receives 2026 Nobel Peace Prize, Oslo City Hall (10 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Navi Pillay",
+    "Body: Norwegian Nobel Committee",
+    "Event: Nobel Peace Prize 2026",
+    "Body: ICTR",
+    "Body: OHCHR"
+   ],
+   "fact": "10 Dec 2026: South African jurist Navi Pillay (85; Tamil roots, Dindigul) received Nobel Peace Prize (announced 9 Oct 2026) 'for her efforts to promote peace and international law'; chair Jørgen Watne Frydnes; Oslo City Hall. UN High Commissioner for Human Rights 2008–14; ICTR judge/president; ICC judge. Peace Prize in Oslo, others Stockholm; 10 Dec = Human Rights Day (UDHR 1948).",
+   "sources": "Euronews 10 Dec 2026; ETV Bharat 10 Dec 2026; Wikipedia 2026 Nobel Peace Prize",
+   "tests": []
+  },
+  {
+   "id": "ca-20261211-6",
+   "logged": "2026-12-11",
+   "kind": "brief",
+   "category": "sports",
+   "label": "Javokhir Sindarov (Uzbekistan) clinches World Chess Championship 2026 v D. Gukesh, Geneva (Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Javokhir Sindarov",
+    "Person: D. Gukesh",
+    "Body: FIDE",
+    "Event: World Chess Championship 2026"
+   ],
+   "fact": "Sindarov won G12 on his 21st birthday (8 Dec), needed only a draw; live headlines 10 Dec: 'Draw agreed, Sindarov clinches world title' (ChessBase), 'Sindarov beats Gukesh' (ESPN); first world champion from Uzbekistan; prize fund US$2.5 m; final score unconfirmed. Gukesh youngest undisputed champion (beat Ding Liren, Singapore 2024). FIDE HQ Lausanne, founded 1924. New development of ca-20261208-5.",
+   "sources": "ChessBase live; ESPN live; Wikipedia WCC 2026",
+   "tests": []
+  },
+  {
+   "id": "static-art142",
+   "logged": "2026-12-11",
+   "kind": "static",
+   "category": "polity",
+   "label": "Art 142 — SC may pass any decree/order necessary for complete justice (cf. 141, 144, 137)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 142",
+    "Art 141",
+    "Art 144",
+    "Art 137"
+   ],
+   "fact": "Art 142(1): SC may pass such decree or make such order as is necessary for doing complete justice in any cause or matter pending before it, enforceable throughout India. Art 141 SC law binds all courts; Art 144 all authorities act in aid of SC; Art 137 review.",
+   "sources": "Constitution of India",
+   "tests": [
+    {
+     "date": "2026-12-11",
+     "q": 19,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art352-history",
+   "logged": "2026-12-11",
+   "kind": "static",
+   "category": "polity",
+   "label": "National Emergency proclaimed three times: 1962, 1971, 1975",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 352",
+    "Event: Emergency 1975",
+    "Event: 44th Amendment"
+   ],
+   "fact": "Art 352 Proclamations: 26 Oct 1962 (Chinese aggression), 3 Dec 1971 (Indo-Pak war), 25 Jun 1975 (internal disturbance). 1965 war within the still-operative 1962 Proclamation. 44th Am. 1978 replaced 'internal disturbance' with 'armed rebellion'.",
+   "sources": "Constitution of India; standard reference",
+   "tests": [
+    {
+     "date": "2026-12-11",
+     "q": 20,
      "result": "pending"
     }
    ]
