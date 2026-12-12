@@ -3859,7 +3859,13 @@
    ],
    "fact": "19 Nov 2026: SC asked ECI to verify complaint that false Form 7 (objection/deletion) applications were filed to delete Mustafabad voters in Delhi SIR; Art 324 superintendence of rolls; electoral rolls under RPA 1950, conduct of elections RPA 1951",
    "sources": "LiveLaw SC round-up 19 Nov 2026 (headline only)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-12",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261120-4",
@@ -3895,7 +3901,13 @@
    ],
    "fact": "CCPI 2027 released at COP31 Antalya (~11 Nov 2026) by Germanwatch and NewClimate Institute: India 28th, score 60.85 (23rd previous edition; 10th in CCPI 2025), rating medium; top three places vacant; Denmark highest-ranked (4th); 64 countries + EU",
    "sources": "Down To Earth; ThePrint",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-12",
+     "q": 5,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261120-6",
@@ -6777,8 +6789,8 @@
     "Person: Sheikh Hasina",
     "Person: H. D. Deve Gowda"
    ],
-   "fact": "Signed 12 Dec 1996, New Delhi, PMs Deve Gowda and Sheikh Hasina; 30 years, no automatic renewal (mutual consent); lean season 1 Jan–31 May at Farakka Barrage (WB). Bangladesh letters unanswered; MEA (1 Dec) says talks belong in Joint Rivers Commission (1972). Hooks: Art 253 treaty-implementing laws; Art 51(c); Indus Waters Treaty 1960 in abeyance since Apr 2025.",
-   "sources": "Organiser 9 Dec 2026; Outlook India 7 Dec 2026",
+   "fact": "Signed 12 Dec 1996, New Delhi, PMs Deve Gowda and Sheikh Hasina; 30 years, no automatic renewal (mutual consent); lean season 1 Jan–31 May at Farakka Barrage (WB). Bangladesh letters unanswered; MEA (1 Dec) says talks belong in Joint Rivers Commission (1972). Hooks: Art 253 treaty-implementing laws; Art 51(c); Indus Waters Treaty 1960 in abeyance since Apr 2025. Update: expiry date 12 Dec 2026 confirmed; as of 8 Dec no renewal/interim arrangement announced; India replied 7 Dec; renewal by mutual consent under Art 12 of the treaty (Dhaka Tribune; Reuters).",
+   "sources": "Organiser 9 Dec 2026; Outlook India 7 Dec 2026; Dhaka Tribune 8 Dec 2026; Reuters via Kathmandu Post 8 Dec 2026",
    "tests": []
   },
   {
@@ -6795,8 +6807,8 @@
     "Art 368(2) proviso",
     "Event: 132nd Amendment Bill"
    ],
-   "fact": "8 Dec 2026: Maharashtra Assembly and Council ratified the 132nd Amendment Bill (delimitation + 33% women's reservation) by voice vote; 6th State (FPJ). Art 368(2) proviso: amendments touching representation of States in Parliament need ratification by ≥ half the States (14 of 28), no deadline.",
-   "sources": "ThePrint 8 Dec 2026; Free Press Journal 8 Dec 2026",
+   "fact": "8 Dec 2026: Maharashtra Assembly and Council ratified the 132nd Amendment Bill (delimitation + 33% women's reservation) by voice vote; 6th State (FPJ). Art 368(2) proviso: amendments touching representation of States in Parliament need ratification by ≥ half the States (14 of 28), no deadline. Update (newsonair 9 Dec): 9 States by 9 Dec — AP, Assam (first), Bihar, MP, Manipur, Maharashtra, Mizoram, Meghalaya, Arunachal; Nagaland, Sikkim, Tripura (and Delhi UT) listed for 11 Dec.",
+   "sources": "ThePrint 8 Dec 2026; Free Press Journal 8 Dec 2026; News On AIR 9 Dec 2026 https://newsonair.gov.in/mizoram-meghalaya-arunachal-pradesh-ratify-constitution-132nd-amendment-bill-2026/",
    "tests": []
   },
   {
@@ -7072,6 +7084,54 @@
     {
      "date": "2026-12-11",
      "q": 20,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art75-3",
+   "logged": "2026-12-12",
+   "kind": "static",
+   "category": "polity",
+   "label": "Art 75(3) — Council of Ministers collectively responsible to the Lok Sabha (not Parliament)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 75",
+    "Art 75(3)",
+    "Art 164(2)"
+   ],
+   "fact": "Art 75(3): the Council of Ministers shall be collectively responsible to the House of the People. No-confidence motions lie only in the Lok Sabha. State analogue: Art 164(2) — responsible to the Legislative Assembly.",
+   "sources": "Constitution of India, Arts 75(3), 164(2)",
+   "tests": [
+    {
+     "date": "2026-12-12",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art356-otherwise",
+   "logged": "2026-12-12",
+   "kind": "static",
+   "category": "polity",
+   "label": "Art 356(1) — President's Rule on the Governor's report 'or otherwise'",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 356",
+    "Art 356(1)",
+    "Case: S. R. Bommai"
+   ],
+   "fact": "Art 356(1): if the President, on receipt of a report from the Governor of a State or otherwise, is satisfied that the government of the State cannot be carried on in accordance with the Constitution, he may proclaim President's Rule; Parliament's approval follows within 2 months; Bommai (1994) — satisfaction reviewable, majority tested on the floor.",
+   "sources": "Constitution of India, Art 356(1); S. R. Bommai v UoI (1994)",
+   "tests": [
+    {
+     "date": "2026-12-12",
+     "q": 8,
      "result": "pending"
     }
    ]
