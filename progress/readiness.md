@@ -1,5 +1,20 @@
 # Readiness report
 
+## Headline update — after the Day-54 AILET warm-up (12 Dec, graded 2026-12-13, AILET day)
+
+**AILET readiness: Borderline (CA & GK Amber) — projected 75.1%** (from 75.7%). No RAG change, but **CA & GK has slid to a projected 45.0%** (56% accuracy) —
+on the Red line. Reasoning 3/3 today (including the s. 4/s. 5 revocation clock he had missed five times) and English 1/1; CA/GK 1/4 (CCPI rank, Form 7, Art 75(3)).
+CLAT CA also down to 46.8% projected (Amber). No reading drill.
+
+| Exam | Section | Accuracy (last 40) | Projected | Coverage | RAG |
+|---|---|---|---|---|---|
+| AILET | English | 84% | 79.6% | 2/3 | Green |
+| AILET | CA & GK | 56% | 45.0% | 4/4 | **Amber (at the Red line)** |
+| AILET | Reasoning | 88% | 84.7% | 6/7 | Green |
+| CLAT | Current Affairs | 57% | 46.8% | 3/3 | Amber |
+| NLSAT | CA/GK | 57% | 46.8% | 3/3 | Amber |
+| CUET | GK | 57% | 45.9% | 3/3 | Amber |
+
 ## Headline update — after the Day-26 NLSAT set (14 Nov, graded 2026-12-06, CLAT day)
 
 **NLSAT readiness: Not ready** (Part B untested) — and Part A **CA/GK has slipped Green → Amber** (64% accuracy, projected 55%) as the late-graded

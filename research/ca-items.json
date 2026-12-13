@@ -3863,7 +3863,8 @@
     {
      "date": "2026-12-12",
      "q": 6,
-     "result": "pending"
+     "result": "wrong",
+     "chose": "Form 7 = correct entries (that is Form 8)"
     }
    ]
   },
@@ -3905,7 +3906,8 @@
     {
      "date": "2026-12-12",
      "q": 5,
-     "result": "pending"
+     "result": "wrong",
+     "chose": "Denmark ranked first (it was 4th; top 3 vacant)"
     }
    ]
   },
@@ -7108,7 +7110,8 @@
     {
      "date": "2026-12-12",
      "q": 7,
-     "result": "pending"
+     "result": "wrong",
+     "chose": "responsible to both Houses of Parliament"
     }
    ]
   },
@@ -7132,7 +7135,7 @@
     {
      "date": "2026-12-12",
      "q": 8,
-     "result": "pending"
+     "result": "right"
     }
    ]
   }

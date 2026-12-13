@@ -36,9 +36,9 @@
     }
   },
   "calendar_last_verified": "2026-12-13",
-  "sessions_completed": 26,
-  "streak": 0,
-  "last_session": "2026-11-14",
+  "sessions_completed": 27,
+  "streak": 1,
+  "last_session": "2026-12-12",
   "pending_session": null,
   "sessions_since_surprise": 1,
   "last_session_type": "exam-day",
@@ -101,16 +101,17 @@
     },
     "ENG-GRM": {
       "mastery": 100,
-      "attempts": 3,
-      "correct": 3,
+      "attempts": 4,
+      "correct": 4,
       "recent": [
+        1,
         1,
         1,
         1
       ],
-      "last_seen": "2026-11-12",
-      "interval_days": 6,
-      "next_review": "2026-11-18"
+      "last_seen": "2026-12-12",
+      "interval_days": 12,
+      "next_review": "2026-12-25"
     },
     "HIN": {
       "mastery": 0,
@@ -122,11 +123,10 @@
       "next_review": null
     },
     "GK-CA": {
-      "mastery": 70,
-      "attempts": 20,
+      "mastery": 64,
+      "attempts": 21,
       "correct": 13,
       "recent": [
-        0,
         1,
         1,
         0,
@@ -145,11 +145,12 @@
         1,
         1,
         1,
+        0,
         0
       ],
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-12",
       "interval_days": 1,
-      "next_review": "2026-12-07"
+      "next_review": "2026-12-14"
     },
     "LEG-NEW": {
       "mastery": 59,
@@ -182,9 +183,9 @@
       "next_review": "2026-12-09"
     },
     "GK-POL": {
-      "mastery": 70,
-      "attempts": 29,
-      "correct": 18,
+      "mastery": 59,
+      "attempts": 32,
+      "correct": 19,
       "recent": [
         1,
         1,
@@ -193,9 +194,6 @@
         1,
         1,
         1,
-        1,
-        1,
-        1,
         0,
         1,
         1,
@@ -205,11 +203,14 @@
         1,
         1,
         1,
-        0
+        0,
+        0,
+        0,
+        1
       ],
-      "last_seen": "2026-12-06",
-      "interval_days": 3,
-      "next_review": "2026-12-09"
+      "last_seen": "2026-12-12",
+      "interval_days": 1,
+      "next_review": "2026-12-14"
     },
     "GK-ECO": {
       "mastery": 83,
@@ -285,15 +286,14 @@
       "next_review": "2026-12-18"
     },
     "LEG-CONT": {
-      "mastery": 84,
-      "attempts": 43,
-      "correct": 34,
+      "mastery": 86,
+      "attempts": 44,
+      "correct": 35,
       "recent": [
         1,
         1,
         1,
         1,
-        1,
         0,
         1,
         1,
@@ -304,15 +304,16 @@
         1,
         1,
         0,
+        1,
         1,
         1,
         1,
         1,
         1
       ],
-      "last_seen": "2026-11-08",
+      "last_seen": "2026-12-12",
       "interval_days": 30,
-      "next_review": "2026-12-08"
+      "next_review": "2027-01-12"
     },
     "LEG-CRIM": {
       "mastery": 100,
@@ -360,13 +361,12 @@
       "next_review": null
     },
     "LR-CR": {
-      "mastery": 81,
-      "attempts": 27,
-      "correct": 21,
+      "mastery": 83,
+      "attempts": 28,
+      "correct": 22,
       "recent": [
         1,
         1,
-        1,
         0,
         0,
         1,
@@ -382,12 +382,13 @@
         1,
         1,
         0,
+        1,
         1,
         1
       ],
-      "last_seen": "2026-12-06",
-      "interval_days": 12,
-      "next_review": "2026-12-18"
+      "last_seen": "2026-12-12",
+      "interval_days": 24,
+      "next_review": "2027-01-06"
     },
     "LR-ARG": {
       "mastery": 100,
@@ -402,9 +403,9 @@
       "next_review": "2026-11-15"
     },
     "LR-ANA": {
-      "mastery": 56,
-      "attempts": 9,
-      "correct": 5,
+      "mastery": 64,
+      "attempts": 10,
+      "correct": 6,
       "recent": [
         0,
         1,
@@ -414,11 +415,12 @@
         0,
         1,
         1,
-        0
+        0,
+        1
       ],
-      "last_seen": "2026-11-12",
-      "interval_days": 1,
-      "next_review": "2026-11-13"
+      "last_seen": "2026-12-12",
+      "interval_days": 2,
+      "next_review": "2026-12-15"
     },
     "QT-ARITH": {
       "mastery": 80,
@@ -509,10 +511,6 @@
       "due": "2026-11-11"
     },
     {
-      "topic": "LR-ANA",
-      "due": "2026-11-13"
-    },
-    {
       "topic": "ENG-VOC",
       "due": "2026-11-14"
     },
@@ -525,23 +523,7 @@
       "due": "2026-11-15"
     },
     {
-      "topic": "ENG-GRM",
-      "due": "2026-11-18"
-    },
-    {
-      "topic": "GK-CA",
-      "due": "2026-12-07"
-    },
-    {
-      "topic": "LEG-CONT",
-      "due": "2026-12-08"
-    },
-    {
       "topic": "LEG-NEW",
-      "due": "2026-12-09"
-    },
-    {
-      "topic": "GK-POL",
       "due": "2026-12-09"
     },
     {
@@ -557,11 +539,19 @@
       "due": "2026-12-12"
     },
     {
-      "topic": "LEG-PRIN",
-      "due": "2026-12-18"
+      "topic": "GK-CA",
+      "due": "2026-12-14"
     },
     {
-      "topic": "LR-CR",
+      "topic": "GK-POL",
+      "due": "2026-12-14"
+    },
+    {
+      "topic": "LR-ANA",
+      "due": "2026-12-15"
+    },
+    {
+      "topic": "LEG-PRIN",
       "due": "2026-12-18"
     },
     {
@@ -573,8 +563,20 @@
       "due": "2026-12-18"
     },
     {
+      "topic": "ENG-GRM",
+      "due": "2026-12-25"
+    },
+    {
       "topic": "ENG-RC",
       "due": "2027-01-05"
+    },
+    {
+      "topic": "LR-CR",
+      "due": "2027-01-06"
+    },
+    {
+      "topic": "LEG-CONT",
+      "due": "2027-01-12"
     }
   ],
   "tests": [
@@ -1509,18 +1511,61 @@
       },
       "graded_on": "2026-12-06",
       "note": "Day-26 NLSAT causal-argument set answered on CLAT day 12:39-12:52 (13 min incl. 2:21 read; ~53 s/Q vs 60). R 2:21 on 400 words = 170 wpm vs 180 (passage 4/5). Weaken/strengthen/assumption/paradox/selection 6/6; missed Q5 (chose invented-figures option C over the 'fair concern, but' safeguard reading A). Finder reward clause right. Misses Q9 Delimitation Act (chose RPA 1950) and Q12 Art 359 (chose Arts 14 & 19; answer 20 & 21)."
+    },
+    {
+      "date": "2026-12-12",
+      "type": "day-before",
+      "exam": "AILET",
+      "topic": "REVISION (AILET day-before warm-up)",
+      "questions": 8,
+      "correct": 5,
+      "wrong": 3,
+      "unanswered": 0,
+      "raw": 5,
+      "net": 4.25,
+      "max": 8,
+      "minutes": null,
+      "surprise": false,
+      "per_topic": {
+        "LEG-CONT": [
+          1,
+          1
+        ],
+        "ENG-GRM": [
+          1,
+          1
+        ],
+        "LR-ANA": [
+          1,
+          1
+        ],
+        "LR-CR": [
+          1,
+          1
+        ],
+        "GK-CA": [
+          0,
+          1
+        ],
+        "GK-POL": [
+          1,
+          3
+        ]
+      },
+      "graded_on": "2026-12-13",
+      "note": "Day-54 warm-up answered morning of AILET day (no times). Reasoning 3/3 incl. s.4/s.5 revocation clock (first clean answer after five misses), English 1/1; CA/GK 1/4: Q5 CCPI chose 'Denmark first' (Denmark top-ranked but 4th; top 3 vacant), Q6 Form 7 chose 'correct entries' (Form 8), Q7 Art 75(3) chose 'both Houses' (Lok Sabha only); Q8 Art 356(1) 'or otherwise' right."
     }
   ],
   "readiness": {
     "CLAT": {
-      "level": "Borderline (CA Amber 60%; English, Legal, Logical, Quant Green; Logical & Quant coverage just at 50%)",
-      "projection_pct": 74.4,
-      "updated": "2026-12-06"
+      "level": "Borderline (CA Amber 46.8%; English, Legal, Logical, Quant Green; indicative 72.6%)",
+      "projection_pct": 72.6,
+      "updated": "2026-12-13"
     },
     "AILET": {
-      "level": "Borderline (CA & GK Amber 52%; English, Reasoning Green; proj. 75.7%)",
-      "projection_pct": 75.7,
-      "updated": "2026-12-06"
+      "level": "Borderline (CA & GK Amber, projected 45.0% — at the Red line; English 79.6%, Reasoning 84.7% Green; proj. 75.1%)",
+      "projection_pct": 75.1,
+      "updated": "2026-12-13"
     },
     "CUET": {
       "level": "Not ready (Reasoning Amber 58%, GK Amber 57%; Aptitude now Green on 8 Q; Language, Computer Green) — coverage thin",
@@ -1907,11 +1952,12 @@
     ],
     "weak_units": [
       1,
-      3
+      3,
+      17
     ],
     "last_capsule": "2026-12-12",
     "repeat_pending": false,
-    "note": "Started 8 Nov 2026 at Chintan's request. Units 1 (Art 131/143) and 3 (Art 356 numbers) seeded as weak from Day-15 misses; unit 2 (Art 200) also missed — taught on day 2 of the track. 9 Nov: unit 1 capsule taught; Q11 (Art 226 wider) and Q12 (Art 145(3)) both right → unit 1 removed from weak_units. 10 Nov: unit 2 capsule (Governor & assent) taught; Q11 Art 200 proviso, Q12 Art 356(3) recall (weak unit 3). Graded 10 Nov: Q11 Art 200 proviso right (first time); Q12 Art 356(3) wrong again (six months) — unit 3 stays weak. 11 Nov: unit 3 capsule (Emergency numbers, ladder 1-2-6-3) taught; Q11 Art 352 vs 356 approval windows, Q12 B. P. Singhal recall (unit 2). Graded 12 Nov: Q11 Art 352 one month vs 356 two months right (1 of 2 needed to clear unit 3 from weak_units); Q12 B. P. Singhal right. 12 Nov: unit 4 capsule (Preamble) taught before a CLAT surprise test; Q21 Art 356(3) two months (weak unit 3), Q22 Art 141 (unit 1). 13 Nov: 12 Nov session missed → unit 4 (Preamble) repeated once (cursor stays 5, repeat done); Q11 42nd Am. words (static-preamble-42), Q12 Art 356 two-month approval / six-month extensions recast (weak unit 3). 14 Nov: 13 Nov session (unit 4 repeat) also missed — unit 4 had already had its one repeat, so moved on: unit 5 (FR map) taught; Q11 Art 300A (static-art300a), Q12 Art 359 — Arts 20 & 21 not suspendable (weak unit 3, static-art359). 15 Nov: 14 Nov session (unit 5) missed → unit 5 repeated once (cursor stays 6, repeat done); Q16 citizens-only rights (static-fr-citizens), Q17 Art 356 beyond one year (weak unit 3, static-art352-356). 16 Nov: 15 Nov session (unit 5 repeat) missed — unit 5 already repeated once, so moved on: unit 6 (Arts 14–18) taught; Q13 103rd Am. 15(6)/16(6) (static-ews-103), Q14 Art 360 continues until revoked (weak unit 3, static-art360). 17 Nov: 16 Nov session (unit 6) missed → unit 6 repeated once (cursor stays 7, repeat done); Q13 Art 18 Balaji Raghavan (static-art18-titles), Q14 Art 360 carried (weak unit 3, static-art360). 18 Nov: 17 Nov session (unit 6 repeat) missed — unit 6 had already had its one repeat, so moved on: unit 7 (Art 19) taught; Q13 Shreya Singhal (static-art19-66a), Q14 Art 356 beyond one year (static-art356-1yr, weak unit 3). Cursor → 8. 19 Nov: 18 Nov missed → unit 7 (Art 19) repeated once as recall questions (cursor stays 8); Q13 19(2) grounds (static-art19-2-grounds), Q14 Art 358 armed-rebellion (static-art358, weak unit 3). 20 Nov: 19 Nov (unit 7 repeat) missed — unit 7 had already had its one repeat, so moved on: unit 8 (Arts 20–22) taught; Q13 Art 20(2) vs departmental action (static-art20-2), Q14 Art 359 — 20 & 21 not suspendable (weak unit 3, static-art359). Cursor → 9. 21 Nov: 20 Nov (unit 8) missed → unit 8 repeated once before an AILET surprise test (cursor stays 9, repeat done; D. K. Basu as the case); Q21 Art 352 one month/special majority (weak unit 3, static-art352-approval), Q22 Romesh Thappar 19(1)(a) (unit 7, static-art19-press). 22 Nov: 21 Nov (unit 8 repeat) missed — unit 8 already had its one repeat, so moved on: unit 9 (Art 21) taught; Q16 Art 21A/86th Am. (static-art21a), Q17 S. R. Bommai (weak unit 3, static-bommai). Cursor → 10. 23 Nov: 22 Nov (unit 9) missed → unit 9 repeated once (second pass: rights read into Art 21; D. K. Basu as the case); cursor stays 10, repeat done. Q13 Olga Tellis — livelihood (static-olga-tellis), Q14 44th Am. 'armed rebellion' in Art 352 (weak unit 3, static-art352-armed-rebellion). 24 Nov: 23 Nov (unit 9 repeat) missed — unit 9 already had its one repeat, so moved on: unit 10 (Arts 23–30) taught before a CLAT surprise test; Q21 Art 360 two-month simple-majority approval (weak unit 3, static-art360-approval), Q22 Maneka Gandhi (unit 9, static-maneka). Cursor → 11. 25 Nov: 24 Nov (unit 10) missed → unit 10 repeated once (second pass: who holds each right; Arts 27, 28 tiers, 30(1A); Bijoe Emmanuel as the case); cursor stays 11, repeat done. Q13 Art 29 any section of citizens (static-art29-citizens), Q14 Art 352(3) Cabinet decision in writing (weak unit 3, static-art352-cabinet). 26 Nov: 25 Nov (unit 10 repeat) missed — unit 10 already had its one repeat, so moved on: unit 11 (Writs) taught; Q13 prohibition before decision (static-writ-prohibition), Q14 Art 356(5) beyond one year (weak unit 3, static-art356-5). Cursor → 12. 27 Nov: 26 Nov (unit 11) missed → unit 11 repeated once (second pass: standing, Art 226 reach, L. Chandra Kumar); cursor stays 12, repeat done. Q13 quo warranto any person (static-quo-warranto), Q14 Art 352 LS revocation (weak unit 3, static-art352-revoke). 28 Nov: 27 Nov (unit 11 repeat) missed — unit 11 already had its one repeat, so moved on: unit 12 (DPSPs & Duties) taught before a CLAT surprise test; Q20 Art 356 max 3 years (weak unit 3, static-art356-3yr), Q21 mandamus not against President/Governor — Art 361 (unit 11, static-mandamus-361). Cursor → 13. 29 Nov: 28 Nov (unit 12) missed → unit 12 repeated once (second pass: 31C, Champakam Dorairajan, amendment map); cursor stays 13, repeat done. Q20 43B by 97th Am. (static-dpsp-amendments, new), Q21 Art 356(3) two months (weak unit 3, static-art356 — re-test of his twice-wrong 'six months'). 30 Nov: 29 Nov (unit 12 repeat) missed — unit 12 already had its one repeat, so moved on: unit 13 (basic-structure line) taught; Q16 I. R. Coelho cut-off 24 Apr 1973 (static-coelho), Q17 Art 360(4)(b) judges' salaries (weak unit 3, static-art360-salaries). Cursor → 14. 1 Dec: 30 Nov (unit 13) missed → unit 13 repeated once (second pass: what is in the basic structure — Kesavananda list, Raj Narain, Minerva balance, Waman Rao, Bommai, L. Chandra Kumar); cursor stays 14, repeat done. Q16 Minerva FR–DPSP balance (static-minerva-balance), Q17 Art 356(3) two months (weak unit 3, static-art356). 2 Dec: 1 Dec (unit 13 repeat) missed — unit 13 already had its one repeat, so moved on: unit 14 (amendment procedure & landmark amendments) taught; Q16 Art 368(2) two-limb special majority (static-art368-special-majority, new), Q17 Art 352 one month/special majority (weak unit 3, static-art352-approval). Cursor → 15. 3 Dec: 2 Dec (unit 14 first pass) missed → unit 14 repeated once (second pass: three routes/majorities, ratification list, Kesavananda/Minerva limits); cursor stays 15, repeat done. Q17 Art 4(2) simple majority, not Art 368 (static-art4-not-amendment, new); Q18 weak unit 3 — Art 360 continues until revoked (static-art360-indefinite, new). 4 Dec: unit 15 (President) taught (3 Dec, the unit-14 repeat, was missed → move on). Cursor → 16. 5 Dec: day before CLAT → top-10 Articles & numbers recap (units 1–15), no new unit; 4 Dec (unit 15) missed → repeat_pending set, unit 15 repeats at next capsule (7 Dec). Cursor stays 16. Q7 Art 368(2) proviso ratification (static-art368-ratification, new), Q8 weak unit 3 Art 356 three-year cap (static-art356-3yr). Graded 6 Dec (12 Nov set): Q21 Art 356 two months WRONG (chose one month = Art 352) — unit 3 stays weak, clearance count reset; Q22 Art 141 WRONG (chose 144) — unit 1 back on weak_units. Graded 6 Dec (13 Nov set): Q11 Preamble 42nd Am. words right (unit 4); Q12 Art 356 two-month approval / six-month extensions RIGHT — first correct after three misses; unit 3 needs one more later correct to leave weak_units. Graded 6 Dec (14 Nov set): Q11 Art 300A right (unit 5); Q12 Art 359 wrong (chose Arts 14 & 19) — unit 3 stays weak. 7 Dec: unit 15 (President) repeated once (second pass: Arts 62, 71, 111, 161, 123; Krishna Kumar Singh) before an AILET surprise; cursor 16 next. Recall Q19 Art 359 (unit 3), Q20 Art 141 (unit 1). 8 Dec: 7 Dec surprise (unit 15 second pass) missed, but unit 15 already had its one repeat → moved on to unit 16 (Vice-President); cursor → 17. Q17 VP electorate (static-vp-electorate), Q18 weak unit 1 Art 136(2) (static-art136). 9 Dec: 8 Dec (unit 16 first pass) missed → unit 16 repeated once (second pass: Arts 63, 67(a), 69, 71, 91–92(2), 97; 2025 election 452–300) before an AILET surprise; cursor stays 17 (repeat done). Recall Q19 weak unit 1 Art 143(1) 'may' (static-art143-may, new), Q20 weak unit 3 Art 356(5) (static-art356-5, also pending from 26 Nov). 10 Dec: unit 17 (PM & Council of Ministers) taught; 9 Dec missed but unit 16 had already had its repeat → no repeat; cursor → 18. Q17 Art 75(1A), Q18 weak unit 1 Art 32(3). 11 Dec: 10 Dec (unit 17 first pass) missed → unit 17 repeated once (second pass: Arts 75(4), 76, 77(3), 164(1A), 164(1) proviso; Ram Jawaya Kapur 1955) before an AILET surprise; cursor stays 18 (repeat done). Recall Q19 weak unit 1 Art 142 (static-art142, new), Q20 weak unit 3 Emergency proclaimed 1962/1971/1975 (static-art352-history, new). 12 Dec (day before AILET): top-10 recap of units 1–17; 11 Dec missed but unit 17 already repeated → no repeat; cursor stays 18 (13 Dec exam day, no capsule). Q7 Art 75(3) (static-art75-3, new), Q8 weak unit 3 Art 356(1) 'or otherwise' (static-art356-otherwise, new)."
+    "note": "Started 8 Nov 2026 at Chintan's request. Units 1 (Art 131/143) and 3 (Art 356 numbers) seeded as weak from Day-15 misses; unit 2 (Art 200) also missed — taught on day 2 of the track. 9 Nov: unit 1 capsule taught; Q11 (Art 226 wider) and Q12 (Art 145(3)) both right → unit 1 removed from weak_units. 10 Nov: unit 2 capsule (Governor & assent) taught; Q11 Art 200 proviso, Q12 Art 356(3) recall (weak unit 3). Graded 10 Nov: Q11 Art 200 proviso right (first time); Q12 Art 356(3) wrong again (six months) — unit 3 stays weak. 11 Nov: unit 3 capsule (Emergency numbers, ladder 1-2-6-3) taught; Q11 Art 352 vs 356 approval windows, Q12 B. P. Singhal recall (unit 2). Graded 12 Nov: Q11 Art 352 one month vs 356 two months right (1 of 2 needed to clear unit 3 from weak_units); Q12 B. P. Singhal right. 12 Nov: unit 4 capsule (Preamble) taught before a CLAT surprise test; Q21 Art 356(3) two months (weak unit 3), Q22 Art 141 (unit 1). 13 Nov: 12 Nov session missed → unit 4 (Preamble) repeated once (cursor stays 5, repeat done); Q11 42nd Am. words (static-preamble-42), Q12 Art 356 two-month approval / six-month extensions recast (weak unit 3). 14 Nov: 13 Nov session (unit 4 repeat) also missed — unit 4 had already had its one repeat, so moved on: unit 5 (FR map) taught; Q11 Art 300A (static-art300a), Q12 Art 359 — Arts 20 & 21 not suspendable (weak unit 3, static-art359). 15 Nov: 14 Nov session (unit 5) missed → unit 5 repeated once (cursor stays 6, repeat done); Q16 citizens-only rights (static-fr-citizens), Q17 Art 356 beyond one year (weak unit 3, static-art352-356). 16 Nov: 15 Nov session (unit 5 repeat) missed — unit 5 already repeated once, so moved on: unit 6 (Arts 14–18) taught; Q13 103rd Am. 15(6)/16(6) (static-ews-103), Q14 Art 360 continues until revoked (weak unit 3, static-art360). 17 Nov: 16 Nov session (unit 6) missed → unit 6 repeated once (cursor stays 7, repeat done); Q13 Art 18 Balaji Raghavan (static-art18-titles), Q14 Art 360 carried (weak unit 3, static-art360). 18 Nov: 17 Nov session (unit 6 repeat) missed — unit 6 had already had its one repeat, so moved on: unit 7 (Art 19) taught; Q13 Shreya Singhal (static-art19-66a), Q14 Art 356 beyond one year (static-art356-1yr, weak unit 3). Cursor → 8. 19 Nov: 18 Nov missed → unit 7 (Art 19) repeated once as recall questions (cursor stays 8); Q13 19(2) grounds (static-art19-2-grounds), Q14 Art 358 armed-rebellion (static-art358, weak unit 3). 20 Nov: 19 Nov (unit 7 repeat) missed — unit 7 had already had its one repeat, so moved on: unit 8 (Arts 20–22) taught; Q13 Art 20(2) vs departmental action (static-art20-2), Q14 Art 359 — 20 & 21 not suspendable (weak unit 3, static-art359). Cursor → 9. 21 Nov: 20 Nov (unit 8) missed → unit 8 repeated once before an AILET surprise test (cursor stays 9, repeat done; D. K. Basu as the case); Q21 Art 352 one month/special majority (weak unit 3, static-art352-approval), Q22 Romesh Thappar 19(1)(a) (unit 7, static-art19-press). 22 Nov: 21 Nov (unit 8 repeat) missed — unit 8 already had its one repeat, so moved on: unit 9 (Art 21) taught; Q16 Art 21A/86th Am. (static-art21a), Q17 S. R. Bommai (weak unit 3, static-bommai). Cursor → 10. 23 Nov: 22 Nov (unit 9) missed → unit 9 repeated once (second pass: rights read into Art 21; D. K. Basu as the case); cursor stays 10, repeat done. Q13 Olga Tellis — livelihood (static-olga-tellis), Q14 44th Am. 'armed rebellion' in Art 352 (weak unit 3, static-art352-armed-rebellion). 24 Nov: 23 Nov (unit 9 repeat) missed — unit 9 already had its one repeat, so moved on: unit 10 (Arts 23–30) taught before a CLAT surprise test; Q21 Art 360 two-month simple-majority approval (weak unit 3, static-art360-approval), Q22 Maneka Gandhi (unit 9, static-maneka). Cursor → 11. 25 Nov: 24 Nov (unit 10) missed → unit 10 repeated once (second pass: who holds each right; Arts 27, 28 tiers, 30(1A); Bijoe Emmanuel as the case); cursor stays 11, repeat done. Q13 Art 29 any section of citizens (static-art29-citizens), Q14 Art 352(3) Cabinet decision in writing (weak unit 3, static-art352-cabinet). 26 Nov: 25 Nov (unit 10 repeat) missed — unit 10 already had its one repeat, so moved on: unit 11 (Writs) taught; Q13 prohibition before decision (static-writ-prohibition), Q14 Art 356(5) beyond one year (weak unit 3, static-art356-5). Cursor → 12. 27 Nov: 26 Nov (unit 11) missed → unit 11 repeated once (second pass: standing, Art 226 reach, L. Chandra Kumar); cursor stays 12, repeat done. Q13 quo warranto any person (static-quo-warranto), Q14 Art 352 LS revocation (weak unit 3, static-art352-revoke). 28 Nov: 27 Nov (unit 11 repeat) missed — unit 11 already had its one repeat, so moved on: unit 12 (DPSPs & Duties) taught before a CLAT surprise test; Q20 Art 356 max 3 years (weak unit 3, static-art356-3yr), Q21 mandamus not against President/Governor — Art 361 (unit 11, static-mandamus-361). Cursor → 13. 29 Nov: 28 Nov (unit 12) missed → unit 12 repeated once (second pass: 31C, Champakam Dorairajan, amendment map); cursor stays 13, repeat done. Q20 43B by 97th Am. (static-dpsp-amendments, new), Q21 Art 356(3) two months (weak unit 3, static-art356 — re-test of his twice-wrong 'six months'). 30 Nov: 29 Nov (unit 12 repeat) missed — unit 12 already had its one repeat, so moved on: unit 13 (basic-structure line) taught; Q16 I. R. Coelho cut-off 24 Apr 1973 (static-coelho), Q17 Art 360(4)(b) judges' salaries (weak unit 3, static-art360-salaries). Cursor → 14. 1 Dec: 30 Nov (unit 13) missed → unit 13 repeated once (second pass: what is in the basic structure — Kesavananda list, Raj Narain, Minerva balance, Waman Rao, Bommai, L. Chandra Kumar); cursor stays 14, repeat done. Q16 Minerva FR–DPSP balance (static-minerva-balance), Q17 Art 356(3) two months (weak unit 3, static-art356). 2 Dec: 1 Dec (unit 13 repeat) missed — unit 13 already had its one repeat, so moved on: unit 14 (amendment procedure & landmark amendments) taught; Q16 Art 368(2) two-limb special majority (static-art368-special-majority, new), Q17 Art 352 one month/special majority (weak unit 3, static-art352-approval). Cursor → 15. 3 Dec: 2 Dec (unit 14 first pass) missed → unit 14 repeated once (second pass: three routes/majorities, ratification list, Kesavananda/Minerva limits); cursor stays 15, repeat done. Q17 Art 4(2) simple majority, not Art 368 (static-art4-not-amendment, new); Q18 weak unit 3 — Art 360 continues until revoked (static-art360-indefinite, new). 4 Dec: unit 15 (President) taught (3 Dec, the unit-14 repeat, was missed → move on). Cursor → 16. 5 Dec: day before CLAT → top-10 Articles & numbers recap (units 1–15), no new unit; 4 Dec (unit 15) missed → repeat_pending set, unit 15 repeats at next capsule (7 Dec). Cursor stays 16. Q7 Art 368(2) proviso ratification (static-art368-ratification, new), Q8 weak unit 3 Art 356 three-year cap (static-art356-3yr). Graded 6 Dec (12 Nov set): Q21 Art 356 two months WRONG (chose one month = Art 352) — unit 3 stays weak, clearance count reset; Q22 Art 141 WRONG (chose 144) — unit 1 back on weak_units. Graded 6 Dec (13 Nov set): Q11 Preamble 42nd Am. words right (unit 4); Q12 Art 356 two-month approval / six-month extensions RIGHT — first correct after three misses; unit 3 needs one more later correct to leave weak_units. Graded 6 Dec (14 Nov set): Q11 Art 300A right (unit 5); Q12 Art 359 wrong (chose Arts 14 & 19) — unit 3 stays weak. 7 Dec: unit 15 (President) repeated once (second pass: Arts 62, 71, 111, 161, 123; Krishna Kumar Singh) before an AILET surprise; cursor 16 next. Recall Q19 Art 359 (unit 3), Q20 Art 141 (unit 1). 8 Dec: 7 Dec surprise (unit 15 second pass) missed, but unit 15 already had its one repeat → moved on to unit 16 (Vice-President); cursor → 17. Q17 VP electorate (static-vp-electorate), Q18 weak unit 1 Art 136(2) (static-art136). 9 Dec: 8 Dec (unit 16 first pass) missed → unit 16 repeated once (second pass: Arts 63, 67(a), 69, 71, 91–92(2), 97; 2025 election 452–300) before an AILET surprise; cursor stays 17 (repeat done). Recall Q19 weak unit 1 Art 143(1) 'may' (static-art143-may, new), Q20 weak unit 3 Art 356(5) (static-art356-5, also pending from 26 Nov). 10 Dec: unit 17 (PM & Council of Ministers) taught; 9 Dec missed but unit 16 had already had its repeat → no repeat; cursor → 18. Q17 Art 75(1A), Q18 weak unit 1 Art 32(3). 11 Dec: 10 Dec (unit 17 first pass) missed → unit 17 repeated once (second pass: Arts 75(4), 76, 77(3), 164(1A), 164(1) proviso; Ram Jawaya Kapur 1955) before an AILET surprise; cursor stays 18 (repeat done). Recall Q19 weak unit 1 Art 142 (static-art142, new), Q20 weak unit 3 Emergency proclaimed 1962/1971/1975 (static-art352-history, new). 12 Dec (day before AILET): top-10 recap of units 1–17; 11 Dec missed but unit 17 already repeated → no repeat; cursor stays 18 (13 Dec exam day, no capsule). Q7 Art 75(3) (static-art75-3, new), Q8 weak unit 3 Art 356(1) 'or otherwise' (static-art356-otherwise, new). 13 Dec grading of 12 Dec: Q7 Art 75(3) wrong (chose both Houses) → unit 17 added to weak_units; Q8 unit 3 right (1 of 2 needed to clear)."
   },
   "dashboard": {
     "url": "https://claude.ai/artifact/7QP98w9CGCsG5QrdtasF8W",
