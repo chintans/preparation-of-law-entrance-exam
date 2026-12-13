@@ -3,8 +3,8 @@
   {
    "as_of": "2026-12-13",
    "day": 55,
-   "streak": 1,
-   "sessions_graded": 27,
+   "streak": 2,
+   "sessions_graded": 28,
    "reading_level": 1,
    "target_wpm": 180,
    "days_clat": -7,
@@ -15,7 +15,7 @@
    "level_cuet": "Not ready",
    "days_nlsat": 133,
    "level_nlsat": "Not ready",
-   "clat_indicative": 0.726
+   "clat_indicative": 0.7182
   }
  ],
  "tests": [
@@ -384,6 +384,20 @@
    "on_time": false
   },
   {
+   "date": "2026-12-11",
+   "day": 53,
+   "exam": "AILET",
+   "topic": "MIXED (surprise)",
+   "type": "surprise",
+   "net": 11.25,
+   "max": 20,
+   "net_pct": 0.5625,
+   "questions": 20,
+   "minutes": 16,
+   "sec_per_q": 48,
+   "on_time": false
+  },
+  {
    "date": "2026-12-12",
    "day": 54,
    "exam": "AILET",
@@ -403,10 +417,10 @@
    "topic": "ENG-RC",
    "name": "Reading comprehension",
    "clat_weight": "3",
-   "mastery": 71,
-   "attempts": 22,
-   "correct": 18,
-   "next_review": "2027-01-05",
+   "mastery": 72,
+   "attempts": 27,
+   "correct": 22,
+   "next_review": "2027-01-12",
    "due": false
   },
   {
@@ -424,9 +438,9 @@
    "name": "Grammar",
    "clat_weight": "–",
    "mastery": 100,
-   "attempts": 4,
-   "correct": 4,
-   "next_review": "2026-12-25",
+   "attempts": 5,
+   "correct": 5,
+   "next_review": "2027-01-06",
    "due": false
   },
   {
@@ -443,8 +457,8 @@
    "topic": "GK-CA",
    "name": "Current affairs",
    "clat_weight": "3",
-   "mastery": 64,
-   "attempts": 21,
+   "mastery": 58,
+   "attempts": 22,
    "correct": 13,
    "next_review": "2026-12-14",
    "due": false
@@ -453,20 +467,20 @@
    "topic": "LEG-NEW",
    "name": "Legal current affairs",
    "clat_weight": "3",
-   "mastery": 59,
-   "attempts": 30,
-   "correct": 20,
-   "next_review": "2026-12-09",
-   "due": true
+   "mastery": 56,
+   "attempts": 32,
+   "correct": 21,
+   "next_review": "2026-12-16",
+   "due": false
   },
   {
    "topic": "GK-POL",
    "name": "Polity & Constitution",
    "clat_weight": "2",
-   "mastery": 59,
-   "attempts": 32,
-   "correct": 19,
-   "next_review": "2026-12-14",
+   "mastery": 64,
+   "attempts": 34,
+   "correct": 21,
+   "next_review": "2026-12-16",
    "due": false
   },
   {
@@ -483,11 +497,11 @@
    "topic": "GK-STA",
    "name": "Static GK",
    "clat_weight": "1",
-   "mastery": 73,
-   "attempts": 5,
+   "mastery": 52,
+   "attempts": 6,
    "correct": 3,
-   "next_review": "2026-11-11",
-   "due": true
+   "next_review": "2026-12-14",
+   "due": false
   },
   {
    "topic": "LEG-PRIN",
@@ -513,9 +527,9 @@
    "topic": "LEG-CONT",
    "name": "Contract",
    "clat_weight": "3",
-   "mastery": 86,
-   "attempts": 44,
-   "correct": 35,
+   "mastery": 81,
+   "attempts": 47,
+   "correct": 37,
    "next_review": "2027-01-12",
    "due": false
   },
@@ -563,10 +577,10 @@
    "topic": "LR-CR",
    "name": "Critical reasoning",
    "clat_weight": "3",
-   "mastery": 83,
-   "attempts": 28,
-   "correct": 22,
-   "next_review": "2027-01-06",
+   "mastery": 87,
+   "attempts": 30,
+   "correct": 24,
+   "next_review": "2027-01-12",
    "due": false
   },
   {
@@ -574,19 +588,19 @@
    "name": "Arguments & statements",
    "clat_weight": "2",
    "mastery": 100,
-   "attempts": 2,
-   "correct": 2,
-   "next_review": "2026-11-15",
-   "due": true
+   "attempts": 3,
+   "correct": 3,
+   "next_review": "2026-12-25",
+   "due": false
   },
   {
    "topic": "LR-ANA",
    "name": "Analytical reasoning",
    "clat_weight": "1",
-   "mastery": 64,
-   "attempts": 10,
+   "mastery": 45,
+   "attempts": 12,
    "correct": 6,
-   "next_review": "2026-12-15",
+   "next_review": "2026-12-14",
    "due": false
   },
   {
@@ -654,9 +668,9 @@
   {
    "exam": "CLAT",
    "section": "English",
-   "graded": 33,
-   "accuracy": 0.814,
-   "projected": 0.7674,
+   "graded": 38,
+   "accuracy": 0.8113,
+   "projected": 0.7642,
    "coverage": "1/1",
    "coverage_pct": 1.0,
    "status": "Green",
@@ -666,19 +680,19 @@
    "exam": "CLAT",
    "section": "Current Affairs",
    "graded": 40,
-   "accuracy": 0.5745,
-   "projected": 0.4681,
+   "accuracy": 0.5577,
+   "projected": 0.4471,
    "coverage": "3/3",
    "coverage_pct": 1.0,
-   "status": "Amber",
+   "status": "Red",
    "share": 0.25
   },
   {
    "exam": "CLAT",
    "section": "Legal",
    "graded": 40,
-   "accuracy": 0.8984,
-   "projected": 0.873,
+   "accuracy": 0.872,
+   "projected": 0.84,
    "coverage": "4/5",
    "coverage_pct": 0.8,
    "status": "Green",
@@ -687,9 +701,9 @@
   {
    "exam": "CLAT",
    "section": "Logical",
-   "graded": 30,
-   "accuracy": 0.8158,
-   "projected": 0.7697,
+   "graded": 33,
+   "accuracy": 0.8409,
+   "projected": 0.8011,
    "coverage": "1/2",
    "coverage_pct": 0.5,
    "status": "Green",
@@ -709,11 +723,11 @@
   {
    "exam": "AILET",
    "section": "English",
-   "graded": 37,
-   "accuracy": 0.8367,
-   "projected": 0.7959,
-   "coverage": "2/3",
-   "coverage_pct": 0.6667,
+   "graded": 40,
+   "accuracy": 0.8545,
+   "projected": 0.8182,
+   "coverage": "3/3",
+   "coverage_pct": 1.0,
    "status": "Green",
    "share": null
   },
@@ -721,19 +735,19 @@
    "exam": "AILET",
    "section": "CA & GK",
    "graded": 40,
-   "accuracy": 0.5603,
-   "projected": 0.4504,
+   "accuracy": 0.5283,
+   "projected": 0.4104,
    "coverage": "4/4",
    "coverage_pct": 1.0,
-   "status": "Amber",
+   "status": "Red",
    "share": null
   },
   {
    "exam": "AILET",
    "section": "Reasoning",
    "graded": 40,
-   "accuracy": 0.8776,
-   "projected": 0.8469,
+   "accuracy": 0.7895,
+   "projected": 0.7368,
    "coverage": "6/7",
    "coverage_pct": 0.8571,
    "status": "Green",
@@ -742,11 +756,11 @@
   {
    "exam": "CUET",
    "section": "Language",
-   "graded": 37,
-   "accuracy": 0.8367,
-   "projected": 0.7959,
-   "coverage": "2/3",
-   "coverage_pct": 0.6667,
+   "graded": 40,
+   "accuracy": 0.8545,
+   "projected": 0.8182,
+   "coverage": "3/3",
+   "coverage_pct": 1.0,
    "status": "Green",
    "share": null
   },
@@ -754,11 +768,11 @@
    "exam": "CUET",
    "section": "GK",
    "graded": 40,
-   "accuracy": 0.5674,
-   "projected": 0.4592,
+   "accuracy": 0.5283,
+   "projected": 0.4104,
    "coverage": "3/3",
    "coverage_pct": 1.0,
-   "status": "Amber",
+   "status": "Red",
    "share": null
   },
   {
@@ -786,9 +800,9 @@
   {
    "exam": "CUET",
    "section": "Reasoning",
-   "graded": 12,
-   "accuracy": 0.6875,
-   "projected": 0.6094,
+   "graded": 15,
+   "accuracy": 0.5909,
+   "projected": 0.4886,
    "coverage": "1/2",
    "coverage_pct": 0.5,
    "status": "Amber",
@@ -797,9 +811,9 @@
   {
    "exam": "NLSAT",
    "section": "English",
-   "graded": 22,
-   "accuracy": 0.8065,
-   "projected": 0.7581,
+   "graded": 27,
+   "accuracy": 0.8049,
+   "projected": 0.7561,
    "coverage": "1/1",
    "coverage_pct": 1.0,
    "status": "Green",
@@ -809,19 +823,19 @@
    "exam": "NLSAT",
    "section": "CA/GK",
    "graded": 40,
-   "accuracy": 0.5745,
-   "projected": 0.4681,
+   "accuracy": 0.5513,
+   "projected": 0.4391,
    "coverage": "3/3",
    "coverage_pct": 1.0,
-   "status": "Amber",
+   "status": "Red",
    "share": null
   },
   {
    "exam": "NLSAT",
    "section": "Reasoning",
    "graded": 40,
-   "accuracy": 0.8106,
-   "projected": 0.7633,
+   "accuracy": 0.8298,
+   "projected": 0.7872,
    "coverage": "2/3",
    "coverage_pct": 0.6667,
    "status": "Green",
@@ -920,6 +934,15 @@
    "target_wpm": 180,
    "accuracy_on_passage": 0.8,
    "over_target_pct": 0.0575
+  },
+  {
+   "date": "2026-12-11",
+   "words": 368,
+   "seconds": 98,
+   "wpm": 225,
+   "target_wpm": 180,
+   "accuracy_on_passage": 0.8,
+   "over_target_pct": -0.2011
   }
  ]
 }

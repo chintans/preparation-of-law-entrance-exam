@@ -1795,6 +1795,12 @@
      "q": "Q5",
      "result": "wrong",
      "chose": "UNEP–Nairobi (a correct pair) as the mismatch; IEA–Vienna was wrong"
+    },
+    {
+     "date": "2026-12-11",
+     "q": 10,
+     "result": "wrong",
+     "chose": "IAEA — Paris (Paris is IEA; IAEA is Vienna)"
     }
    ]
   },
@@ -3675,7 +3681,8 @@
     {
      "date": "2026-12-11",
      "q": 7,
-     "result": "pending"
+     "result": "wrong",
+     "chose": "DPCC; above 450 (that is Stage IV, Severe+)"
     }
    ]
   },
@@ -3813,7 +3820,8 @@
     {
      "date": "2026-12-11",
      "q": 8,
-     "result": "pending"
+     "result": "wrong",
+     "chose": "Tribes Advisory Council consent; 66% of families"
     }
    ]
   },
@@ -3838,7 +3846,7 @@
     {
      "date": "2026-12-11",
      "q": 9,
-     "result": "pending"
+     "result": "right"
     }
    ]
   },
@@ -7062,7 +7070,7 @@
     {
      "date": "2026-12-11",
      "q": 19,
-     "result": "pending"
+     "result": "right"
     }
    ]
   },
@@ -7086,7 +7094,7 @@
     {
      "date": "2026-12-11",
      "q": 20,
-     "result": "pending"
+     "result": "right"
     }
    ]
   },

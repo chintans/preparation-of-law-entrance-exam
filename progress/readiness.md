@@ -1,5 +1,42 @@
 # Readiness report
 
+## Full refresh — after the Day-53 AILET surprise (11 Dec, graded 2026-12-13, AILET day)
+
+**AILET readiness: Not ready (CA & GK Red) — projected 69.9%** (from 75.1%, Borderline). The surprise test scored 13/20, net 11.25 (56%), at exactly
+AILET pace (48 s/Q); reading 225 wpm on 368 words (target 180, passage 4/5). CA & GK went 1/4 and, with surprise questions counting double, drops to
+**53% accuracy / 41.0% projected → Red**. Reasoning lost ground on two puzzle misses (LR-ANA 0/2) but stays Green. The same CA weakness now puts
+**CLAT Current Affairs, NLSAT CA/GK and CUET GK in Red** as well.
+
+Cut-offs: `research/cutoffs.md` still lacks sourced previous-year cut-offs, so these bands are provisional.
+
+| Exam | Section | Accuracy (last 40, surprise ×2) | Projected | Coverage | RAG |
+|---|---|---|---|---|---|
+| CLAT | English | 81% | 76.4% | 1/1 | Green |
+| CLAT | Current Affairs | 56% | 44.7% | 3/3 | **Red** (was Amber) |
+| CLAT | Legal | 87% | 84.0% | 4/5 | Green |
+| CLAT | Logical | 84% | 80.1% | 1/2 | Green (coverage at the bar) |
+| CLAT | Quant | 87% | 83.3% | 1/2 | Green |
+| AILET | English | 85% | 81.8% | 3/3 | Green |
+| AILET | CA & GK | 53% | 41.0% | 4/4 | **Red** (was Amber) |
+| AILET | Reasoning | 79% | 73.7% | 6/7 | Green |
+| CUET | Language | 85% | 81.8% | 3/3 | Green |
+| CUET | GK | 53% | 41.0% | 3/3 | **Red** (was Amber) |
+| CUET | Computer | 87% | 83.3% | 1/1 | Green |
+| CUET | Aptitude | 88% | 85.3% | 1/2 | Green |
+| CUET | Reasoning | 59% | 48.9% | 1/2 | Amber |
+| NLSAT | English | 80% | 75.6% | 1/1 | Green |
+| NLSAT | CA/GK | 55% | 43.9% | 3/3 | **Red** (was Amber) |
+| NLSAT | Reasoning | 83% | 78.7% | 2/3 | Green |
+| NLSAT | Part B | — | — | 0/2 | Untested |
+
+**Overall:** CLAT Not ready (CA Red; indicative 71.8%) · **AILET Not ready (CA & GK Red; 69.9%)** · CUET Not ready (GK Red, coverage thin) · NLSAT Not ready (Part B untested, CA/GK Red).
+Reading trend: 208 (13 Nov) → 170 (14 Nov) → 225 wpm (11 Dec); level 1 held (needs a second drill at/under target).
+
+**Action list (3)**
+1. **CA/GK recall, daily, from 14 Dec.** The deficit is retention, not exposure: the misses are on items briefed weeks ago (GRAP stages, RFCTLARR consent %, IAEA/IEA HQ). Re-test ✗ hooks from `research/hook-map.md` each session; GK-CA, GK-STA due 14 Dec.
+2. **Exception-stem drill.** NOT/EXCEPT stems have now cost him in RC on 12 Nov, 13 Nov and 11 Dec. Method: mark each option ✓/✗ against the passage before choosing.
+3. **LR-ANA method (CUET core, weight 3):** direction sense by coordinates/net displacement, coding by writing the shift under each letter. LR-ANA mastery 45, review 14 Dec.
+
 ## Headline update — after the Day-54 AILET warm-up (12 Dec, graded 2026-12-13, AILET day)
 
 **AILET readiness: Borderline (CA & GK Amber) — projected 75.1%** (from 75.7%). No RAG change, but **CA & GK has slid to a projected 45.0%** (56% accuracy) —
