@@ -1,6 +1,6 @@
 # Exam calendar
 
-Last verified: **2026-12-13** (web search; official sites to be re-checked each Monday)
+Last verified: **2026-12-14** (web search; official sites to be re-checked each Monday)
 
 Status key: **Confirmed** = stated in official notice or consistently reported from it · **Announced** =
 exam date published, other dates pending · **Tentative** = expected from past cycles.
@@ -24,9 +24,9 @@ exam date published, other dates pending · **Tentative** = expected from past c
 | NLSAT-LLB 2027 | Offers | end May 2027 | Reported | Careers360 |
 | LSAT India | — | Discontinued after May 2024 | Confirmed | LSAC notice (via AglaSem) |
 
-## Days to exam (as of 2026-12-13)
+## Days to exam (as of 2026-12-14)
 
-CLAT done (6 Dec; result tentatively 15 Dec, not official) · AILET **today** · CUET PG ~79 (to 2 Mar) · NLSAT 133
+CLAT done (6 Dec; final key/result tentatively 15 Dec) · AILET done (13 Dec; provisional key/objections ~13–15 Dec, result ~17 Dec, tentative) · CUET PG ~78 (to 2 Mar) · NLSAT 132
 
 ## Change log
 
@@ -83,3 +83,4 @@ CLAT done (6 Dec; result tentatively 15 Dec, not official) · AILET **today** ·
 - 2026-12-11 (Day 53 run) — AILET within 21 days (2 days). Careers360 CLAT 2027 answer-key live (upd. 10 Dec 8 AM) and Shiksha live (mod. 10 Dec 10:18 IST): objections close **10 AM Fri 11 Dec**, ₹500 each, portal only; final key/result reported 13–15 Dec (Careers360 table: 15 Dec; Shiksha: 14 Dec) — not official. Careers360 AILET page (upd. 7 Dec): Sun 13 Dec 2–4 PM offline unchanged; admit-card download closed 6 Dec 1:30 PM; provisional key after exam (no date). CUET PG 2027: registration not open — Careers360 (8 Dec) 'second week of December', Shiksha (10 Dec) ~14 Dec (projection); window 2–31 Mar unchanged. No date changes. Alert: CLAT objections close today 10 AM; AILET Sunday.
 - 2026-12-12 (Day 54 run, day before AILET) — Adda247 AILET 2027 exam-day guidelines (published 8 Dec, citing NLU Delhi notice of 4 Dec): Sun 13 Dec 2–4 PM offline, report by 12:30 PM, gate opens 1:30 PM, last entry 2:15 PM; colour admit card + photo ID + own blue/black ballpoint; transparent bottle and analog watch allowed; says admit card downloadable till 1:30 PM 13 Dec (conflicts with Careers360/CareerIndia 'closed 6 Dec'). Careers360 AILET page: 150 Q / 120 min. CLAT result tentatively 15 Dec (Careers360 news, findmycollege, 9 Dec) — not official. CUET PG 2027 registration still not open (Careers360 upd. 8 Dec; SciAstra ~9 Dec). No date changes. Alert: AILET tomorrow.
 - 2026-12-13 (Day 55 run, AILET exam day) — Careers360 AILET admit-card news, Adda247 exam-day guidelines, Bar & Bench: AILET today Sun 13 Dec, 2–4 PM, offline — unchanged. CLAT 2027 result still "expected" 15 Dec (findmycollege, Careers360 result-date article) — no official date or final key seen. No changes.
+- 2026-12-14 (Day 56 run, Monday) — Careers360 CLAT final-key page (upd. 9 Dec) and result-date article: final key and result both tentatively 15 Dec, not official. Careers360 AILET answer-key page (upd. 13 Dec 5:17 PM): provisional key 'likely' 13 Dec, objections to ~15 Dec @ ₹500, final key/result ~17 Dec (KollegeApply: result third week Dec) — tentative. CUET PG 2027: registration not confirmed open (Careers360 upd. 8 Dec 'second week of December'; SciAstra 'mid-December, expected'); window 2–31 Mar unchanged. NLSAT 25 Apr 2027, application closes 23 Mar — unchanged. No date changes. Alert: CLAT result expected 15 Dec; AILET objections; CUET PG registration imminent.

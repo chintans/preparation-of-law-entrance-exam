@@ -3892,7 +3892,13 @@
    ],
    "fact": "20 Nov 2026: Agriculture Minister Shivraj Singh Chouhan dedicates India's first indigenous inactivated H5N1 (clade 2.3.2.1a) chicken vaccine, developed by ICAR-NIHSAD, Bhopal",
    "sources": "DD News; Tribune; Dainik Jagran English",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-14",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261120-5",
@@ -3916,6 +3922,11 @@
      "q": 5,
      "result": "wrong",
      "chose": "Denmark ranked first (it was 4th; top 3 vacant)"
+    },
+    {
+     "date": "2026-12-14",
+     "q": 3,
+     "result": "pending"
     }
    ]
   },
@@ -3994,7 +4005,13 @@
    ],
    "fact": "Reported 20 Nov 2026: SC (Dipankar Datta, Satish Chandra Sharma JJ) declared UP Qualifying Service for Pension and Validation Act 2021 and UP Entitlement to Pension and Validation Act 2025 ultra vires — they excluded work-charged pre-regularisation service from pension without curing the defect in Prem Singh (2019); claims in 6 months, 9% interest. Validation law must remove the basis of the judgment, cannot simply overrule it.",
    "sources": "LiveLaw 20 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-14",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261121-3",
@@ -6251,7 +6268,13 @@
    ],
    "fact": "1 Dec 2026 (New Delhi release): UNDP Human Development Report 2026 'Thriving Together: Advancing Human Development on a Shared Path for People and Nature' — India ranked 127 of 193, HDI 0.700 (0.632 in 2015), first time in 'High' band (0.700–0.799); life expectancy 72.5 yrs; inequality loss 30% (33% in 2015); new Nature Relationship Index. UNDP HQ New York; HDI by Mahbub ul Haq with Amartya Sen, first HDR 1990",
    "sources": "UNDP India press release; Business Today 2 Dec 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-14",
+     "q": 1,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261204-6",
@@ -7146,6 +7169,189 @@
      "result": "right"
     }
    ]
+  },
+  {
+   "id": "ca-20261214-1",
+   "kind": "brief",
+   "category": "legal",
+   "label": "M. C. Singla v UoI — bank pensions to be updated on RBI lines; pension not charity (SC, 11 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Art 14",
+    "Case: M. C. Singla v Union of India",
+    "Case: D. S. Nakara v Union of India",
+    "Event: Pensioners' Day 17 Dec",
+    "Body: Indian Banks' Association"
+   ],
+   "fact": "Vikram Nath & Sandeep Mehta JJ (2026 LiveLaw (SC) 1285), pronounced 11 Dec 2026: retired PNB officers win; Clause 12 of Bipartite Settlement 29 Oct 1993 — pension updation on lines of RBI scheme; omission from Pension Regulations 1995 cannot defeat the right; extends to eligible retirees of all IBA member banks; arrears from 1 Mar 2019; 3 months to comply; pension a right not charity (D. S. Nakara, 17 Dec 1982 → Pensioners' Day). Art 14.",
+   "sources": "LiveLaw 12 Dec 2026 https://www.livelaw.in/top-stories/retiree-deserves-same-fairness-dignity-as-employee-in-active-service-pension-not-charity-supreme-court-562312; advocategandhi.com",
+   "tests": [],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "ca-20261214-2",
+   "kind": "brief",
+   "category": "legal",
+   "label": "Pritam Lal Yadav v Qiyamuddin Ahmed — photocopy of DD is not payment; specific-performance decree rescinded (SC order 2 Dec, reported 11 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CONT"
+   ],
+   "hooks": [
+    "Act: Specific Relief Act 1963",
+    "SRA 28",
+    "CPC 148",
+    "Case: Pritam Lal Yadav v Qiyamuddin Ahmed",
+    "Case: Anand Narayan Shukla v Jagat Dhari"
+   ],
+   "fact": "Aravind Kumar & Vipul M. Pancholi JJ (2026 LiveLaw (SC) 1281): 2019 decree required ₹55 lakh within two months; buyer showed/posted only a photocopy of a demand draft, sought leave to deposit ~3 years later; \"mere forwarding a photocopy would not constitute due payment or deposit\"; no s. 28(1) SRA or s. 148 CPC application; wilful delay → decree stood rescinded, execution set aside (Chhattisgarh HC orders reversed). Specific-performance decree is preliminary in nature; rescission/extension not automatic (Anand Narayan Shukla 2026).",
+   "sources": "LiveLaw 11 Dec 2026; LawStreet 11 Dec 2026; SC order PDF 2 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "ca-20261214-3",
+   "kind": "brief",
+   "category": "polity",
+   "label": "132nd Amendment Bill crosses 14-State ratification threshold (10 Dec 2026); Kerala rejects; assent awaited",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 368",
+    "Art 368(2)",
+    "Event: 132nd Amendment Bill",
+    "Event: 106th Amendment Act 2023",
+    "Event: 24th Amendment 1971"
+   ],
+   "fact": "Odisha, West Bengal, Uttarakhand, Gujarat ratified 10 Dec → 14 of 28 (Chhattisgarh 9 Dec; earlier Bihar, Assam, AP, MP, Manipur, Maharashtra, Arunachal, Meghalaya, Mizoram); Kerala (Keralam) Assembly rejected. LS 1 Dec 363–166, RS 3 Dec 177–65. 33% women's reservation in LS/Assemblies linked to delimitation and seat increase. Next: Presidential assent expected ~16 Dec (one site claims assent 12 Dec as 107th Amendment Act — unconfirmed). Art 368(2) proviso half the States; President shall assent (24th Am.); Bill no. ≠ Act no. (128th Bill → 106th Act 2023).",
+   "sources": "ThePrint 10 Dec 2026; Swarajya 11 Dec 2026; GKToday 11 Dec 2026; AIR 10 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "ca-20261214-4",
+   "kind": "brief",
+   "category": "economy",
+   "label": "IRFC becomes India's 15th Maharatna — first Railways CPSE (Dec 2026)",
+   "topics": [
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Body: IRFC",
+    "Body: Department of Public Enterprises",
+    "Event: Maharatna"
+   ],
+   "fact": "Indian Railway Finance Corporation granted Maharatna status (reported 11–12 Dec 2026): 15th Maharatna, first under Ministry of Railways; PAT ₹7,009 cr FY26. Maharatna scheme 2010 (DPE, MoF): Navratna + listed + 3-yr avg turnover > ₹25,000 cr, net worth > ₹15,000 cr, net profit > ₹5,000 cr; board may invest up to ₹5,000 cr.",
+   "sources": "BankersAdda 12 Dec 2026; InsightsonIndia 12 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "ca-20261214-5",
+   "kind": "brief",
+   "category": "international",
+   "label": "Ganga Water Treaty (1996) lapses without renewal (11/12 Dec 2026)",
+   "topics": [
+    "GK-CA",
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Treaty: Ganga Water Treaty 1996",
+    "Event: Farakka Barrage",
+    "Body: Joint Rivers Commission",
+    "Art 253"
+   ],
+   "fact": "New development of ca-20261210-2: 30-year India–Bangladesh treaty (12 Dec 1996, Deve Gowda–Sheikh Hasina) lapsed with no extension — BankersAdda: midnight 11 Dec; CrackTarget: 12 Dec. Lean-season (1 Jan–31 May) sharing at Farakka has no treaty formula from 2027. JRC 1972; Art 253; Indus Waters Treaty 1960 in abeyance since Apr 2025; no Teesta treaty.",
+   "sources": "BankersAdda 12 Dec 2026; CrackTarget 13 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "ca-20261214-6",
+   "kind": "brief",
+   "category": "awards",
+   "label": "Dholavira named UN Tourism Best Tourism Village 2026; Ahobilam in Upgrade Programme (Buenos Aires, 10 Dec 2026)",
+   "topics": [
+    "GK-CA",
+    "GK-STA"
+   ],
+   "hooks": [
+    "Body: UN Tourism (Madrid)",
+    "Event: Best Tourism Villages",
+    "Person: Dholavira"
+   ],
+   "fact": "Announced 10 Dec 2026 at Buenos Aires: Dholavira (Khadir Bet, Kutch, Gujarat; UNESCO WHS 2021) a UN Tourism Best Tourism Village 2026; Ahobilam (AP) selected for Upgrade Programme. UN Tourism (ex-UNWTO) HQ Madrid. Earlier Indian winners: Pochampally 2021, Dhordo 2023.",
+   "sources": "BankersAdda 12 Dec 2026; InsightsonIndia 12 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "static-harappan-sites",
+   "kind": "static",
+   "category": "static",
+   "label": "Harappan sites and their States (Lothal dockyard, Kalibangan ploughed field, Rakhigarhi largest)",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Event: Harappan Civilisation",
+    "Person: Dholavira"
+   ],
+   "fact": "Dholavira (Kutch, Gujarat) water management; Lothal (Gujarat) dockyard; Kalibangan (Rajasthan) ploughed field, fire altars; Rakhigarhi (Haryana) largest Indian site; Banawali (Haryana); Ropar (Punjab); Alamgirpur (UP) easternmost; Harappa (Ravi, Pakistani Punjab; Daya Ram Sahni 1921); Mohenjo-daro (Indus, Sindh; R. D. Banerji 1922; Great Bath).",
+   "sources": "Static (NCERT history)",
+   "tests": [],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "static-art108-joint",
+   "kind": "static",
+   "category": "polity",
+   "label": "Art 108 — joint sitting only for ordinary Bills; Speaker presides; not Money/Amendment Bills",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 108",
+    "Art 118(4)",
+    "Art 109",
+    "Art 368"
+   ],
+   "fact": "Art 108: President may summon joint sitting when a Bill is rejected, amendments disagreed, or 6 months pass; Speaker presides (118(4)); majority present and voting; not for Money Bills (Art 109) or Constitution Amendment Bills (Art 368). Held 1961 (Dowry Prohibition), 1978 (Banking Service Commission Repeal), 2002 (POTA).",
+   "sources": "Constitution of India Arts 108, 109, 118, 368",
+   "tests": [
+    {
+     "date": "2026-12-14",
+     "q": 8,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-14"
+  },
+  {
+   "id": "static-noconf-ls",
+   "kind": "static",
+   "category": "polity",
+   "label": "No-confidence motion only in Lok Sabha (Art 75(3) collective responsibility to LS)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 75",
+    "Art 75(3)"
+   ],
+   "fact": "Council of Ministers collectively responsible to the House of the People (Art 75(3)); no-confidence motion lies only in the Lok Sabha (LS Rules r. 198); Rajya Sabha cannot remove the government.",
+   "sources": "Constitution of India Art 75(3); Rules of Procedure of Lok Sabha r. 198",
+   "tests": [
+    {
+     "date": "2026-12-14",
+     "q": 9,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-14"
   }
  ]
 }
