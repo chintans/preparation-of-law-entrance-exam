@@ -107,6 +107,11 @@
      "date": "2026-11-03",
      "q": "Q10",
      "result": "blank"
+    },
+    {
+     "date": "2026-12-15",
+     "q": 1,
+     "result": "pending"
     }
    ]
   },
@@ -3897,6 +3902,11 @@
      "date": "2026-12-14",
      "q": 7,
      "result": "pending"
+    },
+    {
+     "date": "2026-12-15",
+     "q": 7,
+     "result": "pending"
     }
    ]
   },
@@ -3987,7 +3997,13 @@
    ],
    "fact": "Reported 20 Nov 2026: SC (Satish Chandra Sharma & N. Kotiswar Singh JJ) dismissed Karnataka SLP against HC division bench (Ola/Uber/Rapido) setting aside bike-taxi ban; State to consider registering motorcycles as transport vehicles and contract-carriage permits with conditions under s. 74(2) MV Act; bike taxis in 25 States; aggregators relied on Art 19(1)(g).",
    "sources": "LiveLaw 20 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-15",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261121-2",
@@ -4566,7 +4582,13 @@
    ],
    "fact": "COP31, Antalya Expo Center, Türkiye, 9–20 Nov 2026, President Murat Kurum (Chris Bowen President of Negotiations); ended without an overarching agreement — dispute over mentioning fossil fuels (EU and others rejected the Turkish-Australian text; Saudi Arabia, Russia opposed explicit reference). Next: COP32 Addis Ababa, Ethiopia, 2027. UNFCCC secretariat Bonn.",
    "sources": "https://cracktarget.com/current-affairs-23-november-2026/ ; https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-15",
+     "q": 3,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261124-6",
@@ -7349,9 +7371,180 @@
      "date": "2026-12-14",
      "q": 9,
      "result": "pending"
+    },
+    {
+     "date": "2026-12-15",
+     "q": 9,
+     "result": "pending"
     }
    ],
    "logged": "2026-12-14"
+  },
+  {
+   "id": "ca-20261215-1",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "CrPC 173",
+    "BNSS 193",
+    "CrPC 190",
+    "BNSS 210",
+    "CrPC 465",
+    "BNSS 511",
+    "CrPC 2(o)",
+    "Case: H. N. Rishbud v State of Delhi (1954)",
+    "Body: Supreme Court of India"
+   ],
+   "fact": "14 Dec 2026: Vikram Nath & Sandeep Mehta JJ (Mehta J, 162 pp.) allowed Karnataka appeals; HC had quashed chargesheets as CID/CCB/SIT are not police stations (CrPC 2(s)) nor officers-in-charge (2(o)); SC: forwarding a s. 173(2) report is essentially ministerial, defect does not vitiate cognizance absent prejudice/failure of justice (ss. 462, 465 CrPC; H. N. Rishbud 1954); over 1,500 cases revived; quashing of one case against Raghaveshwara Bharathi Swamiji upheld.",
+   "sources": "https://www.deccanherald.com/india/cid-ccb-sit-charge-sheets-valid-sc-rules-in-karnataka-matters-upholds-quashing-in-one-case-against-swamiji-4253918 ; https://dailypioneer.com/law-justice/specialised-police-wings-not-headed-by-shos-can-file-chargesheets-says-supreme-court ; https://www.etvbharat.com/en/bharat/sc-revives-over-1500-karnataka-cases-upholds-cid-sit-chargesheets-enn26121407689",
+   "logged": "2026-12-15",
+   "tests": []
+  },
+  {
+   "id": "ca-20261215-2",
+   "kind": "brief",
+   "category": "legal/statutes",
+   "label": "Delimitation (Second) Act 2026 & UT Laws (Amendment) Second Act 2026 assented (12 Dec); delimitation law challenged in SC (14 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Act: Delimitation (Second) Act 2026",
+    "Art 82",
+    "Art 329",
+    "Body: Delimitation Commission",
+    "Act: Delimitation Act 2002"
+   ],
+   "fact": "12 Dec 2026: President assented to Delimitation (Second) Act 2026 and UT Laws (Amendment) Second Act 2026 with the 107th Amendment; Commission to use latest published Census figures when law comes into force; 14 Dec: plea in SC challenges mandated uniform 50% increase in LS and Assembly seats. Art 82 readjustment after census; Art 329(a) bars courts questioning delimitation laws; 2002 Commission chaired by Justice Kuldip Singh.",
+   "sources": "https://lawbeat.in/top-stories/women-reservation-president-murmu-gives-assent-to-three-laws-providing-for-50-increase-in-lok-sabha-assembly-seats-1660310 ; https://www.livelaw.in/top-stories/supreme-court-daily-round-up-december-14-2026-562532 (headline)",
+   "logged": "2026-12-15",
+   "tests": []
+  },
+  {
+   "id": "ca-20261215-3",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Constitution (107th Amendment) Act 2026 — assent 12 Dec 2026 (was 132nd Amendment Bill); LS cap 550→850, Assemblies 500→650, women one-third after delimitation",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 368",
+    "Art 368(2)",
+    "Art 81",
+    "Art 170",
+    "Art 332",
+    "Art 334A",
+    "Amendment: 107th",
+    "Amendment: 132nd Bill",
+    "Amendment: 106th"
+   ],
+   "fact": "Sat 12 Dec 2026: President Droupadi Murmu assented to the Constitution (One Hundred and Seventh Amendment) Act 2026 (PIB release 13 Dec; in force same day per CrackTarget). LS 1 Dec 363–166, RS 3 Dec 177–65; ratified by at least half the States. LS ceiling 550→850 (815 States + 35 UTs), Assemblies 500→650, uniform 50% rise, inter-State shares frozen to 2051; one-third reservation for women (incl. SC/ST women) after first delimitation under the new law; target 2029. Bill no. 132nd ≠ Act no. 107th (cf. 128th Bill → 106th Act 2023).",
+   "sources": "https://lawbeat.in/top-stories/women-reservation-president-murmu-gives-assent-to-three-laws-providing-for-50-increase-in-lok-sabha-assembly-seats-1660310 ; https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12 ; https://cracktarget.com/current-affairs-14-december-2026/",
+   "logged": "2026-12-15",
+   "tests": []
+  },
+  {
+   "id": "ca-20261215-4",
+   "kind": "brief",
+   "category": "economy",
+   "label": "India–Canada CEPA talks concluded (12 Dec 2026) — Canada cuts tariffs on 97.77% of lines; target CAD 70 bn by 2030",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Treaty: India–Canada CEPA",
+    "Person: Mark Carney",
+    "Body: DGFT"
+   ],
+   "fact": "Concluded 12 Dec 2026 during PM visit to Canada (11–12 Dec): Canada eliminates tariffs on 97.77% of tariff lines (99.64% of trade value); India preferential access on 84% of lines (96.6% of value); textiles duties up to 18% removed day one; target bilateral trade CAD 70 bn by 2030; ToR 2 Mar 2026; signing expected 2027.",
+   "sources": "https://cracktarget.com/current-affairs-14-december-2026/ (PIB backgrounder) ; https://readingroomz.com/current-affairs-14-december-2026/",
+   "logged": "2026-12-15",
+   "tests": []
+  },
+  {
+   "id": "ca-20261215-5",
+   "kind": "brief",
+   "category": "international",
+   "label": "21st G20 summit, Trump National Doral, Miami (14–15 Dec 2026) — South Africa not invited; declaration unresolved 14 Dec; UK 2027 (Manchester)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: G20 Miami 2026",
+    "Body: G20",
+    "Body: African Union",
+    "Event: G20 New Delhi 2023"
+   ],
+   "fact": "21st G20 leaders summit, 14–15 Dec 2026, Trump National Doral, Miami; US presidency; South Africa not invited; Putin via video; no declaration (\"Doral Declaration\") as of 14 Dec morning — disputes over relaxing WTO MFN, energy, AI text; PM Modi arrived 13 Dec (met Merz). 2027 presidency UK, Manchester (Nov). AU permanent member since New Delhi 2023 (18th).",
+   "sources": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit ; https://research.europarl.europa.eu/EPRS_BRI(2026)797069 ; https://en.protothema.gr/2026/12/14/g20-summit-in-miami-faces-historic-deadlock-over-trade-as-last-minute-talks-continue-on-joint-declaration/ ; https://cracktarget.com/current-affairs-14-december-2026/",
+   "logged": "2026-12-15",
+   "tests": []
+  },
+  {
+   "id": "ca-20261215-6",
+   "kind": "brief",
+   "category": "defence",
+   "label": "AK-203 'SHER' — first 100% indigenous rifle handed to Rajnath Singh, Amethi (12 Dec 2026); IRRPL Korwa",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: IRRPL",
+    "Body: AWEIL",
+    "Person: Rajnath Singh",
+    "Event: AK-203 Sher"
+   ],
+   "fact": "12 Dec 2026, Amethi (UP): first fully indigenous AK-203 'Sher' handed to Rajnath Singh; made by Indo-Russian Rifles Pvt Ltd (JV 2019; AWEIL+MIL 50.5%, Rosoboronexport+Kalashnikov 49.5%) at Korwa; indigenisation ~5% → 100% in three years; 76 technical tests; contract 6 Dec 2021 for 6,01,427 rifles; Army trials next.",
+   "sources": "https://ddindia.co.in/2026/12/first-fully-indigenous-ak-203-rifle-sher-handed-over-to-rajnath-singh-in-amethi/ ; https://swarajyamag.com/defence/india-achieves-100-per-cent-indigenisation-of-ak-203-assault-rifle-sher-first-fully-indigenous-rifle-handed-over-to-defence-minister",
+   "logged": "2026-12-15",
+   "tests": []
+  },
+  {
+   "id": "static-coalfields",
+   "kind": "static",
+   "category": "static/geography",
+   "label": "Coalfields and States (Raniganj WB oldest; Jharia JH coking; Talcher OD; Korba CG; Singrauli MP/UP; Singareni TG; Neyveli TN lignite)",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Body: Coal India",
+    "Event: Chinakuri colliery blast 2026"
+   ],
+   "fact": "Raniganj (WB, oldest, from 1774), Jharia (JH, coking coal, fires), Bokaro/Karanpura (JH), Talcher (OD), Korba (CG), Singrauli (MP/UP), Singareni (TG, SCCL), Neyveli (TN, lignite, NLC India). Coal India HQ Kolkata; ECL Sanctoria, BCCL Dhanbad, CCL Ranchi. Peg: Chinakuri No. 3 colliery blast near Asansol, 13 Dec 2026.",
+   "sources": "static; peg https://cracktarget.com/current-affairs-14-december-2026/",
+   "logged": "2026-12-15",
+   "tests": []
+  },
+  {
+   "id": "static-art100-quorum",
+   "kind": "static",
+   "category": "polity",
+   "label": "Art 100(3) — quorum one-tenth of total members of the House",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 100",
+    "Art 100(3)"
+   ],
+   "fact": "Quorum to constitute a meeting of either House is one-tenth of the total number of members of the House (Art 100(3)); not of members present.",
+   "sources": "Constitution of India Art 100(3)",
+   "logged": "2026-12-15",
+   "tests": [
+    {
+     "date": "2026-12-15",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
   }
  ]
 }
