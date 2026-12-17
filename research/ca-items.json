@@ -1811,6 +1811,11 @@
      "q": 10,
      "result": "wrong",
      "chose": "IAEA — Paris (Paris is IEA; IAEA is Vienna)"
+    },
+    {
+     "date": "2026-12-17",
+     "q": 7,
+     "result": "pending"
     }
    ]
   },
@@ -4101,7 +4106,13 @@
    ],
    "fact": "17 Nov 2026, COP31 Antalya: Bhupender Yadav launched LeadIT phase 3 (2027-2030) with Sweden (State Secretary Helena Dyrssen); 20 countries, 33 companies; Brazil newest member; steel, cement, transport. LeadIT launched 2019 by India and Sweden at UN Climate Action Summit, New York.",
    "sources": "DD India/PIB 17 Nov 2026; Strive Edge PIB snippets 18 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-17",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261121-6",
@@ -4119,7 +4130,13 @@
    ],
    "fact": "17 Nov 2026, Dhaka: India 2-1 Pakistan (Suhail Ahmad Bhat 60, Sandip Mandi 88; Alamgir Ghazi 45+1); record 10th title, third in a row; Pakistan first final; coach Naushad Moosa. SAFF HQ Dhaka.",
    "sources": "Onmanorama 17 Nov 2026; Al Jazeera live 17 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-17",
+     "q": 5,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "static-art352-approval",
@@ -6474,7 +6491,13 @@
    ],
    "fact": "4 Dec 2026: MPC (Governor Sanjay Malhotra) raised repo by 50 bps from 5.50% to 6.00%; stance calibrated tightening; SDF 5.75%, MSF and Bank Rate 6.25%; FY27 projections GDP 7.5%, CPI 5.3%; penal rates on CRR/SLR shortfall raised. Path: 5.25% (Dec 2025) → 5.50% (9 Oct 2026) → 6.00%. MPC s. 45ZB (6 members, Governor casting vote); target 4% ± 2% (s. 45ZA). Vote split not reported in sources.",
    "sources": "TaxGuru — https://taxguru.in/chartered-accountant/rbi-monetary-policy-december-2026-repo-rate-raised-6-percent-key-regulatory-measures.html ; Upstox live blog 4 Dec 2026 ; Goodreturns (headline 6%, sub-headline inconsistent)",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-17",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261207-5",
@@ -7182,6 +7205,11 @@
      "q": 7,
      "result": "wrong",
      "chose": "responsible to both Houses of Parliament"
+    },
+    {
+     "date": "2026-12-17",
+     "q": 19,
+     "result": "pending"
     }
    ]
   },
@@ -7759,6 +7787,163 @@
     {
      "date": "2026-12-16",
      "q": 5,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261217-1",
+   "logged": "2026-12-17",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Ghulam Nabi Kaboo v Sheikh Abdul Rehman, 2026 INSC 1355 — premature s.138 NI complaint doesn't save limitation for fresh complaint (SC, 11 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: Negotiable Instruments Act 1881",
+    "NI 138",
+    "NI 142",
+    "Case: Yogendra Pratap Singh v Savitri Pandey (2014)",
+    "Person: J. B. Pardiwala"
+   ],
+   "fact": "11 Dec 2026 (reported 16 Dec), Pardiwala & K. Vinod Chandran JJ, appeal from J&K&L HC: complaint filed 9 days after notice (inside 15 days) dismissed as premature 18 Oct 2021; fresh complaint 11 Sep 2025 rejected by CJM for delay; SC: limitation runs from first dismissal, 'Futile litigations pursued cannot save limitation'; CJM order restored. Yogendra Pratap Singh (2014, 3 judges): premature complaint is no complaint in law. s.138: notice within 30 days, 15 days to pay; s.142(1)(b): complaint within 1 month, proviso condonation.",
+   "sources": "LawChakra; LiveLaw 16 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261217-2",
+   "logged": "2026-12-17",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Totu v State of HP, 2026 INSC 1361 — 'stricter the law, stricter the procedure'; seal kept by raiding-party constable → excise acquittal restored (SC, 7 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CRIM"
+   ],
+   "hooks": [
+    "Act: Punjab Excise Act 1914",
+    "CrPC 378",
+    "BNSS 419",
+    "Case: State of Punjab v Baldev Singh (1999)",
+    "NDPS 50"
+   ],
+   "fact": "7 Dec 2026 (reported 16 Dec), Ahsanuddin Amanullah & Manmohan JJ: 5 L illicit liquor, s.61(1)(a) Punjab Excise Act 1914; seal handed to Head Constable of raiding party who carried the sample; matching seal impression doesn't exclude resealing; HC conviction (6 months SI, Rs 20,000) set aside, 2011 acquittal restored.",
+   "sources": "Deccan Herald 16 Dec 2026; AdvocateKhoj judgment text; LiveLaw",
+   "tests": []
+  },
+  {
+   "id": "ca-20261217-3",
+   "logged": "2026-12-17",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Karnataka Assembly passes Bill repealing 2022 anti-conversion Act (10 Dec 2026, Belagavi) — Council and Governor pending",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 25",
+    "Art 169",
+    "Art 200",
+    "Case: Rev. Stainislaus v State of MP (1977)",
+    "Act: Karnataka Protection of Right to Freedom of Religion Act 2022"
+   ],
+   "fact": "10 Dec 2026, Belagavi winter session: Karnataka Protection of Right to Freedom of Religion (Repeal) Bill 2026 passed by Assembly; savings clause for past operation; needs Legislative Council + Governor. Art 25 'propagate' ≠ right to convert (Stainislaus 1977, 5 judges). Six States with Councils: AP, Bihar, Karnataka, Maharashtra, Telangana, UP.",
+   "sources": "The News Minute (Dec 2026)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261217-4",
+   "logged": "2026-12-17",
+   "kind": "brief",
+   "category": "economy",
+   "label": "India–EU FTA signed, Brussels (16 Dec 2026) — India frees 96.6% of EU imports by value; talks 2007, relaunched 2022, concluded 27 Jan 2026",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Treaty: India-EU FTA",
+    "Body: European Union",
+    "Body: European Commission"
+   ],
+   "fact": "16 Dec 2026, EU–India Leaders' meeting, Brussels: FTA signed. India: 93% full + 3.6% partial liberalisation of EU imports by value; EU: 91.4% full, ~99% incl. partial; phasing 3/5/7 years; ~EUR 4 bn/yr savings for EU exporters. Launched 2007, suspended 2013, relaunched June 2022, politically concluded 27 Jan 2026 (16th EU–India Summit). Next: EP consent, Council conclusion. Investment protection and GI agreements negotiated separately.",
+   "sources": "Council of the EU press release 9 Dec 2026; European Commission IP/26/2838",
+   "tests": []
+  },
+  {
+   "id": "ca-20261217-5",
+   "logged": "2026-12-17",
+   "kind": "brief",
+   "category": "reports/indices",
+   "label": "Forbes 2026 World's 100 Most Powerful Women (23rd) — 1 Sanae Takaichi, 2 von der Leyen, 3 Meloni, 4 Sheinbaum, 5 Jane Fraser",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Report: Forbes Most Powerful Women",
+    "Person: Sanae Takaichi"
+   ],
+   "fact": "Released 7 Dec 2026 (New York), 23rd annual list: 1 Sanae Takaichi (Japan PM), 2 Ursula von der Leyen, 3 Giorgia Meloni, 4 Claudia Sheinbaum, 5 Jane Fraser (Citi). Indian listees not verified.",
+   "sources": "Forbes Australia 8 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261217-6",
+   "logged": "2026-12-17",
+   "kind": "brief",
+   "category": "sports",
+   "label": "IOC EB confirms 38 disciplines for Brisbane 2032; hockey and T20 cricket in second-phase review; final at 147th IOC Session, Punta Cana (Apr–May 2027)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: Brisbane 2032 Olympics",
+    "Body: IOC",
+    "Event: LA 2028 Olympics"
+   ],
+   "fact": "15 Dec 2026: IOC Executive Board confirmed 38 disciplines; hockey, cricket, golf, equestrian among those in comparative second phase; final at 147th IOC Session, Punta Cana, 28 Apr–1 May 2027. Cricket (T20) at LA 2028 (approved Mumbai Oct 2023). India 8 hockey golds, last 1980.",
+   "sources": "Public TV English; AIR News 15 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "static-eu-basics",
+   "logged": "2026-12-17",
+   "kind": "static",
+   "category": "static/organisations",
+   "label": "EU basics — Maastricht 1992/93; 27 members after Brexit (31 Jan 2020); Croatia last (2013); ECB Frankfurt, CJEU Luxembourg, EP Strasbourg",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Body: European Union",
+    "Treaty: Maastricht Treaty",
+    "Body: European Central Bank"
+   ],
+   "fact": "EU founded by Maastricht Treaty (signed 1992, in force 1993); 27 members; UK left 31 Jan 2020; Croatia joined 2013; Commission/Council Brussels; Parliament Strasbourg (and Brussels); ECB Frankfurt; Court of Justice Luxembourg.",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "static-art32-heart",
+   "logged": "2026-12-17",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 32 — itself a Fundamental Right; 'heart and soul' (Ambedkar); suspendable only via Art 359 in emergency",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 32",
+    "Art 226",
+    "Art 359"
+   ],
+   "fact": "Art 32 (right to constitutional remedies) is in Part III; Ambedkar: 'heart and soul of the Constitution'; five writs; Art 226 wider ('any other purpose'); Art 32(4) — not suspended except as provided by the Constitution (Art 359).",
+   "sources": "standard reference",
+   "tests": [
+    {
+     "date": "2026-12-17",
+     "q": 20,
      "result": "pending"
     }
    ]
