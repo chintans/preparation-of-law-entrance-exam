@@ -4205,7 +4205,13 @@
    ],
    "fact": "Reported 21 Nov 2026: Delhi HC upheld a DNA-test order, holding a child's right to know the biological father can outweigh the alleged father's privacy. Privacy is Art 21 (Puttaswamy 2017, 9 judges), not absolute; presumption of legitimacy BSA s.116 (old IEA s.112).",
    "sources": "LiveLaw HC highlights 21 Nov 2026 (headline-level)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-18",
+     "q": 6,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-22"
   },
   {
@@ -4242,7 +4248,13 @@
    ],
    "fact": "20 Nov 2026: SC (Vikram Nath & Aparesh Singh JJ) dismissed TN's applications seeking directions to Karnataka to release 11 TMC (Biligundlu shortfall); third same-day application would also fail. CWMA manages releases under the CWDT award as modified by SC (2018). Art 262 / ISRWD Act 1956.",
    "sources": "LiveLaw 20 Nov 2026",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-18",
+     "q": 7,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-22"
   },
   {
@@ -6984,6 +6996,11 @@
      "date": "2026-12-10",
      "q": "Q17",
      "result": "pending"
+    },
+    {
+     "date": "2026-12-18",
+     "q": 9,
+     "result": "pending"
     }
    ]
   },
@@ -7369,7 +7386,13 @@
    ],
    "fact": "Dholavira (Kutch, Gujarat) water management; Lothal (Gujarat) dockyard; Kalibangan (Rajasthan) ploughed field, fire altars; Rakhigarhi (Haryana) largest Indian site; Banawali (Haryana); Ropar (Punjab); Alamgirpur (UP) easternmost; Harappa (Ravi, Pakistani Punjab; Daya Ram Sahni 1921); Mohenjo-daro (Indus, Sindh; R. D. Banerji 1922; Great Bath).",
    "sources": "Static (NCERT history)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-18",
+     "q": 5,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-12-14"
   },
   {
@@ -7947,6 +7970,170 @@
      "result": "pending"
     }
    ]
+  },
+  {
+   "id": "ca-20261218-1",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Punjab SHRC v Jatt Ram — SHRCs may inquire into private persons' violations where the State failed to protect; not private disputes; s.18 PHRA recommendations recommendatory (SC, 17 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: Protection of Human Rights Act 1993",
+    "PHRA 18",
+    "Body: NHRC",
+    "Body: State Human Rights Commission",
+    "Person: J. B. Pardiwala",
+    "Person: Manmohan"
+   ],
+   "fact": "17 Dec 2026, Pardiwala & Manmohan JJ (Manmohan J wrote), appeals vs 2005 P&H HC order partly allowed: violation by private person can be inquired where 'failure of the State to protect'; private disputes cannot be raised; s.17(2) not an exception to 17(1); s.18 powers purely recommendatory but cannot be rejected arbitrarily; Commission may approach SC/HC under s.18(b); interim relief at any stage (2006 amendment). NHRC set up 12 Oct 1993; chair former CJI or SC judge (2019 Am.).",
+   "sources": "LiveLaw 17 Dec 2026; Deccan Herald 17 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-18"
+  },
+  {
+   "id": "ca-20261218-2",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Ankita Sonawale v MNLU — SC invokes Art 15(3), asks BCI with NLU Consortium to examine policy framework for law students (menstrual health/leave per B&B; LiveLaw says mental health) (17 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 15(3)",
+    "Body: Bar Council of India",
+    "Act: Advocates Act 1961",
+    "Body: Consortium of NLUs",
+    "Case: Prakruthi Jain v Bar Council of India"
+   ],
+   "fact": "17 Dec 2026: LL.M. student barred for <75% attendance at MNLU Chhatrapati Sambhajinagar; SC allowed her to attend 2nd semester (Jan 2027), expunged Bombay HC remarks; 'call upon' BCI in consultation with Consortium of NLUs to examine feasibility of policy framework — Bar & Bench/LawBeat quote 'menstrual health and leave', LiveLaw 'mental health needs' (conflict). Bench: Vikram Nath & Sandeep Mehta JJ (B&B), LiveLaw adds Aparesh Kumar Singh J.",
+   "sources": "LiveLaw, Bar & Bench, LawBeat 17 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-18"
+  },
+  {
+   "id": "ca-20261218-3",
+   "kind": "brief",
+   "category": "polity",
+   "label": "SC on Shiv Sena (UBT) MPs' merger: 'Tenth Schedule not triggered yet' without a disqualification petition (15 Dec 2026)",
+   "topics": [
+    "GK-POL",
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Tenth Schedule",
+    "Tenth Schedule para 4",
+    "Tenth Schedule para 6",
+    "Person: Om Birla",
+    "Person: P. S. Narasimha",
+    "Case: Arvind Ganpat Sawant v Speaker, Lok Sabha"
+   ],
+   "fact": "15 Dec 2026, Narasimha & Aradhe JJ: Arvind Sawant's plea vs Speaker Om Birla's recognition (LS Secretariat circular 18 July) of 6 Shiv Sena (UBT) MPs merging with Shinde-led Shiv Sena (Shinde 7->13; UBT 9->3 per SCO); bench: 'Then it's not a Tenth Schedule issue' as no disqualification complaint filed. Petition relies on para 4 (merger of original party) and para 6. SG Mehta: 'internal arrangement'. Para 4: two-thirds of legislature party.",
+   "sources": "LiveLaw, Deccan Herald, SC Observer 15 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-18"
+  },
+  {
+   "id": "ca-20261218-4",
+   "kind": "brief",
+   "category": "economy",
+   "label": "'IBC at 10' conference, Mumbai (MCA, 16 Dec 2026) — IBC 2016; IBBI 1 Oct 2016; CIRP 180+90, 330 days; ₹1 cr threshold (2020)",
+   "topics": [
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Act: Insolvency and Bankruptcy Code 2016",
+    "Body: IBBI",
+    "Body: NCLT",
+    "Case: Swiss Ribbons v Union of India",
+    "Case: Essar Steel"
+   ],
+   "fact": "16 Dec 2026 Mumbai conference 'IBC at 10: Unlocking Value, Powering Growth' (MCA with Vidhi Centre and Oxford Commercial Law Centre). IBC 2016; IBBI est. 1 Oct 2016; CIRP 180 days +90, outer limit 330 (2019 Am.); default threshold ₹1 lakh -> ₹1 crore (2020); Swiss Ribbons (2019) upheld Code; Essar Steel (2019). IBC (Amendment) Act 2026 (assent 6 Apr 2026 per coaching summary): creditor-initiated insolvency (CIIRP, Ch IV-A), group & cross-border provisions await notification.",
+   "sources": "Legacy IAS PIB summary 17 Dec 2026 (coaching summary)",
+   "tests": [],
+   "logged": "2026-12-18"
+  },
+  {
+   "id": "ca-20261218-5",
+   "kind": "brief",
+   "category": "international",
+   "label": "European Council, Brussels (16 Dec 2026) backs opening remaining EU accession clusters for Ukraine and Moldova by end-2026; Hungary, Slovakia holdouts",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: European Council",
+    "Person: António Costa",
+    "Event: EU enlargement",
+    "Treaty: Copenhagen criteria"
+   ],
+   "fact": "16 Dec 2026 European Council, Brussels (President António Costa; Zelensky attended): support for opening remaining clusters for Ukraine and Moldova by end of year — 6 clusters each, 4 open. Hungary and Slovakia final holdouts (Kyiv Independent). Candidate status 23 Jun 2022. Ukraine recovery conference Tallinn 28–29 Jan 2027.",
+   "sources": "Kyiv Independent 17 Dec 2026; EU Neighbours East 17 Dec 2026",
+   "tests": [],
+   "logged": "2026-12-18"
+  },
+  {
+   "id": "ca-20261218-6",
+   "kind": "brief",
+   "category": "sports",
+   "label": "India wins 7th SABA Men's Basketball Championship, Chennai (5–10 Dec 2026) — 4-0; 121-64 v Bhutan",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: SABA Championship",
+    "Body: SABA"
+   ],
+   "fact": "10th SABA Men's Championship, Jawaharlal Nehru Indoor Stadium, Chennai, 5–10 Dec 2026, 5-team round robin (Sri Lanka withdrew): India 4-0 (beat Maldives 112-42, Bangladesh 105-43, Nepal 104-51, Bhutan 121-64); Bangladesh 2nd. 7th title (2014-17, 2021, 2026). Captain Pranav Prince; Vishesh Bhriguvanshi retired.",
+   "sources": "The NewsMill 10 Dec 2026; ANI via Daily Prabhat",
+   "tests": [],
+   "logged": "2026-12-18"
+  },
+  {
+   "id": "static-saarc",
+   "kind": "static",
+   "category": "static/organisations",
+   "label": "SAARC — Dhaka 8 Dec 1985; Secretariat Kathmandu; 8 members (Afghanistan 2007); last summit 18th Kathmandu 2014 (vs BIMSTEC 1997, Dhaka, 7)",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Body: SAARC",
+    "Body: BIMSTEC"
+   ],
+   "fact": "SAARC founded 8 Dec 1985 at Dhaka; Secretariat Kathmandu (1987); 8 members — Afghanistan joined 2007; last summit 18th Kathmandu 2014; 19th Islamabad 2016 called off after Uri. BIMSTEC: Bangkok Declaration 1997, Secretariat Dhaka, 7 members.",
+   "sources": "standard reference",
+   "tests": [],
+   "logged": "2026-12-18"
+  },
+  {
+   "id": "static-tenth-merger",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Tenth Schedule para 4 — merger protected only if ≥ two-thirds of legislature party agree; 1/3 split (para 3) deleted by 91st Am. 2003; Speaker decides (para 6), Kihoto Hollohan 1992",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Tenth Schedule",
+    "Tenth Schedule para 4",
+    "Tenth Schedule para 6",
+    "Case: Kihoto Hollohan v Zachillhu",
+    "Act: 52nd Amendment",
+    "Act: 91st Amendment"
+   ],
+   "fact": "Tenth Schedule added by 52nd Am. 1985; para 2 grounds; para 4 merger two-thirds; para 3 split (1/3) deleted by 91st Am. 2003; para 6 Speaker/Chairman decides; Kihoto Hollohan (1992, 5J) — decision subject to judicial review, para 7 struck down; Subhash Desai (2023): political party appoints whip.",
+   "sources": "standard reference",
+   "tests": [
+    {
+     "date": "2026-12-18",
+     "q": 8,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-18"
   }
  ]
 }

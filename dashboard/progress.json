@@ -1,19 +1,19 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-17",
-   "day": 59,
+   "as_of": "2026-12-18",
+   "day": 60,
    "streak": 0,
    "sessions_graded": 28,
    "reading_level": 1,
    "target_wpm": 180,
-   "days_clat": -11,
+   "days_clat": -12,
    "level_clat": "Not ready",
-   "days_ailet": -4,
+   "days_ailet": -5,
    "level_ailet": "Not ready",
-   "days_cuet": 75,
+   "days_cuet": 74,
    "level_cuet": "Not ready",
-   "days_nlsat": 129,
+   "days_nlsat": 128,
    "level_nlsat": "Not ready",
    "clat_indicative": 0.7182
   }
@@ -511,7 +511,7 @@
    "attempts": 34,
    "correct": 30,
    "next_review": "2026-12-18",
-   "due": false
+   "due": true
   },
   {
    "topic": "LEG-TORT",
@@ -521,7 +521,7 @@
    "attempts": 5,
    "correct": 5,
    "next_review": "2026-12-18",
-   "due": false
+   "due": true
   },
   {
    "topic": "LEG-CONT",
@@ -621,7 +621,7 @@
    "attempts": 3,
    "correct": 3,
    "next_review": "2026-12-18",
-   "due": false
+   "due": true
   },
   {
    "topic": "QT-GEO",
