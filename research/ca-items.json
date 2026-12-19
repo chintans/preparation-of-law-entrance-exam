@@ -1384,6 +1384,11 @@
      "date": "2026-11-09",
      "q": "Q12",
      "result": "right"
+    },
+    {
+     "date": "2026-12-19",
+     "q": 20,
+     "result": "pending"
     }
    ]
   },
@@ -4228,7 +4233,13 @@
    ],
    "fact": "Reported 21 Nov 2026: Jharkhand HC granted bail to two accused in the Prayag Group money-laundering case, holding stringent PMLA bail conditions cannot override the constitutional right to personal liberty. Twin conditions: s.45 PMLA.",
    "sources": "LiveLaw HC highlights 21 Nov 2026 (headline-level)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-19",
+     "q": 7,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-22"
   },
   {
@@ -4289,7 +4300,13 @@
    ],
    "fact": "20 Nov 2026: PM Modi opened the first SCO Civilisational Dialogue Forum at Purana Qila, New Delhi, marking SCO's 25th anniversary (Silk Route/Buddhist links; Faxian, Xuanzang, Nalanda). SCO founded 15 Jun 2001 Shanghai; Secretariat Beijing; RATS Tashkent; India & Pakistan full members 2017.",
    "sources": "CrackTarget 21 Nov 2026; SCO static: standard reference",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-19",
+     "q": 8,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-22"
   },
   {
@@ -6875,7 +6892,13 @@
    ],
    "fact": "9 Dec 2026: SC (J. B. Pardiwala, K. Vinod Chandran JJ; by Chandran J) dismissed Congress MLA Mukesh Malhotra's appeal, upheld MP HC (Gwalior) voiding his Nov 2024 Vijaypur bypoll win — Form 26 hid framing of charges in two pending cases and omitted others; BJP runner-up Ramniwas Rawat declared elected; no fresh poll. Hooks: s. 33A RPA (after ADR 2002; PUCL 2003 upheld 33A, struck 33B); right to know Art 19(1)(a); Krishnamoorthy 2015 non-disclosure = undue influence s. 123(2); s. 101 declare another elected.",
    "sources": "LiveLaw 9 Dec 2026; Millennium Post; AdvocateKhoj judgment page",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-19",
+     "q": 11,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261210-2",
@@ -7130,7 +7153,13 @@
    ],
    "fact": "10 Dec 2026: South African jurist Navi Pillay (85; Tamil roots, Dindigul) received Nobel Peace Prize (announced 9 Oct 2026) 'for her efforts to promote peace and international law'; chair Jørgen Watne Frydnes; Oslo City Hall. UN High Commissioner for Human Rights 2008–14; ICTR judge/president; ICC judge. Peace Prize in Oslo, others Stockholm; 10 Dec = Human Rights Day (UDHR 1948).",
    "sources": "Euronews 10 Dec 2026; ETV Bharat 10 Dec 2026; Wikipedia 2026 Nobel Peace Prize",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-19",
+     "q": 10,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261211-6",
@@ -7515,7 +7544,13 @@
    "fact": "Sat 12 Dec 2026: President Droupadi Murmu assented to the Constitution (One Hundred and Seventh Amendment) Act 2026 (PIB release 13 Dec; in force same day per CrackTarget). LS 1 Dec 363–166, RS 3 Dec 177–65; ratified by at least half the States. LS ceiling 550→850 (815 States + 35 UTs), Assemblies 500→650, uniform 50% rise, inter-State shares frozen to 2051; one-third reservation for women (incl. SC/ST women) after first delimitation under the new law; target 2029. Bill no. 132nd ≠ Act no. 107th (cf. 128th Bill → 106th Act 2023).",
    "sources": "https://lawbeat.in/top-stories/women-reservation-president-murmu-gives-assent-to-three-laws-providing-for-50-increase-in-lok-sabha-assembly-seats-1660310 ; https://www.businesstoday.in/india/story/delimitation-bill-2026-president-droupadi-murmu-gives-assent-to-amendment-linked-to-womens-reservation-572864-2026-12-12 ; https://cracktarget.com/current-affairs-14-december-2026/",
    "logged": "2026-12-15",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-19",
+     "q": 9,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261215-4",
@@ -7684,7 +7719,13 @@
    ],
    "fact": "14 Dec 2026: Rajasthan Assembly passed UCC Bill by voice vote amid Congress walkout; registration of marriage, divorce and live-in relationships; live-in children legitimate; bans polygamy; applies to residents outside State; STs exempted. Fifth after Uttarakhand (first, 2024), Gujarat, Assam, MP. Art 44 DPSP; Goa has Portuguese Civil Code 1867.",
    "sources": "https://www.livelaw.in/news-updates/rajasthan-legislative-assembly-passes-uniform-civil-code-bill-562458 ; https://www.indiatvnews.com/rajasthan/rajasthan-assembly-passes-uniform-civil-code-bill-becomes-fifth-state-to-do-so-2026-12-14-1061822",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-19",
+     "q": 12,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261216-4",
@@ -8134,6 +8175,181 @@
     }
    ],
    "logged": "2026-12-18"
+  },
+  {
+   "id": "ca-20261219-1",
+   "logged": "2026-12-19",
+   "kind": "brief",
+   "category": "legal",
+   "label": "NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: National Highways Act 1956",
+    "NHA 1956 s 7",
+    "Act: National Highways Fee Rules 2008",
+    "NH Fee Rules 2008 r 8(2)",
+    "Art 19(1)(d)",
+    "Art 19(5)",
+    "Body: NHAI",
+    "Person: Ujjal Bhuyan",
+    "Person: Atul S. Chandurkar",
+    "Event: NH-44 Pathankot-Udhampur tolls"
+   ],
+   "fact": "18 Dec 2026: Bhuyan (author) & Chandurkar JJ dismissed NHAI appeal vs J&K and Ladakh HC (25 Feb 2025, PIL by Sugandha Sawhney) on Lakhanpur, Thandi Khui, Bann plazas on NH-44 Pathankot-Udhampur; toll is a fee for a road fit to travel — suspend or reduce proportionately if incomplete/poorly maintained (\"no good road, no full toll\"); HC cut to 20% at Lakhanpur & Bann stands; Rule 8(2) 2008 Fee Rules: not more than one plaza within 60 km same section/direction (reports differ on strength of SC holding); s.7 NH Act; Art 19(1)(d).",
+   "sources": "LawChakra; Northeast Now; Daily Jagran; LiveLaw headline (18 Dec 2026)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261219-2",
+   "logged": "2026-12-19",
+   "kind": "brief",
+   "category": "legal",
+   "label": "Kamlendra Singh Rao v Sonal Rao, 2026 INSC 1401 — divorce under Art 142(1) for irretrievable breakdown (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-OTH"
+   ],
+   "hooks": [
+    "Art 142",
+    "Act: Hindu Marriage Act 1955",
+    "HMA 1955 s 13",
+    "HMA 1955 s 13B",
+    "Case: Shilpa Sailesh v Varun Sreenivasan (2023)",
+    "Person: Prashant Kumar Mishra",
+    "Person: N. Kotiswar Singh"
+   ],
+   "fact": "18 Dec 2026: P. K. Mishra & N. Kotiswar Singh JJ, in a transfer petition (s.13 HMA case pending at Udaipur), dissolved the marriage under Art 142(1) for irretrievable breakdown without fault finding; applied Shilpa Sailesh (2023, 5J) factors — separation period not sole test; Rs 25 lakh alimony + Rs 15 lakh FD for daughter; not a precedent. Irretrievable breakdown is not an HMA ground; only SC via Art 142.",
+   "sources": "AdvocateKhoj judgment text (18 Dec 2026)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261219-3",
+   "logged": "2026-12-19",
+   "kind": "brief",
+   "category": "polity",
+   "label": "SC notice on Madras HC order upholding resignations of 6 AIADMK MLAs who joined TVK — scope of Speaker's inquiry, Art 190(3)(b) (17 Dec 2026)",
+   "topics": [
+    "GK-POL",
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Art 190(3)(b)",
+    "Art 101(3)(b)",
+    "Art 191(2)",
+    "Tenth Schedule",
+    "Act: 33rd Amendment",
+    "Person: Surya Kant",
+    "Body: Tamil Nadu Legislative Assembly",
+    "Event: AIADMK-TVK resignations"
+   ],
+   "fact": "17 Dec 2026: CJI Surya Kant issued notice on AIADMK whip Agri S. S. Krishnamurthy's appeal against Madras HC (Oct 2026) upholding Speaker's acceptance of resignations of six AIADMK MLAs who joined TVK (HC set 2-month deadline for disqualification pleas); CJI: HC view \"by and large and broadly correct\" but SC to settle law on the Art 190 inquiry. Art 190(3)(b)/101(3)(b): Speaker must be satisfied resignation is voluntary and genuine (33rd Am. 1974). Development of ca item logged 27 Oct (resign-and-recontest pleas).",
+   "sources": "Bar & Bench (17 Dec 2026)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261219-4",
+   "logged": "2026-12-19",
+   "kind": "brief",
+   "category": "economy",
+   "label": "November 2026 trade data — merchandise exports $42.08 bn (+11.2%), imports $91.71 bn; overall deficit $33.54 bn; gold imports +140.8% (14 Dec 2026)",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: Department of Commerce",
+    "Event: India trade data Nov 2026"
+   ],
+   "fact": "14 Dec 2026 Commerce Ministry: Nov 2026 merchandise exports $42.08 bn (+11.20%), imports $91.71 bn (from $62.97 bn) → goods deficit ~ $49.6 bn (calculated); goods+services exports $79.48 bn (+10.22%), imports $113.02 bn, overall deficit $33.54 bn (Nov 2025 $7.74 bn); services exports est. $37.40 bn; gold imports +140.77% to $9.68 bn; Apr-Nov total exports $645.07 bn.",
+   "sources": "The Tribune/ANI (14 Dec 2026); ChartForest (15 Dec)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261219-5",
+   "logged": "2026-12-19",
+   "kind": "brief",
+   "category": "international",
+   "label": "PM Modi meets Zelenskyy in Brussels (17 Dec 2026), a day after the India–EU FTA signing",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Volodymyr Zelenskyy",
+    "Event: Modi Europe tour Dec 2026",
+    "Treaty: India-EU FTA"
+   ],
+   "fact": "17 Dec 2026, Brussels, final leg of PM's European tour, day after India-EU FTA signing (16 Dec); peaceful resolution through dialogue and diplomacy (IANS/ANI headlines); no detailed readout (Outlook); Zelenskyy condoled West Bengal mine accident. Static: first Indian PM visit to independent Ukraine Aug 2024; Kyiv; hryvnia; EU candidate since June 2022.",
+   "sources": "Outlook India; IANS headline (17 Dec 2026)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261219-6",
+   "logged": "2026-12-19",
+   "kind": "brief",
+   "category": "appointments",
+   "label": "Collegium recommends ASG K. M. Nataraj as SC judge — 12th direct from the Bar (18 Dec 2026)",
+   "topics": [
+    "GK-CA",
+    "LEG-NEW",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 124(2)",
+    "Art 124(3)",
+    "Person: K. M. Nataraj",
+    "Body: Supreme Court Collegium",
+    "Case: Second Judges case (1993)"
+   ],
+   "fact": "18 Dec 2026: SC Collegium recommended ASG & Senior Advocate K. M. Nataraj (Puttur, Dakshina Kannada, Karnataka; SDM Law College 1992; Addl AG Karnataka 2009-13; ASG Southern Zone Apr 2015; ASG SC Jan 2019) for SC; per Bar & Bench only the 12th lawyer directly from the Bar (earlier: S. M. Sikri, S. C. Roy, Kuldip Singh, Santosh Hegde, R. F. Nariman, U. U. Lalit, L. Nageswara Rao, Indu Malhotra, P. S. Narasimha, K. V. Viswanathan, V. Mohana). Art 124(3)(b): 10 yrs HC advocate; (c) distinguished jurist.",
+   "sources": "Bar & Bench; SCC Online (18 Dec 2026)",
+   "tests": []
+  },
+  {
+   "id": "static-black-sea",
+   "logged": "2026-12-19",
+   "kind": "static",
+   "category": "static/geography",
+   "label": "Black Sea — six littoral states; Bosporus → Marmara → Dardanelles; Kerch Strait → Azov; Montreux 1936",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Place: Black Sea",
+    "Place: Bosporus",
+    "Place: Dardanelles",
+    "Place: Kerch Strait",
+    "Treaty: Montreux Convention 1936"
+   ],
+   "fact": "Black Sea littoral: Ukraine, Russia, Georgia, Turkey, Bulgaria, Romania (Moldova landlocked). Exit: Bosporus (Istanbul) → Sea of Marmara → Dardanelles → Aegean. Kerch Strait to Sea of Azov; Crimea; Danube enters via Romania. Montreux Convention 1936 governs straits passage.",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "static-art78",
+   "logged": "2026-12-19",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 78 — PM's duty to communicate Council of Ministers' decisions and legislative proposals to the President",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 78",
+    "Art 74",
+    "Art 75",
+    "Art 77"
+   ],
+   "fact": "Art 78: PM shall communicate to the President all decisions of the Council of Ministers on administration and proposals for legislation, furnish information called for, and submit for CoM consideration any matter decided by a minister alone if the President requires. Cf. 74 aid & advice; 75 appointment & collective responsibility; 77 conduct of business.",
+   "sources": "standard reference",
+   "tests": [
+    {
+     "date": "2026-12-19",
+     "q": 19,
+     "result": "pending"
+    }
+   ]
   }
  ]
 }
