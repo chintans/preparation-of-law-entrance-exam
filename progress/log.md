@@ -51,3 +51,4 @@
 | 2026-12-16 | 58 | normal | CUET | LR-ANA (direction sense) | missed | — | No answers received (third unanswered set in a row after 14, 15 Dec); unit 19 capsule repeated 17 Dec; streak 0 |
 | 2026-12-17 | 59 | surprise | CUET | MIXED | missed | — | No answers received (fourth unanswered set in a row after 14, 15, 16 Dec); unit 20 capsule next; streak 0 |
 | 2026-12-18 | 60 | normal | CUET | LR-ANA (coding-decoding) | missed | — | No answers received (fifth unanswered set in a row after 14–17 Dec); unit 20 capsule repeated 19 Dec; streak 0 |
+| 2026-12-19 | 61 | surprise | NLSAT | MIXED | missed | — | No answers received (sixth unanswered set in a row after 14–18 Dec); unit 21 capsule next; streak 0 |

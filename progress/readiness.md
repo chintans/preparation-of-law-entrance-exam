@@ -1,5 +1,23 @@
 # Readiness report
 
+## Sunday refresh — 2026-12-20 (no new graded data since 13 Dec)
+
+**NLSAT readiness: Not ready** (Part B untested; Part A CA/GK Red 43.9%). **CUET readiness: Not ready** (GK Red 41.0%; Reasoning Amber 48.9%; coverage thin).
+Nothing has been answered since the 13 Dec grading: six sets in a row (14–19 Dec) are missed. So every figure below is the 13 Dec one, and it is getting stale.
+CLAT (6 Dec) and AILET (13 Dec) are done. Their last readings were Not ready, both because of CA, at 71.8% and 69.9% projected. Real scores replace those numbers once you send them. The CLAT result came out on 18 Dec.
+
+| Exam | Date | Days left | Level |
+|---|---|---|---|
+| CUET PG LLB | ~2 Mar 2027 (tentative; registration not open) | ~72 | Not ready (GK Red; Reasoning Amber; Aptitude/Reasoning coverage 1/2) |
+| NLSAT-LLB | 25 Apr 2027 | 126 | Not ready (Part B untested; CA/GK Red) |
+
+Reading (weekly check): no drill since 11 Dec (225 wpm on 368 words, target 180). Level 1 held: two drills in a row at or under target are needed to move up, and only one is on record.
+
+**What would change the verdict fastest**
+1. **Part B data.** Today's legal problem is the first writing task. One graded answer moves NLSAT Part B from "Untested" to a real band.
+2. **CA/GK retention.** This is Red in every exam. The recall questions in each set are the only way to measure it, so they only work if answered.
+3. **CUET coverage.** LR-ANA (weight 3) is still at mastery 45 on 12 attempts. Aptitude and Reasoning have only one of two core topics with 5+ attempts.
+
 ## Full refresh — after the Day-53 AILET surprise (11 Dec, graded 2026-12-13, AILET day)
 
 **AILET readiness: Not ready (CA & GK Red) — projected 69.9%** (from 75.1%, Borderline). The surprise test scored 13/20, net 11.25 (56%), at exactly
