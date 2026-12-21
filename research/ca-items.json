@@ -4439,7 +4439,13 @@
    ],
    "fact": "Nov 2026: Delhi HC made 2022 interim order final — permanent injunction vs apps, domains, poster sellers using name/image/voice; extends to unidentified infringers. No single statute on personality rights: Art 21 privacy/dignity, passing off, performers' rights s. 38 Copyright Act.",
    "sources": "Bar & Bench; LawChakra; SCC Times roundup 9-15 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-21",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261123-3",
@@ -4491,7 +4497,13 @@
    ],
    "fact": "Mid-Nov 2026 (reported 18 Nov), Manila: Modi, Trump, Albanese, Takaichi; \"partnership of action\"; first Quad Business Leaders' Forum early 2027; concern over economic coercion/export restrictions; 10 yrs of FOIP (Abe 2016). Quad = India, US, Japan, Australia; 2007; revived Manila Nov 2017; first leaders' summit virtual Mar 2021. Philippines hosted but is not a member.",
    "sources": "News On AIR 18 Nov 2026; White House joint press release",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-21",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261123-6",
@@ -8578,6 +8590,189 @@
     {
      "date": "2026-12-20",
      "q": 7,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261221-1",
+   "logged": "2026-12-21",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "CrPC 197",
+    "BNSS 218",
+    "IPC 354",
+    "BNS 74",
+    "IPC 509",
+    "BNS 79",
+    "Case: Barasha Borah Bordoloi v Diganta Borah",
+    "Body: Supreme Court"
+   ],
+   "fact": "7 Dec 2026, Nagarathna & R. Mahadevan JJ: complainant serving civil summons on Dhubri SP alleged abuse, assault and overnight lock-up; Gauhati HC quashed for want of s.197 sanction. SC: s.197 protects discharge of public duty, not immunity by reason of office; no reasonable nexus -> no sanction needed. Proceedings restored.",
+   "sources": "Verdictum weekly overview 7-11 Dec 2026; LiveLaw 7 Dec 2026; Free Press Journal",
+   "tests": []
+  },
+  {
+   "id": "ca-20261221-2",
+   "logged": "2026-12-21",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Padmaraju S.L. v MD, BMTC, 2026 INSC 1338 — heavy vehicle hitting two-wheeler from behind: rebuttable presumption of total negligence; HC's 40% contributory negligence set aside (SC, 9 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-TORT"
+   ],
+   "hooks": [
+    "Act: Motor Vehicles Act 1988",
+    "Case: Padmaraju S.L. v MD BMTC",
+    "Case: National Insurance v Pranay Sethi",
+    "Body: MACT"
+   ],
+   "fact": "9 Dec 2026, S.V.N. Bhatti & N.V. Anjaria JJ (author Anjaria): BMTC bus hit scooter from behind, Bengaluru 2021; MACT 100% driver; Karnataka HC 40% contributory negligence. SC: total negligence may be attributed to heavy vehicle hitting two-wheeler from behind (rebuttable); speed not the only yardstick; Tribunal award ~Rs 33.38 lakh + 6% restored. MV Act s.165 MACT, s.166 claim.",
+   "sources": "Verdictum weekly overview 7-11 Dec 2026; LawStreet 10 Dec 2026; LawTrend",
+   "tests": []
+  },
+  {
+   "id": "ca-20261221-3",
+   "logged": "2026-12-21",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 85",
+    "Art 115",
+    "Art 279A",
+    "Event: Winter Session 2026",
+    "Act: National Anti-Doping Act 2022",
+    "Act: Companies Act 2013"
+   ],
+   "fact": "PRS session alert: 21-30 Dec 2026, seven sittings; first supplementary demands 2026-27; 7 Bills listed incl. Corporate Laws (Amendment) Bill 2026 (JPC report 3 Aug 2026), CGST/IGST/UTGST Amendment Bills (57th GST Council, 8 Oct 2026; arrest provisions removed), Banking Corporate Governance Reforms Bill 2026, National Anti-Doping (Amendment) Bill 2026 (WADA Code 2027), NCT Delhi Laws (Special Provisions) Second (Amendment) Bill to 2030. New development of ca-20261211-3.",
+   "sources": "PRS Session Alert WS 2026; Deccan Herald; News on AIR 5 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261221-4",
+   "logged": "2026-12-21",
+   "kind": "brief",
+   "category": "economy/schemes",
+   "label": "PM Surya Ghar: fresh applications paused (MNRE, 18 Dec 2026) — 1 crore household target by 31 Mar 2027 filled in the active pipeline (~72 lakh + ~28 lakh ULA)",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: MNRE",
+    "Event: PM Surya Ghar Muft Bijli Yojana"
+   ],
+   "fact": "18 Dec 2026: national portal stopped fresh direct applications; ~72 lakh active non-ULA + ~28 lakh ULA allocations = 1 crore target (by 31 Mar 2027); scheme continues; stagnant applications archived (OM 23 Nov 2026). Launched Feb 2024; outlay Rs 75,021 cr; up to 300 units free/month.",
+   "sources": "SolarQuarter 18 Dec 2026; Indian Masterminds 18 Dec 2026; Cabinet approval Feb 2024 (standard)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261221-5",
+   "logged": "2026-12-21",
+   "kind": "brief",
+   "category": "international",
+   "label": "UNSC backs phased, security-dependent UNIFIL withdrawal from Lebanon during 2027 (French draft, 18 Dec 2026); mandate ends 31 Dec 2026",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: UNIFIL",
+    "Body: UN Security Council",
+    "Event: UNIFIL drawdown 2027"
+   ],
+   "fact": "18 Dec 2026: 15-member UNSC adopted French-drafted terms for drawdown through 2027; UNIFIL keeps demining south of the Litani, Lebanese navy support, aid escorts, liaison; Council to decide by 31 Mar 2027 on any further UN role. UNIFIL created 1978 (Res 425) after Israel's invasion; ~7,500 peacekeepers; India contributes a battalion.",
+   "sources": "Al-Monitor/Reuters 18 Dec 2026; Al Jazeera 18 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261221-6",
+   "logged": "2026-12-21",
+   "kind": "brief",
+   "category": "sports",
+   "label": "India men win maiden bronze at World Squash Team Championships, Cheongju, South Korea — lost 1–2 to France in semi-final (18 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: World Squash Team Championships 2026",
+    "Person: Velavan Senthilkumar",
+    "Person: Abhay Singh",
+    "Person: Ramit Tandon"
+   ],
+   "fact": "18 Dec 2026, Cheongju: India beat Switzerland 2-0 in QF (first semi-final), lost 1-2 to France (Senthilkumar won; Abhay Singh, Ramit Tandon lost) -> first-ever medal, bronze; previous best 5th (Hong Kong 2024). Squash added for LA 2028 Olympics.",
+   "sources": "News on AIR 17 & 18 Dec 2026; Deccan Chronicle/PTI 18 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "static-unsc",
+   "logged": "2026-12-21",
+   "kind": "static",
+   "category": "static/organisations",
+   "label": "UN Security Council — 15 members (5 P + 10 elected for 2 yrs); 9 votes with no P5 veto (Charter Art 27); India 8 terms, latest 2021–22",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Body: UN Security Council",
+    "Treaty: UN Charter"
+   ],
+   "fact": "UNSC: 15 members; P5 US, UK, France, Russia, China; 10 non-permanent elected by UNGA for 2-year terms (5 each year). Art 27: substantive decisions need 9 affirmative votes incl. concurring P5 (abstention not a veto). India non-permanent 8 times, latest 2021-22. ICJ at The Hague; Chapter VII = enforcement.",
+   "sources": "UN Charter (standard reference)",
+   "tests": []
+  },
+  {
+   "id": "static-art171",
+   "logged": "2026-12-21",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 171 — Legislative Council ≤ 1/3 of Assembly, ≥ 40; 1/3 local bodies, 1/12 graduates, 1/12 teachers, 1/3 MLAs, ~1/6 nominated by Governor",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 171",
+    "Art 172",
+    "Art 173"
+   ],
+   "fact": "Art 171: Council not more than one-third of Assembly strength, not less than 40; ~1/3 elected by local bodies, 1/12 by graduates of 3 years' standing, 1/12 by teachers (secondary and above, 3 years), 1/3 by MLAs from non-members, rest (~1/6) nominated by Governor. Art 172(2): Council permanent, 1/3 retire every second year. Art 173: ages 25 Assembly, 30 Council.",
+   "sources": "Constitution of India, Arts 171-173",
+   "tests": [
+    {
+     "date": "2026-12-21",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art74",
+   "logged": "2026-12-21",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 74(1) — President shall act on Council of Ministers' advice (42nd Am.); may require reconsideration once (44th Am. 1978); 74(2) advice not inquired into by courts",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 74",
+    "Art 75"
+   ],
+   "fact": "Art 74(1): Council of Ministers headed by PM to aid and advise; President shall act in accordance with advice (42nd Am. 1976); proviso (44th Am. 1978): may require reconsideration once, then must act on advice tendered after reconsideration. Art 74(2): question whether/what advice tendered shall not be inquired into in any court.",
+   "sources": "Constitution of India, Art 74",
+   "tests": [
+    {
+     "date": "2026-12-21",
+     "q": 9,
      "result": "pending"
     }
    ]

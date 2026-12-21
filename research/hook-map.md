@@ -1,6 +1,6 @@
 # Hook map
 
-Generated 2026-12-20 by `tools/hookmap.py` from `research/ca-items.json` — do not edit by hand.
+Generated 2026-12-21 by `tools/hookmap.py` from `research/ca-items.json` — do not edit by hand.
 Record: ✓ right · ✗ wrong · – left blank · … awaiting answers · · never tested.
 
 Use: before writing a CA or polity question, look up its hook here — test a **neighbour** of a hook he has
@@ -17,11 +17,11 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 - `ca-20261117-4` WPI Oct 2026 12.29% (fuel & power 32.84%); PLFS unemployment 4.9% — GK-ECO · ·
 - `ca-20261118-4` RERA at ten — Centre consults homebuyers on reforms — GK-CA · ·
 - `ca-20261118-6` Voyager 1 one light-day from Earth (18 Nov 2026) — GK-CA · ·
-- `ca-20261123-2` Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) — LEG-NEW · ·
 - `ca-20261123-3` OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) — GK-POL · ·
 - `ca-20261123-4` NITI Aayog PLI impact assessment — ₹2.4 lakh cr investment, ₹22.66 lakh cr output (13 Nov 2026) — GK-ECO · ·
-- `ca-20261123-5` Quad Leaders' Summit, Manila (mid-Nov 2026) — Business Leaders' Forum 2027 — GK-CA · ·
 - `ca-20261123-6` ISRO ground-tests upgraded PSLV third stage PS3 (12 Nov 2026) — GK-CA · ·
+- `ca-20261124-1` Saharanpur mosque demolition contempt plea relegated to Allahabad HC (SC, 23 Nov 2026); 2024 demolition guidelines — LEG-NEW · ·
+- `ca-20261124-2` Thiruparankundram Deepathoon lamp — SC one-time permission (20 Nov); TN HR&CE review petition (22 Nov 2026) — LEG-NEW, GK-POL · ·
 
 ## Confusions he has made (the wrong option he picked)
 
@@ -85,7 +85,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 19(1)(d) | Right to travel abroad under Art 21 extends to foreigners — bail condition relaxed on safeguards (Rajesh Bothra v CBI, 1 Dec 2026) `ca-20261202-L1` …; NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
 | Art 19(5) | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
 | Art 20 | Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` ✗……; Art 20(2) double jeopardy — departmental action is not prosecution `static-art20-2` … |
-| Art 21 | s. 17A PC Act split verdict `ca-20261106-1` ✓; Sujit Das — Art 22(2) clock from detention `ca-20261106-7` ✓✓✓; Harish Rana passive euthanasia `ca-20261108-1` …; Right to walk on footpaths is a fundamental right `ca-20261111-1` …; Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` ✗……; Internet access a fundamental right incl. children (Just Rights for Children Alliance v S. Harish, Oct 2026) `ca-20261115-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` …; Delhi HC: child's right to know biological father can outweigh father's privacy (DNA test upheld) `ca-20261122-1` …; Jharkhand HC: PMLA bail conditions cannot override Art 21 (Prayag Group case) `ca-20261122-2` …; Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` ·; Olga Tellis (1985) — right to livelihood in Art 21 `static-olga-tellis` …; Maneka Gandhi (1978) — Art 21 procedure must be just, fair, reasonable `static-maneka` …; ₹30 lakh compensation — jailed 7+ years after acquittal (Devilal Gond v. State of Chhattisgarh, 16 Nov 2026) `ca-20261128-1` ·; Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` ·; Right to travel abroad under Art 21 extends to foreigners — bail condition relaxed on safeguards (Rajesh Bothra v CBI, 1 Dec 2026) `ca-20261202-L1` …; Trial court must ensure legal aid when no lawyer comes forward — sentence suspended, compensation show-cause (Saddam v State of UP, SC 4 Dec 2026) `ca-20261207-1` · |
+| Art 21 | s. 17A PC Act split verdict `ca-20261106-1` ✓; Sujit Das — Art 22(2) clock from detention `ca-20261106-7` ✓✓✓; Harish Rana passive euthanasia `ca-20261108-1` …; Right to walk on footpaths is a fundamental right `ca-20261111-1` …; Art 359 — Arts 20 and 21 cannot be suspended in emergency (44th Am.) `static-art359` ✗……; Internet access a fundamental right incl. children (Just Rights for Children Alliance v S. Harish, Oct 2026) `ca-20261115-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` …; Delhi HC: child's right to know biological father can outweigh father's privacy (DNA test upheld) `ca-20261122-1` …; Jharkhand HC: PMLA bail conditions cannot override Art 21 (Prayag Group case) `ca-20261122-2` …; Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` …; Olga Tellis (1985) — right to livelihood in Art 21 `static-olga-tellis` …; Maneka Gandhi (1978) — Art 21 procedure must be just, fair, reasonable `static-maneka` …; ₹30 lakh compensation — jailed 7+ years after acquittal (Devilal Gond v. State of Chhattisgarh, 16 Nov 2026) `ca-20261128-1` ·; Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` ·; Right to travel abroad under Art 21 extends to foreigners — bail condition relaxed on safeguards (Rajesh Bothra v CBI, 1 Dec 2026) `ca-20261202-L1` …; Trial court must ensure legal aid when no lawyer comes forward — sentence suspended, compensation show-cause (Saddam v State of UP, SC 4 Dec 2026) `ca-20261207-1` · |
 | Art 21A | Art 21A — education 6–14 by 86th Am. 2002 (also Art 45, 51A(k)) `static-art21a` …; TET mandatory before regularising SSA contract teachers; exemption only if NCTE qualifications held at recruitment; last chance to 31 Aug 2028 (State of Tripura v. Sajal Deb, 2026 INSC 1306, 1 Dec 2026) `ca-20261203-1` · |
 | Art 22 | Sujit Das — Art 22(2) clock from detention `ca-20261106-7` ✓✓✓; Art 22(3) exceptions — enemy alien, preventive detention `static-art22-3` ✓; 24-hour production clock runs from detention (SC, 5 Nov 2026) `ca-20261112-4` …; Defect in serving grounds of arrest not by itself a bail ground — bail cancelled (State of Rajasthan v Jhabra Ram, SC, 28 Oct 2026) `ca-20261127-2` ·; Trial court must ensure legal aid when no lawyer comes forward — sentence suspended, compensation show-cause (Saddam v State of UP, SC 4 Dec 2026) `ca-20261207-1` · |
 | Art 22(2) | Digital-arrest frauds — SC suo motu: banks failing due diligence may compensate (Oct 2026) `ca-20261123-L1` … |
@@ -113,8 +113,8 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 66 | Art 66 — VP elected by all members of both Houses incl. nominated; no MLAs `static-vp-electorate` … |
 | Art 67 | Art 66 — VP elected by all members of both Houses incl. nominated; no MLAs `static-vp-electorate` … |
 | Art 72 | India votes against UN death-penalty moratorium (reported 16 Nov 2026) `ca-20261117-5` …; Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` · |
-| Art 74 | Art 78 — PM's duty to communicate Council of Ministers' decisions and legislative proposals to the President `static-art78` … |
-| Art 75 | Art 75(1A) — Union ministers incl. PM ≤ 15% of total LS membership (91st Am. 2003) `static-art75-1a` ……; Art 75(3) — Council of Ministers collectively responsible to the Lok Sabha (not Parliament) `static-art75-3` ✗…; No-confidence motion only in Lok Sabha (Art 75(3) collective responsibility to LS) `static-noconf-ls` ……; Art 78 — PM's duty to communicate Council of Ministers' decisions and legislative proposals to the President `static-art78` … |
+| Art 74 | Art 78 — PM's duty to communicate Council of Ministers' decisions and legislative proposals to the President `static-art78` …; Art 74(1) — President shall act on Council of Ministers' advice (42nd Am.); may require reconsideration once (44th Am. 1978); 74(2) advice not inquired into by courts `static-art74` … |
+| Art 75 | Art 75(1A) — Union ministers incl. PM ≤ 15% of total LS membership (91st Am. 2003) `static-art75-1a` ……; Art 75(3) — Council of Ministers collectively responsible to the Lok Sabha (not Parliament) `static-art75-3` ✗…; No-confidence motion only in Lok Sabha (Art 75(3) collective responsibility to LS) `static-noconf-ls` ……; Art 78 — PM's duty to communicate Council of Ministers' decisions and legislative proposals to the President `static-art78` …; Art 74(1) — President shall act on Council of Ministers' advice (42nd Am.); may require reconsideration once (44th Am. 1978); 74(2) advice not inquired into by courts `static-art74` … |
 | Art 75(3) | Art 75(3) — Council of Ministers collectively responsible to the Lok Sabha (not Parliament) `static-art75-3` ✗…; No-confidence motion only in Lok Sabha (Art 75(3) collective responsibility to LS) `static-noconf-ls` …… |
 | Art 76 | Art 76 Attorney-General — appointed by President, qualified as SC judge; Art 88 may speak in either House but cannot vote `static-art76-ag` … |
 | Art 77 | Art 78 — PM's duty to communicate Council of Ministers' decisions and legislative proposals to the President `static-art78` … |
@@ -122,7 +122,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 81 | Cabinet clears revised delimitation-linked women's-quota bill — LS 543→850, freeze to 2051, 2011 Census; special sitting 30 Nov–3 Dec (27 Nov 2026) `ca-20261128-2` ·; Constitution (131st Amendment) Bill 2026 (LS to 850 + women's quota via delimitation) fails special majority in Lok Sabha (Apr 2026); revised bill to special sitting from 30 Nov `ca-20261129-3` ·; Constitution (132nd Amendment) Bill 2026 listed for introduction in Lok Sabha 30 Nov 2026 — three-Bill package; uniform 50% LS rise (~815), freeze to 2051, women's quota before 2029 `ca-20261130-3` ·; Lok Sabha passes motion for leave to introduce Constitution (132nd Amendment) Bill + Delimitation (Second) + UT Laws (Second) Bills; 14 hours for debate (30 Nov 2026) `ca-20261201-3` ·; Lok Sabha passes Constitution (132nd Amendment) Bill 363–166 after paper-ballot recount (1 Dec 2026); RS special sitting 2 Dec `ca-20261202-3` ·; Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65 (3 Dec 2026); 242 voting, needed 162; LS cap 850, Assemblies 650, freeze to 2051; next: half the States ratify `ca-20261204-3` ·; Art 368(2) proviso — ratification by ≥ half the States when representation of States in Parliament (or other federal provisions) changes `static-art368-ratification` …; Constitution (107th Amendment) Act 2026 — assent 12 Dec 2026 (was 132nd Amendment Bill); LS cap 550→850, Assemblies 500→650, women one-third after delimitation `ca-20261215-3` …; SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` · |
 | Art 82 | Cabinet clears revised delimitation-linked women's-quota bill — LS 543→850, freeze to 2051, 2011 Census; special sitting 30 Nov–3 Dec (27 Nov 2026) `ca-20261128-2` ·; Constitution (131st Amendment) Bill 2026 (LS to 850 + women's quota via delimitation) fails special majority in Lok Sabha (Apr 2026); revised bill to special sitting from 30 Nov `ca-20261129-3` ·; Constitution (132nd Amendment) Bill 2026 listed for introduction in Lok Sabha 30 Nov 2026 — three-Bill package; uniform 50% LS rise (~815), freeze to 2051, women's quota before 2029 `ca-20261130-3` ·; Lok Sabha passes motion for leave to introduce Constitution (132nd Amendment) Bill + Delimitation (Second) + UT Laws (Second) Bills; 14 hours for debate (30 Nov 2026) `ca-20261201-3` ·; Lok Sabha passes Constitution (132nd Amendment) Bill 363–166 after paper-ballot recount (1 Dec 2026); RS special sitting 2 Dec `ca-20261202-3` ·; Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65 (3 Dec 2026); 242 voting, needed 162; LS cap 850, Assemblies 650, freeze to 2051; next: half the States ratify `ca-20261204-3` ·; Delimitation (Second) Act 2026 & UT Laws (Amendment) Second Act 2026 assented (12 Dec); delimitation law challenged in SC (14 Dec 2026) `ca-20261215-2` · |
 | Art 84 | SC declines plea to lower minimum age for contesting LS/Assembly polls (28 Nov 2026) — withdrawn, no ruling on merits `ca-20261201-2` · |
-| Art 85 | Parliament adjourned sine die 13 Aug 2026 but not prorogued (~100 days) `ca-20261124-3` ·; Winter Session summoned for 21–30 Dec 2026; Monsoon Session prorogued (announced 5 Dec 2026) — Art 85 `ca-20261211-3` · |
+| Art 85 | Parliament adjourned sine die 13 Aug 2026 but not prorogued (~100 days) `ca-20261124-3` ·; Winter Session summoned for 21–30 Dec 2026; Monsoon Session prorogued (announced 5 Dec 2026) — Art 85 `ca-20261211-3` ·; Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | Art 85(2) | Parliament adjourned sine die 13 Aug 2026 but not prorogued (~100 days) `ca-20261124-3` · |
 | Art 87 | Governors walk out of address (TN, Karnataka) `ca-20261106-2` … |
 | Art 88 | Art 76 Attorney-General — appointed by President, qualified as SC judge; Art 88 may speak in either House but cannot vote `static-art76-ag` … |
@@ -137,6 +137,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 110(3) | Art 110(3) — Speaker's decision that a Bill is a Money Bill is final; RS 14 days (Art 109) `static-art110-speaker` … |
 | Art 111 | Art 110(3) — Speaker's decision that a Bill is a Money Bill is final; RS 14 days (Art 109) `static-art110-speaker` … |
 | Art 112 | Economic Survey 2025-26 `ca-20261106-3` …; Union Budget 2026-27 (FD 4.3%) `ca-20261107-2` … |
+| Art 115 | Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | Art 117 | Art 110(3) — Speaker's decision that a Bill is a Money Bill is final; RS 14 days (Art 109) `static-art110-speaker` … |
 | Art 118(4) | Art 108 — joint sitting only for ordinary Bills; Speaker presides; not Money/Amendment Bills `static-art108-joint` … |
 | Art 124 | Surya Kant 53rd CJI `ca-20261026-2` ✗–…; Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` …; Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` ……; SC notice on PIL to finalise judges' MoP, collegium under RTI (Lok Prahari, 18 Nov 2026) `ca-20261119-2` … |
@@ -162,8 +163,9 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 168 | Art 169 — Legislative Council created/abolished by Parliamentary law on Assembly special-majority resolution; not an Art 368 amendment `static-art169` … |
 | Art 169 | Legislative Council polls; Art 169 `ca-20261105-5` ✓; Karnataka Assembly passes Bill repealing 2022 anti-conversion Act (10 Dec 2026, Belagavi) — Council and Governor pending `ca-20261217-3` ·; Art 169 — Legislative Council created/abolished by Parliamentary law on Assembly special-majority resolution; not an Art 368 amendment `static-art169` … |
 | Art 170 | Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65 (3 Dec 2026); 242 voting, needed 162; LS cap 850, Assemblies 650, freeze to 2051; next: half the States ratify `ca-20261204-3` ·; Constitution (107th Amendment) Act 2026 — assent 12 Dec 2026 (was 132nd Amendment Bill); LS cap 550→850, Assemblies 500→650, women one-third after delimitation `ca-20261215-3` …; SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` · |
-| Art 171 | Legislative Council polls; Art 169 `ca-20261105-5` ✓; Art 169 — Legislative Council created/abolished by Parliamentary law on Assembly special-majority resolution; not an Art 368 amendment `static-art169` … |
-| Art 173 | SC declines plea to lower minimum age for contesting LS/Assembly polls (28 Nov 2026) — withdrawn, no ruling on merits `ca-20261201-2` · |
+| Art 171 | Legislative Council polls; Art 169 `ca-20261105-5` ✓; Art 169 — Legislative Council created/abolished by Parliamentary law on Assembly special-majority resolution; not an Art 368 amendment `static-art169` …; Art 171 — Legislative Council ≤ 1/3 of Assembly, ≥ 40; 1/3 local bodies, 1/12 graduates, 1/12 teachers, 1/3 MLAs, ~1/6 nominated by Governor `static-art171` … |
+| Art 172 | Art 171 — Legislative Council ≤ 1/3 of Assembly, ≥ 40; 1/3 local bodies, 1/12 graduates, 1/12 teachers, 1/3 MLAs, ~1/6 nominated by Governor `static-art171` … |
+| Art 173 | SC declines plea to lower minimum age for contesting LS/Assembly polls (28 Nov 2026) — withdrawn, no ruling on merits `ca-20261201-2` ·; Art 171 — Legislative Council ≤ 1/3 of Assembly, ≥ 40; 1/3 local bodies, 1/12 graduates, 1/12 teachers, 1/3 MLAs, ~1/6 nominated by Governor `static-art171` … |
 | Art 176 | Governors walk out of address (TN, Karnataka) `ca-20261106-2` … |
 | Art 190(3)(b) | SC notice on Madras HC order upholding resignations of 6 AIADMK MLAs who joined TVK — scope of Speaker's inquiry, Art 190(3)(b) (17 Dec 2026) `ca-20261219-3` · |
 | Art 191 | SC notice on resign-and-recontest pleas — election expenditure security, Tenth Schedule "side door" (CJI Surya Kant bench, 26–27 Oct 2026) `ca-20261126-2` · |
@@ -188,7 +190,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 254 | SARFAESI v MPID Act priority referred to larger bench (SC, 27 Nov 2026) — headline only `ca-20261130-2` ·; Rajasthan Assembly passes Uniform Civil Code Bill — fifth State (14 Dec 2026) `ca-20261216-3` … |
 | Art 262 | Cauvery: SC dismisses Tamil Nadu's pleas for 11 TMC from Karnataka (20 Nov 2026) `ca-20261122-3` … |
 | Art 269A | Gross GST Nov 2026 ₹2.16 lakh cr (+27.2%, fastest in 4+ years); net ₹1.78 lakh cr (+16.8%); refunds ₹38,865 cr `ca-20261203-4` · |
-| Art 279A | GST Oct 2026 ₹2.31 lakh cr `ca-20261107-5` …; Record GST April 2026 ₹2.43 lakh cr `ca-20261110-2` …; GST Sept 2026 ₹2.04 lakh cr (+14.7%) `ca-20261114-2` ·; Gross GST Nov 2026 ₹2.16 lakh cr (+27.2%, fastest in 4+ years); net ₹1.78 lakh cr (+16.8%); refunds ₹38,865 cr `ca-20261203-4` · |
+| Art 279A | GST Oct 2026 ₹2.31 lakh cr `ca-20261107-5` …; Record GST April 2026 ₹2.43 lakh cr `ca-20261110-2` …; GST Sept 2026 ₹2.04 lakh cr (+14.7%) `ca-20261114-2` ·; Gross GST Nov 2026 ₹2.16 lakh cr (+27.2%, fastest in 4+ years); net ₹1.78 lakh cr (+16.8%); refunds ₹38,865 cr `ca-20261203-4` ·; Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | Art 300A | Right to property — Art 300A (44th Am. 1978 deleted 19(1)(f), 31) `static-art300a` ✓; Land Acquisition Act 1894 s. 23(1A) 12% additional amount runs from date of local public notice, not Gazette date (SC, reported 29 Nov 2026) `ca-20261130-1` · |
 | Art 310 | Probationer discharge for unsuitability not stigmatic (G. Srinivasan, Art 311(2)) `ca-20261118-3` … |
 | Art 311 | Custody > 48 hours = deemed suspension (Vishwajeet Singh, 11 Nov 2026) `ca-20261117-1` …; Probationer discharge for unsuitability not stigmatic (G. Srinivasan, Art 311(2)) `ca-20261118-3` … |
@@ -228,6 +230,8 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | BNS 303 | BNS replaced IPC (1 Jul 2024) `ca-20261020-1` ✓ |
 | BNS 316 | SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` · |
 | BNS 319 | Digital-arrest frauds — SC suo motu: banks failing due diligence may compensate (Oct 2026) `ca-20261123-L1` … |
+| BNS 74 | Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
+| BNS 79 | Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
 | BNS 80 | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` … |
 | BNS 82 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | BNS 85 | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` …; s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` …; SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` · |
@@ -239,7 +243,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | BNSS 181 | Police statement cannot override sworn testimony — contradiction only impeaches credit (Naresh v State of Haryana, 16 Nov 2026) `ca-20261125-1` · |
 | BNSS 193 | SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026) `ca-20261215-1` · |
 | BNSS 210 | SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026) `ca-20261215-1` · |
-| BNSS 218 | Jodhpur Discoms — s. 197 sanction test `ca-20261104-7` ✓✗; Art 12 'State' ≠ government servant `static-art12` ✗✓; Forging records not official duty — no s. 197 sanction (Ashok v Mahesh) `ca-20261118-1` … |
+| BNSS 218 | Jodhpur Discoms — s. 197 sanction test `ca-20261104-7` ✓✗; Art 12 'State' ≠ government servant `static-art12` ✗✓; Forging records not official duty — no s. 197 sanction (Ashok v Mahesh) `ca-20261118-1` …; Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
 | BNSS 329 | Handwriting expert must be examined — not a s. 293 CrPC / s. 329 BNSS report (Goverdhan, 3 Nov 2026) `ca-20261116-2` … |
 | BNSS 348 | Court-witness power is the trial court's discretion — CBI v. S. Kannan (SC, 7 Dec 2026) `ca-20261208-1` · |
 | BNSS 360 | Premwati v State of UP, 2026 INSC 1354 — prosecutor must apply own mind on s. 321 CrPC withdrawal even on govt direction (SC, reported 15 Dec 2026) `ca-20261216-1` · |
@@ -264,7 +268,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | CrPC 162 | Police statement cannot override sworn testimony — contradiction only impeaches credit (Naresh v State of Haryana, 16 Nov 2026) `ca-20261125-1` · |
 | CrPC 173 | SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026) `ca-20261215-1` · |
 | CrPC 190 | SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026) `ca-20261215-1` · |
-| CrPC 197 | Jodhpur Discoms — s. 197 sanction test `ca-20261104-7` ✓✗; Art 12 'State' ≠ government servant `static-art12` ✗✓; Forging records not official duty — no s. 197 sanction (Ashok v Mahesh) `ca-20261118-1` … |
+| CrPC 197 | Jodhpur Discoms — s. 197 sanction test `ca-20261104-7` ✓✗; Art 12 'State' ≠ government servant `static-art12` ✗✓; Forging records not official duty — no s. 197 sanction (Ashok v Mahesh) `ca-20261118-1` …; Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
 | CrPC 2(o) | SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026) `ca-20261215-1` · |
 | CrPC 293 | Handwriting expert must be examined — not a s. 293 CrPC / s. 329 BNSS report (Goverdhan, 3 Nov 2026) `ca-20261116-2` … |
 | CrPC 311 | Court-witness power is the trial court's discretion — CBI v. S. Kannan (SC, 7 Dec 2026) `ca-20261208-1` · |
@@ -285,10 +289,12 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | IPC 307 | Investigation by officer below prescribed rank no ground to quash SC/ST Act charges — prejudice test; reinvestigation cures (Shivmurat Saket, 2 Dec 2026) `ca-20261204-1` · |
 | IPC 326A | SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` · |
 | IPC 326B | SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` · |
+| IPC 354 | Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
 | IPC 406 | SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` · |
 | IPC 419 | Digital-arrest frauds — SC suo motu: banks failing due diligence may compensate (Oct 2026) `ca-20261123-L1` … |
 | IPC 494 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | IPC 498A | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` …; s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` …; SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` · |
+| IPC 509 | Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
 
 ## Acts
 
@@ -319,7 +325,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | CPCR Act 2005 | NCPCR draft framework for children's online platforms — no algorithmic feeds under 18; chatbots/infinite scroll/likes off 13–15 (reported 19 Dec 2026) `ca-20261220-2` · |
 | Citizenship Act 1955 | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` · |
 | Commissions of Inquiry Act 1952 | Manipur violence inquiry commission — 7th extension to 20 May 2027 (Justice B. S. Chauhan) `ca-20261116-3` … |
-| Companies Act 2013 | Doctrine of indoor management protects bona fide buyer (Elaine Info Solutions) `ca-20261118-2` … |
+| Companies Act 2013 | Doctrine of indoor management protects bona fide buyer (Elaine Info Solutions) `ca-20261118-2` …; Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | Constitution (106th Amendment) Act 2023 | Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65 (3 Dec 2026); 242 voting, needed 162; LS cap 850, Assemblies 650, freeze to 2051; next: half the States ratify `ca-20261204-3` · |
 | Constitution (107th Amendment) Act 2026 | SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` · |
 | Constitution (131st Amendment) Bill 2026 | Constitution (131st Amendment) Bill 2026 (LS to 850 + women's quota via delimitation) fails special majority in Lok Sabha (Apr 2026); revised bill to special sitting from 30 Nov `ca-20261129-3` · |
@@ -327,7 +333,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Constitution (SC) Order 1950 | Conversion does not carry backward-class status — TN G.O. 314 quashing upheld (Sameer Ahamed, 15 Oct 2026) `ca-20261115-2` … |
 | Consumer Protection Act 2019 | NCDRC upholds CCPA ₹10 lakh × 2 penalty on ExportersIndia for explosives listings (12 Nov 2026) `ca-20261117-2` … |
 | Contempt of Courts Act 1971 | SC contempt notice to Kerala Congress (Art 129) `ca-20261110-4` … |
-| Copyright Act 1957 | Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` · |
+| Copyright Act 1957 | Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` … |
 | Criminal Law (Amendment) Act 2013 | SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` · |
 | DPDP Act 2023 | DPDP Rules 2025 (MeitY) `ca-20261027-1` ✓; DPDP journalism-exemption plea `ca-20261103-4` ✓; DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` …; NCPCR draft framework for children's online platforms — no algorithmic feeds under 18; chatbots/infinite scroll/likes off 13–15 (reported 19 Dec 2026) `ca-20261220-2` · |
 | DPDP Rules 2025 | DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` … |
@@ -363,9 +369,10 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Maharashtra Public Trusts Act 1950 | Art 227 is supervisory, not appellate — trust-land sale sanction restored (Destini RealPro v. Makhecha, 2026 INSC 1278, 26 Nov 2026) `ca-20261129-2` · |
 | Maharashtra Village Panchayats Act 1959 | Two-child norm 'lost relevance' — referred to larger bench (Mangala Ingle, 4 Nov 2026) `ca-20261113-5` … |
 | Maharashtra Zilla Parishads and Panchayat Samitis Act 1961 | No vested right to a reserved panchayat seat — rotation upheld (SC, 16 Nov 2026) `ca-20261117-3` … |
-| Motor Vehicles Act 1988 | Right to walk on footpaths is a fundamental right `ca-20261111-1` …; SC upholds end of Karnataka bike-taxi ban — "better to regulate than ban" (20 Nov 2026) `ca-20261121-1` … |
+| Motor Vehicles Act 1988 | Right to walk on footpaths is a fundamental right `ca-20261111-1` …; SC upholds end of Karnataka bike-taxi ban — "better to regulate than ban" (20 Nov 2026) `ca-20261121-1` …; Padmaraju S.L. v MD, BMTC, 2026 INSC 1338 — heavy vehicle hitting two-wheeler from behind: rebuttable presumption of total negligence; HC's 40% contributory negligence set aside (SC, 9 Dec 2026) `ca-20261221-2` · |
 | NDPS Act 1985 | Sujit Das — Art 22(2) clock from detention `ca-20261106-7` ✓✓✓; 24-hour production clock runs from detention (SC, 5 Nov 2026) `ca-20261112-4` … |
 | NI Act 1881 | Ravindra Banthia v Sree Minerals — non-signatory directors not liable under s.138/141 NI Act where offence completed after IRP took over (SC, 14 Dec 2026) `ca-20261220-1` · |
+| National Anti-Doping Act 2022 | Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | National Highways Act 1956 | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
 | National Highways Fee Rules 2008 | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
 | Negotiable Instruments Act 1881 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman, 2026 INSC 1355 — premature s.138 NI complaint doesn't save limitation for fresh complaint (SC, 11 Dec 2026) `ca-20261217-1` · |
@@ -412,7 +419,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | A. John Kennedy v State of TN (2026) | Cultivation alone ≠ forest dweller under FRA (A. John Kennedy, 6 Nov 2026) `ca-20261114-4` … |
 | A. K. Gopalan v State of Madras (1950) | Maneka Gandhi (1978) — Art 21 procedure must be just, fair, reasonable `static-maneka` … |
 | A. K. Kraipak v Union of India (1969) | Rule against bias — complainant-side kin as inquiry convenor voids inquiry (Ku. Kiran, 17 Nov 2026) `ca-20261119-L1` … |
-| Amitabh Bachchan v Rajat Nagi | Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` · |
+| Amitabh Bachchan v Rajat Nagi | Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` … |
 | Anand Narayan Shukla v Jagat Dhari | Pritam Lal Yadav v Qiyamuddin Ahmed — photocopy of DD is not payment; specific-performance decree rescinded (SC order 2 Dec, reported 11 Dec 2026) `ca-20261214-2` · |
 | Anoop Baranwal v Union of India | CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` …; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` · |
 | Anuradha Bhasin (2020) | Internet access a fundamental right incl. children (Just Rights for Children Alliance v S. Harish, Oct 2026) `ca-20261115-1` … |
@@ -423,6 +430,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Bachan Singh v State of Punjab (1980) | India votes against UN death-penalty moratorium (reported 16 Nov 2026) `ca-20261117-5` … |
 | Balaji Formalin (2026) | Maharashtra Poisons Rules 18A/18B (methanol) struck down — Arts 14, 19(1)(g) (Balaji Formalin, 18 Sep 2026) `ca-20261114-1` … |
 | Balaji Raghavan v Union of India (1996) | Art 18 — Bharat Ratna/Padma not titles (Balaji Raghavan 1996) `static-art18-titles` … |
+| Barasha Borah Bordoloi v Diganta Borah | Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
 | Bhajan Lal (1992) | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` … |
 | Bhumika Trust | Deemed one-year practice benefit not extended to 2026 law graduates (SC, 19 Nov 2026) `ca-20261120-2` ✓ |
 | Bibol Toppo v State of Odisha | Gram Sabha consent mandatory in Scheduled Areas — s. 41(3) RFCTLARR (Bibol Toppo, 19 Nov 2026) `ca-20261120-1` ✗ |
@@ -456,7 +464,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Javed v. State of Haryana | Two-child norm 'lost relevance' — referred to larger bench (Mangala Ingle, 4 Nov 2026) `ca-20261113-5` … |
 | John Daniel v Union of India | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` · |
 | Just Rights for Children Alliance v S. Harish | Internet access a fundamental right incl. children (Just Rights for Children Alliance v S. Harish, Oct 2026) `ca-20261115-1` … |
-| K S Puttaswamy v Union of India | Delhi HC: child's right to know biological father can outweigh father's privacy (DNA test upheld) `ca-20261122-1` …; Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` · |
+| K S Puttaswamy v Union of India | Delhi HC: child's right to know biological father can outweigh father's privacy (DNA test upheld) `ca-20261122-1` …; Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` … |
 | K. Lakshminarayanan v UoI | J&K LG Manoj Sinha nominates five MLAs (15 Dec 2026) — JKRA 2019 ss.15, 15A, 15B; strength 95, effective 94 `ca-20261220-3` · |
 | K. S. Puttaswamy (2017) | DPDP consent-manager rules in force (13 Nov 2026); register with Data Protection Board `ca-20261116-1` … |
 | K. S. Puttaswamy v Union of India (Aadhaar) | Art 110(3) — Speaker's decision that a Bill is a Money Bill is final; RS 14 days (Art 109) `static-art110-speaker` … |
@@ -488,10 +496,12 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Minerva Mills v Union of India | SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` · |
 | NJAC case (2015) | SC notice on PIL to finalise judges' MoP, collegium under RTI (Lok Prahari, 18 Nov 2026) `ca-20261119-2` … |
 | Naresh v State of Haryana (2026) | Police statement cannot override sworn testimony — contradiction only impeaches credit (Naresh v State of Haryana, 16 Nov 2026) `ca-20261125-1` · |
+| National Insurance v Pranay Sethi | Padmaraju S.L. v MD, BMTC, 2026 INSC 1338 — heavy vehicle hitting two-wheeler from behind: rebuttable presumption of total negligence; HC's 40% contributory negligence set aside (SC, 9 Dec 2026) `ca-20261221-2` · |
 | Neeraj Dutta v State (NCT of Delhi) (2022) | Recovery of tainted money alone cannot prove bribery; trap officer's account of panch = hearsay (Har Parsad Gaur, 17 Nov 2026) `ca-20261125-2` · |
 | Olga Tellis v Bombay Municipal Corporation | Olga Tellis (1985) — right to livelihood in Art 21 `static-olga-tellis` … |
 | P. Mohanraj v Shah Brothers Ispat | Ravindra Banthia v Sree Minerals — non-signatory directors not liable under s.138/141 NI Act where offence completed after IRP took over (SC, 14 Dec 2026) `ca-20261220-1` · |
 | PUCL v Union of India (2003) | Mukesh Malhotra v Ramniwas Rawat — SC upholds voiding of Vijaypur bypoll for non-disclosure of criminal cases (9 Dec 2026) `ca-20261210-1` … |
+| Padmaraju S.L. v MD BMTC | Padmaraju S.L. v MD, BMTC, 2026 INSC 1338 — heavy vehicle hitting two-wheeler from behind: rebuttable presumption of total negligence; HC's 40% contributory negligence set aside (SC, 9 Dec 2026) `ca-20261221-2` · |
 | Pankaj Bansal (2023) | Defect in serving grounds of arrest not by itself a bail ground — bail cancelled (State of Rajasthan v Jhabra Ram, SC, 28 Oct 2026) `ca-20261127-2` · |
 | Pooja Ramesh Singh v J&K Bank (2026) | Fake AI precedents void NCLT/NCLAT orders (Pooja Ramesh Singh, Jul 2026) `ca-20261112-1` … |
 | Prabir Purkayastha (2024) | Defect in serving grounds of arrest not by itself a bail ground — bail cancelled (State of Rajasthan v Jhabra Ram, SC, 28 Oct 2026) `ca-20261127-2` · |
@@ -639,7 +649,8 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Lok Sabha | Parliament adjourned sine die 13 Aug 2026 but not prorogued (~100 days) `ca-20261124-3` · |
 | Lokpal | s. 17A PC Act split verdict `ca-20261106-1` ✓ |
 | Lowy Institute (Sydney) | Lowy Asia Power Index 2026 — India 3rd (40.5); US 78.9, China 73.6 (reported 26 Nov 2026) `ca-20261127-5` · |
-| MNRE | Small Hydro Power Development Scheme 2026-27 to 2030-31 — ₹2,584.60 cr, ~1,500 MW `ca-20261124-4` · |
+| MACT | Padmaraju S.L. v MD, BMTC, 2026 INSC 1338 — heavy vehicle hitting two-wheeler from behind: rebuttable presumption of total negligence; HC's 40% contributory negligence set aside (SC, 9 Dec 2026) `ca-20261221-2` · |
+| MNRE | Small Hydro Power Development Scheme 2026-27 to 2030-31 — ₹2,584.60 cr, ~1,500 MW `ca-20261124-4` ·; PM Surya Ghar: fresh applications paused (MNRE, 18 Dec 2026) — 1 crore household target by 31 Mar 2027 filled in the active pipeline (~72 lakh + ~28 lakh ULA) `ca-20261221-4` · |
 | MPC | RBI holds repo 5.25% (8 Apr 2026) `ca-20261109-2` …; RBI hikes repo 25 bps to 5.50%, stance "calibrated tightening" (9 Oct 2026); Oct CPI 6.09% `ca-20261115-3` …; RBI hikes repo 50 bps to 6.00% (MPC 2–4 Dec 2026); SDF 5.75, MSF/Bank Rate 6.25; FY27 GDP 7.5%, CPI 5.3% `ca-20261207-4` … |
 | MeitY | DPDP Rules 2025 (MeitY) `ca-20261027-1` ✓; India AI Impact Summit 2026 `ca-20261101-1` ✗✓–✓; IndiaAI Mission outlay ₹10,372 cr `ca-20261101-2` ✗; NCPCR draft framework for children's online platforms — no algorithmic feeds under 18; chatbots/infinite scroll/likes off 13–15 (reported 19 Dec 2026) `ca-20261220-2` · |
 | Ministry of Commerce & Industry | Record merchandise exports Oct 2026 $49.47 bn; goods deficit $39.88 bn `ca-20261116-4` · |
@@ -677,7 +688,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Olympic Council of Asia | India 4th at Aichi-Nagoya Asian Games 2026 — 85 medals (21 gold) `ca-20261114-3` … |
 | Oxford University Press | Oxford Word of the Year 2026 — 'slopaganda' (OUP, 1 Dec 2026); 2025 Oxford 'rage bait', Merriam-Webster 2025 'slop' `ca-20261203-5` · |
 | PESO | NCDRC upholds CCPA ₹10 lakh × 2 penalty on ExportersIndia for explosives listings (12 Nov 2026) `ca-20261117-2` … |
-| Quad | Quad Leaders' Summit, Manila (mid-Nov 2026) — Business Leaders' Forum 2027 `ca-20261123-5` · |
+| Quad | Quad Leaders' Summit, Manila (mid-Nov 2026) — Business Leaders' Forum 2027 `ca-20261123-5` … |
 | RBI | RBI holds repo 5.25% (8 Apr 2026) `ca-20261109-2` …; Forex reserves $717.06 bn (wk to 30 Oct 2026); CPI Sept 5.54% `ca-20261111-5` …; RBI holds repo 5.25%, FY27 GDP 6.7% (MPC, 5 Aug 2026) `ca-20261113-2` …; RBI hikes repo 25 bps to 5.50%, stance "calibrated tightening" (9 Oct 2026); Oct CPI 6.09% `ca-20261115-3` …; Digital-arrest frauds — SC suo motu: banks failing due diligence may compensate (Oct 2026) `ca-20261123-L1` …; RBI draft Digital Payment rules — stop switch, default-off channels, trusted person (23 Nov 2026) `ca-20261125-4` ·; RBI cuts daily CRR maintenance floor 99% → 90% (27 Nov 2026, from fortnight of 1 Dec) `ca-20261128-3` ·; Sucheta Dalal PIL on unclaimed financial assets disposed — SC notes measures taken (1 Dec 2026) `ca-20261202-2` ·; RBI hikes repo 50 bps to 6.00% (MPC 2–4 Dec 2026); SDF 5.75, MSF/Bank Rate 6.25; FY27 GDP 7.5%, CPI 5.3% `ca-20261207-4` … |
 | RBI MPC | RBI repo 5.25% (Dec 2025) `ca-20261104-2` ✗; S&P raises India FY28 growth forecast to 7.2% (from 7%); FY27 kept at 7% (7 Dec 2026) `ca-20261210-4` · |
 | RSF | World Press Freedom Index 2026 — India 157 `ca-20261109-3` … |
@@ -692,7 +703,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | SIDBI | Startup India: ~2.62 lakh DPIIT-recognised startups (Nov 2026) `ca-20261112-6` · |
 | SJVN | Arun-3 (900 MW) India–Nepal tripartite direct agreement — IBN, SJVN Arun-3 PDC, lenders (reported 17 Dec 2026) `ca-20261220-5` · |
 | State Human Rights Commission | Punjab SHRC v Jatt Ram — SHRCs may inquire into private persons' violations where the State failed to protect; not private disputes; s.18 PHRA recommendations recommendatory (SC, 17 Dec 2026) `ca-20261218-1` · |
-| Supreme Court | Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` …; Art 136(2) — no special leave against Armed Forces courts/tribunals `static-art136` …; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; Art 143(1) — SC 'may' report its opinion (can decline; Ismail Faruqui 1994); 143(2) 'shall' `static-art143-may` … |
+| Supreme Court | Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` …; Art 136(2) — no special leave against Armed Forces courts/tribunals `static-art136` …; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; Art 143(1) — SC 'may' report its opinion (can decline; Ismail Faruqui 1994); 143(2) 'shall' `static-art143-may` …; Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
 | Supreme Court Collegium | Collegium recommends ASG K. M. Nataraj as SC judge — 12th direct from the Bar (18 Dec 2026) `ca-20261219-6` · |
 | Supreme Court Legal Services Committee | SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` · |
 | Supreme Court of India | SC upholds end of Karnataka bike-taxi ban — "better to regulate than ban" (20 Nov 2026) `ca-20261121-1` …; SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026) `ca-20261215-1` · |
@@ -700,11 +711,13 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Tamil Nadu Legislative Assembly | SC notice on Madras HC order upholding resignations of 6 AIADMK MLAs who joined TVK — scope of Speaker's inquiry, Art 190(3)(b) (17 Dec 2026) `ca-20261219-3` · |
 | UGC | UGC Equity Regulations 2026 stayed `ca-20261105-1` ✗ |
 | UN SDSN | World Happiness Report 2026 — India 116 `ca-20261108-3` … |
+| UN Security Council | UNSC backs phased, security-dependent UNIFIL withdrawal from Lebanon during 2027 (French draft, 18 Dec 2026); mandate ends 31 Dec 2026 `ca-20261221-5` ·; UN Security Council — 15 members (5 P + 10 elected for 2 yrs); 9 votes with no P5 veto (Charter Art 27); India 8 terms, latest 2021–22 `static-unsc` · |
 | UN Tourism (Madrid) | Dholavira named UN Tourism Best Tourism Village 2026; Ahobilam in Upgrade Programme (Buenos Aires, 10 Dec 2026) `ca-20261214-6` · |
 | UNDP | UNDP HDR 2026 — India 127/193, HDI 0.700, enters High category for first time (1 Dec 2026) `ca-20261204-5` … |
 | UNESCO | Mahabharata, Arthashastra, Rajatarangini on UNESCO MOWCAP register `ca-20261110-6` … |
 | UNFCCC | COP31 opens in Antalya (9-20 Nov 2026) `ca-20261109-7` …; COP31 opens in Antalya, Türkiye (9 Nov 2026) `ca-20261112-5` …; COP31 Antalya (9–20 Nov 2026) ends without overarching agreement on fossil-fuel language; COP32 Addis Ababa 2027 `ca-20261124-5` … |
 | UNGA | India votes against UN death-penalty moratorium (reported 16 Nov 2026) `ca-20261117-5` … |
+| UNIFIL | UNSC backs phased, security-dependent UNIFIL withdrawal from Lebanon during 2027 (French draft, 18 Dec 2026); mandate ends 31 Dec 2026 `ca-20261221-5` · |
 | UPSC | SC fresh guidelines on DGP appointments — no combined Level 16 + Level 15 list to UPSC (Prakash Singh v UoI, 1 Dec 2026) `ca-20261202-1` · |
 | USTR | USTR Section 301 "structural excess capacity" probe — India among 16 economies; India rejects (Mar–Nov 2026) `ca-20261126-5` · |
 | United World Wrestling | Manisha Bhanwala world wrestling champion `ca-20261107-6` … |
@@ -719,6 +732,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 
 | Hook | Items (record) |
 |---|---|
+| Abhay Singh | India men win maiden bronze at World Squash Team Championships, Cheongju, South Korea — lost 1–2 to France in semi-final (18 Dec 2026) `ca-20261221-6` · |
 | Ajai Lamba | Manipur violence inquiry commission — 7th extension to 20 May 2027 (Justice B. S. Chauhan) `ca-20261116-3` … |
 | Anand Mohan | Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` · |
 | Andrej Babiš | PM four-nation tour 10–17 Dec 2026 — first Indian PM visit to Czech Republic; G20 Miami 14–15 Dec `ca-20261210-5` · |
@@ -796,6 +810,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Rai Chattopadhyay | Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026) `ca-20261203-2` · |
 | Rajesh Agrawal | Record merchandise exports Oct 2026 $49.47 bn; goods deficit $39.88 bn `ca-20261116-4` · |
 | Rajnath Singh | AK-203 'SHER' — first 100% indigenous rifle handed to Rajnath Singh, Amethi (12 Dec 2026); IRRPL Korwa `ca-20261215-6` · |
+| Ramit Tandon | India men win maiden bronze at World Squash Team Championships, Cheongju, South Korea — lost 1–2 to France in semi-final (18 Dec 2026) `ca-20261221-6` · |
 | S. Jaishankar | India–Denmark Joint Action Plan 2027–31 (Jaishankar–Løkke Rasmussen, New Delhi, 28 Nov 2026) under Green Strategic Partnership `ca-20261201-5` · |
 | Sam Dalrymple | Sam Dalrymple wins Kamaladevi Chattopadhyay NIF Book Prize 2026 for 'Shattered Lands' (announced 27 Nov 2026) `ca-20261129-6` · |
 | Sam Manekshaw | 1971 war — Vijay Diwas 16 Dec; Niazi surrendered to Lt Gen J. S. Aurora at Dhaka; ~93,000 POWs; Simla Agreement 2 Jul 1972 `static-1971-war` · |
@@ -818,6 +833,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Ujjal Bhuyan | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
 | V. Anantha Nageswaran | Economic Survey 2025-26 `ca-20261106-3` …; Q2 FY27 (Jul–Sep 2026) GDP 7.9% (NSO, 30 Nov 2026); Q1 7.8%; GVA 7.8%; RBI FY27 forecast 7.1% `ca-20261202-4` ·; India's Climate Finance Taxonomy framework (DEA, 17 Dec 2026) — Adaptation First, DNSH, voluntary; IMC chaired by CEA `ca-20261220-4` · |
 | V. Mohana | Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` … |
+| Velavan Senthilkumar | India men win maiden bronze at World Squash Team Championships, Cheongju, South Korea — lost 1–2 to France in semi-final (18 Dec 2026) `ca-20261221-6` · |
 | Vikram Nath | Cauvery: SC dismisses Tamil Nadu's pleas for 11 TMC from Karnataka (20 Nov 2026) `ca-20261122-3` …; SC declines to bar MPs facing defection petitions from Delimitation Bill vote; Priya Mishra plea dismissed (3 Dec 2026) `ca-20261204-2` ·; Ravindra Banthia v Sree Minerals — non-signatory directors not liable under s.138/141 NI Act where offence completed after IRP took over (SC, 14 Dec 2026) `ca-20261220-1` · |
 | Viswanathan Anand | Anuj Shrivatri India's 100th chess GM (8 Nov 2026) `ca-20261115-7` … |
 | Volodymyr Zelenskyy | PM Modi meets Zelenskyy in Brussels (17 Dec 2026), a day after the India–EU FTA signing `ca-20261219-5` · |
@@ -869,6 +885,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Paris Agreement | India's Climate Finance Taxonomy framework (DEA, 17 Dec 2026) — Adaptation First, DNSH, voluntary; IMC chaired by CEA `ca-20261220-4` · |
 | Rome Statute | International Criminal Court sits at The Hague `static-icc-hague` ✓ |
 | Simla Agreement | 1971 war — Vijay Diwas 16 Dec; Niazi surrendered to Lt Gen J. S. Aurora at Dhaka; ~93,000 POWs; Simla Agreement 2 Jul 1972 `static-1971-war` · |
+| UN Charter | UN Security Council — 15 members (5 P + 10 elected for 2 yrs); 9 votes with no P5 veto (Charter Art 27); India 8 terms, latest 2021–22 `static-unsc` · |
 | Vienna Convention (1985) | 2026 Antarctic ozone hole largest in about a decade; 7th largest in 48 years (NASA/NOAA, Nov 2026); recovery on track `ca-20261202-5` · |
 
 ## Events
@@ -949,10 +966,11 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | National Water Awards | 7th National Water Awards (2025) — UP (WRM), Tamil Nadu (JJM), Andhra Pradesh (JSJB) first; President to confer 28 Dec 2026 `ca-20261216-6` · |
 | Nobel Peace Prize 2026 | Navi Pillay receives 2026 Nobel Peace Prize, Oslo City Hall (10 Dec 2026) `ca-20261211-5` … |
 | PM Mudra Yojana | CGFMU (Mudra) & Stand-Up India extended to 2030-31 (Cabinet, 11 Nov 2026) `ca-20261121-4` … |
+| PM Surya Ghar Muft Bijli Yojana | PM Surya Ghar: fresh applications paused (MNRE, 18 Dec 2026) — 1 crore household target by 31 Mar 2027 filled in the active pipeline (~72 lakh + ~28 lakh ULA) `ca-20261221-4` · |
 | PM visit to Czech Republic | PM four-nation tour 10–17 Dec 2026 — first Indian PM visit to Czech Republic; G20 Miami 14–15 Dec `ca-20261210-5` · |
 | PRATHAM | PRATHAM — first sovereign foundational military language model, inaugurated by President Murmu (15 Dec 2026) `ca-20261220-6` · |
 | Pensioners' Day 17 Dec | M. C. Singla v UoI — bank pensions to be updated on RBI lines; pension not charity (SC, 11 Dec 2026) `ca-20261214-1` · |
-| Quad Leaders Summit 2026 | Quad Leaders' Summit, Manila (mid-Nov 2026) — Business Leaders' Forum 2027 `ca-20261123-5` · |
+| Quad Leaders Summit 2026 | Quad Leaders' Summit, Manila (mid-Nov 2026) — Business Leaders' Forum 2027 `ca-20261123-5` … |
 | Rajasthan UCC Bill 2026 | Rajasthan Assembly passes Uniform Civil Code Bill — fifth State (14 Dec 2026) `ca-20261216-3` … |
 | Red Dot Design Award | Vadnagar Archaeological Experiential Museum (Anant Anadi Vadnagar) — first Indian museum to win Red Dot "Best of the Best" (Berlin, 6 Nov 2026) `ca-20261202-6` · |
 | Remission | Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` · |
@@ -970,18 +988,20 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Stand-Up India | CGFMU (Mudra) & Stand-Up India extended to 2030-31 (Cabinet, 11 Nov 2026) `ca-20261121-4` … |
 | Startup India (2016) | Startup India: ~2.62 lakh DPIIT-recognised startups (Nov 2026) `ca-20261112-6` · |
 | U19 Asia Cup 2026 | India win record 9th U19 Asia Cup — beat Pakistan by 1 wicket off last ball, Oman (14 Nov 2026) `ca-20261130-6` · |
+| UNIFIL drawdown 2027 | UNSC backs phased, security-dependent UNIFIL withdrawal from Lebanon during 2027 (French draft, 18 Dec 2026); mandate ends 31 Dec 2026 `ca-20261221-5` · |
 | US mid-term elections 2026 | Nithya Raman elected Mayor of Los Angeles `ca-20261109-6` … |
 | Ulgulan | Janjatiya Gaurav Diwas 15 Nov — Birsa Munda 151st birth anniversary `ca-20261116-6` … |
 | Union Budget 2024-25 | India's Climate Finance Taxonomy framework (DEA, 17 Dec 2026) — Adaptation First, DNSH, voluntary; IMC chaired by CEA `ca-20261220-4` · |
 | Vijay Diwas | 1971 war — Vijay Diwas 16 Dec; Niazi surrendered to Lt Gen J. S. Aurora at Dhaka; ~93,000 POWs; Simla Agreement 2 Jul 1972 `static-1971-war` ·; PRATHAM — first sovereign foundational military language model, inaugurated by President Murmu (15 Dec 2026) `ca-20261220-6` · |
 | Voyager 1 | Voyager 1 one light-day from Earth (18 Nov 2026) `ca-20261118-6` · |
 | Wimbledon 2026 | Sinner retains Wimbledon (12 Jul 2026) `ca-20261112-3` … |
-| Winter Session 2026 | Winter Session summoned for 21–30 Dec 2026; Monsoon Session prorogued (announced 5 Dec 2026) — Art 85 `ca-20261211-3` · |
+| Winter Session 2026 | Winter Session summoned for 21–30 Dec 2026; Monsoon Session prorogued (announced 5 Dec 2026) — Art 85 `ca-20261211-3` ·; Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | Women's Asian Champions Trophy 2026 | India beat China 3-1 to win record 4th Women's Asian Champions Trophy, Bhopal (28 Nov 2026) — hat-trick 2023/2024/2026 `ca-20261201-6` · |
 | Word of the Year | Oxford Word of the Year 2026 — 'slopaganda' (OUP, 1 Dec 2026); 2025 Oxford 'rage bait', Merriam-Webster 2025 'slop' `ca-20261203-5` · |
 | World Chess Championship 2026 | World Chess Championship 2026 (Geneva): Sindarov led 6–4 after G10; Gukesh first win G11 (7 Dec) `ca-20261208-5` ·; Javokhir Sindarov (Uzbekistan) clinches World Chess Championship 2026 v D. Gukesh, Geneva (Dec 2026) `ca-20261211-6` · |
 | World Junior Chess Championship | Ethan Vaz (15y 2m) youngest-ever World Junior U20 chess champion; Savitha Shri Baskar girls' title — India's first double since 2008 (Caracas, 18–27 Nov 2026) `ca-20261203-6` · |
 | World Ozone Day 16 Sept | 2026 Antarctic ozone hole largest in about a decade; 7th largest in 48 years (NASA/NOAA, Nov 2026); recovery on track `ca-20261202-5` · |
+| World Squash Team Championships 2026 | India men win maiden bronze at World Squash Team Championships, Cheongju, South Korea — lost 1–2 to France in semi-final (18 Dec 2026) `ca-20261221-6` · |
 | World TB Day | WHO Global TB Report 2026 — India 25% of cases, TB deaths −38% since 2015 `ca-20261116-5` … |
 
 ## Doctrines

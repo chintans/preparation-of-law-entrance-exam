@@ -52,3 +52,4 @@
 | 2026-12-17 | 59 | surprise | CUET | MIXED | missed | — | No answers received (fourth unanswered set in a row after 14, 15, 16 Dec); unit 20 capsule next; streak 0 |
 | 2026-12-18 | 60 | normal | CUET | LR-ANA (coding-decoding) | missed | — | No answers received (fifth unanswered set in a row after 14–17 Dec); unit 20 capsule repeated 19 Dec; streak 0 |
 | 2026-12-19 | 61 | surprise | NLSAT | MIXED | missed | — | No answers received (sixth unanswered set in a row after 14–18 Dec); unit 21 capsule next; streak 0 |
+| 2026-12-20 | 62 | writing | NLSAT | WRIT-LEGAL | missed | — | No answer received (seventh unanswered set in a row after 14–19 Dec); unit 21 capsule repeated 21 Dec; streak 0 |
