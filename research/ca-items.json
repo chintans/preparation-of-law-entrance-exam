@@ -1786,6 +1786,11 @@
      "date": "2026-11-09",
      "q": "Q11",
      "result": "right"
+    },
+    {
+     "date": "2026-12-22",
+     "q": 9,
+     "result": "pending"
     }
    ]
   },
@@ -4463,7 +4468,13 @@
    ],
    "fact": "Late Oct 2026, 2026:MHC:4303, D. Bharatha Chakravarthy J: upheld cancellation of US citizen's OCI registration for missionary preaching without special permission, even without conversion. Part II Arts 5-11; Art 11 Parliament; Citizenship Act s. 7A (OCI registration), 7B (rights), 7D (cancellation); OCI is not dual citizenship.",
    "sources": "LiveLaw; Verdictum; LawBeat",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-22",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261123-4",
@@ -4519,7 +4530,13 @@
    ],
    "fact": "12 Nov 2026, SDSC SHAR Sriharikota: ground static test of modified PS3 after PSLV-C61 (EOS-09, May 2025) and PSLV-C62 (EOS-N1) failures. PSLV stages solid-liquid-solid-liquid (PS3 solid); SDSC in Andhra Pradesh; ISRO 1969, HQ Bengaluru.",
    "sources": "ISRO; Republic World 12 Nov 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-22",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "static-olga-tellis",
@@ -8773,6 +8790,164 @@
     {
      "date": "2026-12-21",
      "q": 9,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261222-1",
+   "logged": "2026-12-22",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "RMH Control System v Indo Swiss Electricals, 2026 INSC 1322 — complainant can't unilaterally alter a stale cheque's date to revalidate it; accused acquitted (SC, 7 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: Negotiable Instruments Act 1881",
+    "NI 138",
+    "NI 87",
+    "Case: RMH Control System v Indo Swiss Electricals",
+    "Body: Supreme Court"
+   ],
+   "fact": "7 Dec 2026, Sandeep Mehta & Devendra Kumar Upadhyaya JJ, appeal from Madras HC: complainant cannot alter cheque date without drawer's consent to revalidate a stale instrument; s.138 prosecution fails, accused acquitted. Cheque valid 3 months (RBI 2012); s.87 material alteration without consent voids instrument.",
+   "sources": "Verdictum weekly overview 7-11 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261222-2",
+   "logged": "2026-12-22",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Brief association between persons married to others is not marriage — no s.125 CrPC (BNSS 144) maintenance as 'wife' (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "CrPC 125",
+    "BNSS 144",
+    "Case: Chanmuniya v Virendra Kumar Singh Kushwaha",
+    "Case: D. Velusamy v D. Patchaiammal",
+    "Act: Protection of Women from Domestic Violence Act 2005",
+    "Body: Supreme Court"
+   ],
+   "fact": "18 Dec 2026, Nagarathna (author) & R. Mahadevan JJ, appeal from Patna HC: woman claimed 2010 temple marriage to man married since 1993; family court dismissed, HC granted Rs 10,000/month interim; SC restored dismissal. Brief association does not acquire character of marriage; living spouse rebuts presumption of marriage; Chanmuniya (2011) only a reference order.",
+   "sources": "Bar & Bench 19 Dec 2026; ThePrint/PTI; LiveLaw headline",
+   "tests": []
+  },
+  {
+   "id": "ca-20261222-3",
+   "logged": "2026-12-22",
+   "kind": "brief",
+   "category": "polity",
+   "label": "CEC Act 2023 — 5-judge Constitution Bench (Sundresh J) rejects recall of 23 Sep split referral; merits hearing 19 Jan 2027 (8 Dec 2026)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 324",
+    "Act: CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act 2023",
+    "Case: Anoop Baranwal v Union of India",
+    "Body: Election Commission of India",
+    "Body: Supreme Court"
+   ],
+   "fact": "8 Dec 2026: Bench of Sundresh, Manoj Misra, P.B. Varale, Vijay Bishnoi, D.K. Upadhyaya JJ rejected all applications to recall the 23 Sep 2026 split verdict (Datta J vs S.C. Sharma J) referring the case; written submissions in 2 weeks; merits 19 Jan 2027. Art 324(2) appointment subject to law; Anoop Baranwal (2 Mar 2023) PM+LoP+CJI interim panel; 2023 Act replaced CJI with Union Minister; Art 324(5) CEC removal like SC judge. New development of ca-20261209-1.",
+   "sources": "Siasat/PTI 9 Dec 2026; National Herald 8 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261222-4",
+   "logged": "2026-12-22",
+   "kind": "brief",
+   "category": "economy/schemes",
+   "label": "Cabinet approves National Policy for Heritage PPP (9 Dec 2026) — ticketed monuments 144 → 500; ~₹10,000 cr private investment",
+   "topics": [
+    "GK-CA",
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Body: Archaeological Survey of India",
+    "Act: AMASR Act 1958",
+    "Art 49",
+    "Art 51A"
+   ],
+   "fact": "9 Dec 2026 Cabinet: monuments bundled into viable projects with 15-yr concessions; ~Rs 10,000 cr private investment over 3 yrs; ticketed monuments 144 -> 500 in phases; Heritage Investment Cell in ASI; conservation/regulation stay with govt; ~80,000 direct jobs; 'Vikas Bhi, Virasat Bhi'. 3,600+ centrally protected monuments, 45 UNESCO WH sites (Cabinet note). ASI 1861 Cunningham, Ministry of Culture.",
+   "sources": "PMIndia Cabinet decision 9 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261222-5",
+   "logged": "2026-12-22",
+   "kind": "brief",
+   "category": "international",
+   "label": "India hands BRICS chairship to China — 4th BRICS Sherpa/Sous-Sherpa meeting, Jaipur (18–19 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: BRICS",
+    "Body: New Development Bank",
+    "Event: 18th BRICS Summit",
+    "Person: Rudrendra Tandon"
+   ],
+   "fact": "Jaipur 18-19 Dec 2026, chaired by Secretary (East) Rudrendra Tandon (India's Sherpa): culmination of India's 2026 chairship and formal handover to China (2027 chair, 19th summit). India's theme 'Building for Resilience, Innovation, Cooperation and Sustainability'; 18th summit New Delhi, Bharat Mandapam, Sept 2026. First BRIC summit 2009 Yekaterinburg; South Africa 2010; NDB HQ Shanghai.",
+   "sources": "News on AIR 19 Dec 2026; UNI 19 Dec; Tribune/ANI 13 Sep 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261222-6",
+   "logged": "2026-12-22",
+   "kind": "brief",
+   "category": "science/days",
+   "label": "National Mathematics Day, 22 Dec — Srinivasa Ramanujan (b. 22 Dec 1887, Erode); declared 2012",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Srinivasa Ramanujan",
+    "Event: National Mathematics Day"
+   ],
+   "fact": "22 Dec = National Mathematics Day, declared 2012 (125th birth anniversary; 2012 National Mathematical Year). Ramanujan b. 22 Dec 1887 Erode, worked with G.H. Hardy at Cambridge, FRS 1918, 1729 Hardy-Ramanujan number, d. 1920 Kumbakonam. Not National Science Day (28 Feb, Raman effect).",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "static-unesco-wh-india",
+   "logged": "2026-12-22",
+   "kind": "brief",
+   "category": "static/geography-culture",
+   "label": "UNESCO World Heritage in India — first four sites inscribed 1983 (Ajanta, Ellora, Agra Fort, Taj Mahal); ~45 sites",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Treaty: World Heritage Convention 1972",
+    "Body: UNESCO",
+    "Body: Archaeological Survey of India"
+   ],
+   "fact": "First Indian inscriptions 1983: Ajanta Caves, Ellora Caves, Agra Fort, Taj Mahal. ~45 sites (Cabinet note Dec 2026). World Heritage Convention 1972; India ratified 1977; World Heritage Committee inscribes. ASI protects under Indian law; listing doesn't transfer control.",
+   "sources": "standard reference; PMIndia 9 Dec 2026 for count",
+   "tests": []
+  },
+  {
+   "id": "static-art124-4",
+   "logged": "2026-12-22",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 124(4) — SC judge removal: address by each House, same session, majority of total membership + two-thirds present and voting; 'proved misbehaviour or incapacity'",
+   "topics": [
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Art 124",
+    "Act: Judges (Inquiry) Act 1968"
+   ],
+   "fact": "Art 124(4): removal by President's order after address by each House supported by majority of total membership and not less than two-thirds of members present and voting, in the same session, on proved misbehaviour or incapacity. 124(5) procedure: Judges (Inquiry) Act 1968. SC judges retire at 65 (HC 62).",
+   "sources": "Constitution of India, Art 124",
+   "tests": [
+    {
+     "date": "2026-12-22",
+     "q": 8,
      "result": "pending"
     }
    ]

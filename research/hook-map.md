@@ -1,6 +1,6 @@
 # Hook map
 
-Generated 2026-12-21 by `tools/hookmap.py` from `research/ca-items.json` — do not edit by hand.
+Generated 2026-12-22 by `tools/hookmap.py` from `research/ca-items.json` — do not edit by hand.
 Record: ✓ right · ✗ wrong · – left blank · … awaiting answers · · never tested.
 
 Use: before writing a CA or polity question, look up its hook here — test a **neighbour** of a hook he has
@@ -17,11 +17,11 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 - `ca-20261117-4` WPI Oct 2026 12.29% (fuel & power 32.84%); PLFS unemployment 4.9% — GK-ECO · ·
 - `ca-20261118-4` RERA at ten — Centre consults homebuyers on reforms — GK-CA · ·
 - `ca-20261118-6` Voyager 1 one light-day from Earth (18 Nov 2026) — GK-CA · ·
-- `ca-20261123-3` OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) — GK-POL · ·
 - `ca-20261123-4` NITI Aayog PLI impact assessment — ₹2.4 lakh cr investment, ₹22.66 lakh cr output (13 Nov 2026) — GK-ECO · ·
-- `ca-20261123-6` ISRO ground-tests upgraded PSLV third stage PS3 (12 Nov 2026) — GK-CA · ·
 - `ca-20261124-1` Saharanpur mosque demolition contempt plea relegated to Allahabad HC (SC, 23 Nov 2026); 2024 demolition guidelines — LEG-NEW · ·
 - `ca-20261124-2` Thiruparankundram Deepathoon lamp — SC one-time permission (20 Nov); TN HR&CE review petition (22 Nov 2026) — LEG-NEW, GK-POL · ·
+- `ca-20261124-3` Parliament adjourned sine die 13 Aug 2026 but not prorogued (~100 days) — GK-POL · ·
+- `ca-20261124-4` Small Hydro Power Development Scheme 2026-27 to 2030-31 — ₹2,584.60 cr, ~1,500 MW — GK-ECO, GK-CA · ·
 
 ## Confusions he has made (the wrong option he picked)
 
@@ -67,7 +67,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 |---|---|
 | Art 3 | West Bengal cabinet approves renaming the State 'Paschim Banga' (23 Nov 2026) — Art 3 `ca-20261125-3` ·; Art 4(2) — laws under Arts 2/3 (new States, boundaries, names) are not Art 368 amendments; simple majority `static-art4-not-amendment` …; Commemorative coin for Potti Sriramulu's 125th birth anniversary → Andhra State 1953, first linguistic State `ca-20261209-3` · |
 | Art 4 | West Bengal cabinet approves renaming the State 'Paschim Banga' (23 Nov 2026) — Art 3 `ca-20261125-3` ·; Art 4(2) — laws under Arts 2/3 (new States, boundaries, names) are not Art 368 amendments; simple majority `static-art4-not-amendment` … |
-| Art 11 | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` · |
+| Art 11 | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` … |
 | Art 12 | Jodhpur Discoms — s. 197 sanction test `ca-20261104-7` ✓✗; National Book Trust is 'State' (Art 12) `ca-20261107-4` …; Art 12 'State' ≠ government servant `static-art12` ✗✓ |
 | Art 14 | UGC Equity Regulations 2026 stayed `ca-20261105-1` ✗; s. 17A PC Act split verdict `ca-20261106-1` ✓; CBI inquiry into Arunachal contracts (Art 14) `ca-20261109-1` …; SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` …; Maharashtra Poisons Rules 18A/18B (methanol) struck down — Arts 14, 19(1)(g) (Balaji Formalin, 18 Sep 2026) `ca-20261114-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; Maneka Gandhi (1978) — Art 21 procedure must be just, fair, reasonable `static-maneka` …; Victims must be heard before remission — Bihar 2023 Prison Manual change quashed, Anand Mohan to surrender (SC, Datta & Nagu JJ, 26 Nov 2026) `ca-20261129-1` ·; Dharavi tender to Adani upheld; tender change not malicious per se (Seclink, SC, reported 5 Dec 2026) `ca-20261208-2` ·; M. C. Singla v UoI — bank pensions to be updated on RBI lines; pension not charity (SC, 11 Dec 2026) `ca-20261214-1` · |
 | Art 15 | SC voids caste-coded "cleaning" bail conditions (4 May 2026) `ca-20261110-1` …; Citizens-only FRs: Arts 15, 16, 19, 29, 30 `static-fr-citizens` …; 103rd Am. 2019 — EWS in Arts 15(6) and 16(6), up to 10% `static-ews-103` … |
@@ -97,7 +97,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 31 | Right to property — Art 300A (44th Am. 1978 deleted 19(1)(f), 31) `static-art300a` ✓ |
 | Art 31B | I. R. Coelho (2007, 9 judges) — Ninth Schedule laws inserted after 24 Apr 1973 reviewable on basic structure `static-coelho` … |
 | Art 31C | Minerva Mills (1980) — FR–DPSP balance and limited amending power are basic structure; Art 368(4)-(5) and 42nd Am. Art 31C extension struck `static-minerva-balance` … |
-| Art 32 | Art 131 — Union–State original suit `static-art131` ✗✓✓…; CBI inquiry into Arunachal contracts (Art 14) `ca-20261109-1` …; Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓; Art 329(b): rejected RS nomination only by election petition `ca-20261111-2` …; Writ of prohibition — stops a lower court/tribunal before decision (certiorari quashes after) `static-writ-prohibition` …; Quo warranto — any person may apply, even if not personally aggrieved; substantive public office `static-quo-warranto` …; ₹30 lakh compensation — jailed 7+ years after acquittal (Devilal Gond v. State of Chhattisgarh, 16 Nov 2026) `ca-20261128-1` ·; Mandamus does not lie against the President or a Governor for official acts (Art 361) `static-mandamus-361` …; SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` ·; Mahaparinirvan Diwas 6 Dec — Ambedkar d. 6 Dec 1956; tributes at Prerna Sthal (2026) `ca-20261208-3` ·; Art 32(3) — Parliament may empower other courts to issue writs within local limits; 32(4) suspension only as Constitution provides `static-art32-3` …; SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` ·; Art 32 — itself a Fundamental Right; 'heart and soul' (Ambedkar); suspendable only via Art 359 in emergency `static-art32-heart` … |
+| Art 32 | Art 131 — Union–State original suit `static-art131` ✗✓✓…; CBI inquiry into Arunachal contracts (Art 14) `ca-20261109-1` …; Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓…; Art 329(b): rejected RS nomination only by election petition `ca-20261111-2` …; Writ of prohibition — stops a lower court/tribunal before decision (certiorari quashes after) `static-writ-prohibition` …; Quo warranto — any person may apply, even if not personally aggrieved; substantive public office `static-quo-warranto` …; ₹30 lakh compensation — jailed 7+ years after acquittal (Devilal Gond v. State of Chhattisgarh, 16 Nov 2026) `ca-20261128-1` ·; Mandamus does not lie against the President or a Governor for official acts (Art 361) `static-mandamus-361` …; SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` ·; Mahaparinirvan Diwas 6 Dec — Ambedkar d. 6 Dec 1956; tributes at Prerna Sthal (2026) `ca-20261208-3` ·; Art 32(3) — Parliament may empower other courts to issue writs within local limits; 32(4) suspension only as Constitution provides `static-art32-3` …; SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` ·; Art 32 — itself a Fundamental Right; 'heart and soul' (Ambedkar); suspendable only via Art 359 in emergency `static-art32-heart` … |
 | Art 37 | Rajasthan Assembly passes Uniform Civil Code Bill — fifth State (14 Dec 2026) `ca-20261216-3` … |
 | Art 38 | DPSP amendment map — 42nd: 39(f), 39A, 43A, 48A; 44th: 38(2); 86th: Art 45; 97th: 43B `static-dpsp-amendments` … |
 | Art 39A | DPSP amendment map — 42nd: 39(f), 39A, 43A, 48A; 44th: 38(2); 86th: Art 45; 97th: 43B `static-dpsp-amendments` …; Trial court must ensure legal aid when no lawyer comes forward — sentence suspended, compensation show-cause (Saddam v State of UP, SC 4 Dec 2026) `ca-20261207-1` · |
@@ -106,8 +106,9 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 44 | Rajasthan Assembly passes Uniform Civil Code Bill — fifth State (14 Dec 2026) `ca-20261216-3` … |
 | Art 45 | Art 21A — education 6–14 by 86th Am. 2002 (also Art 45, 51A(k)) `static-art21a` …; DPSP amendment map — 42nd: 39(f), 39A, 43A, 48A; 44th: 38(2); 86th: Art 45; 97th: 43B `static-dpsp-amendments` … |
 | Art 48A | DPSP amendment map — 42nd: 39(f), 39A, 43A, 48A; 44th: 38(2); 86th: Art 45; 97th: 43B `static-dpsp-amendments` … |
+| Art 49 | Cabinet approves National Policy for Heritage PPP (9 Dec 2026) — ticketed monuments 144 → 500; ~₹10,000 cr private investment `ca-20261222-4` · |
 | Art 51(c) | India–Bangladesh Ganga Water Treaty (12 Dec 1996, 30 yrs) expires 12 Dec 2026; no renewal reported `ca-20261210-2` · |
-| Art 51A | Art 21A — education 6–14 by 86th Am. 2002 (also Art 45, 51A(k)) `static-art21a` …; Vande Mataram six-stanza orders & amended s. 3 National Honour Act — SC refuses interim stay (30 Nov 2026); Bijoe Emmanuel to govern `ca-20261201-L1` … |
+| Art 51A | Art 21A — education 6–14 by 86th Am. 2002 (also Art 45, 51A(k)) `static-art21a` …; Vande Mataram six-stanza orders & amended s. 3 National Honour Act — SC refuses interim stay (30 Nov 2026); Bijoe Emmanuel to govern `ca-20261201-L1` …; Cabinet approves National Policy for Heritage PPP (9 Dec 2026) — ticketed monuments 144 → 500; ~₹10,000 cr private investment `ca-20261222-4` · |
 | Art 53(2) | PRATHAM — first sovereign foundational military language model, inaugurated by President Murmu (15 Dec 2026) `ca-20261220-6` · |
 | Art 64 | Art 66 — VP elected by all members of both Houses incl. nominated; no MLAs `static-vp-electorate` … |
 | Art 66 | Art 66 — VP elected by all members of both Houses incl. nominated; no MLAs `static-vp-electorate` … |
@@ -140,12 +141,12 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 115 | Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | Art 117 | Art 110(3) — Speaker's decision that a Bill is a Money Bill is final; RS 14 days (Art 109) `static-art110-speaker` … |
 | Art 118(4) | Art 108 — joint sitting only for ordinary Bills; Speaker presides; not Money/Amendment Bills `static-art108-joint` … |
-| Art 124 | Surya Kant 53rd CJI `ca-20261026-2` ✗–…; Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` …; Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` ……; SC notice on PIL to finalise judges' MoP, collegium under RTI (Lok Prahari, 18 Nov 2026) `ca-20261119-2` … |
+| Art 124 | Surya Kant 53rd CJI `ca-20261026-2` ✗–…; Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` …; Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` ……; SC notice on PIL to finalise judges' MoP, collegium under RTI (Lok Prahari, 18 Nov 2026) `ca-20261119-2` …; Art 124(4) — SC judge removal: address by each House, same session, majority of total membership + two-thirds present and voting; 'proved misbehaviour or incapacity' `static-art124-4` … |
 | Art 124(2) | Collegium recommends ASG K. M. Nataraj as SC judge — 12th direct from the Bar (18 Dec 2026) `ca-20261219-6` · |
 | Art 124(3) | Collegium recommends ASG K. M. Nataraj as SC judge — 12th direct from the Bar (18 Dec 2026) `ca-20261219-6` · |
 | Art 129 | SC contempt notice to Kerala Congress (Art 129) `ca-20261110-4` … |
 | Art 130 | Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` …… |
-| Art 131 | Art 131 — Union–State original suit `static-art131` ✗✓✓…; Bhakra-Beas power arrears to Himachal (SC, 6 Nov 2026) `ca-20261109-4` …; Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓ |
+| Art 131 | Art 131 — Union–State original suit `static-art131` ✗✓✓…; Bhakra-Beas power arrears to Himachal (SC, 6 Nov 2026) `ca-20261109-4` …; Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓… |
 | Art 136 | Art 136 not a regular appeal — Chaitanya Baghel bail upheld (Jul 2026) `ca-20261112-2` …; Art 136(2) — no special leave against Armed Forces courts/tribunals `static-art136` … |
 | Art 137 | Thiruparankundram Deepathoon lamp — SC one-time permission (20 Nov); TN HR&CE review petition (22 Nov 2026) `ca-20261124-2` ·; Art 142 — SC may pass any decree/order necessary for complete justice (cf. 141, 144, 137) `static-art142` ✓ |
 | Art 141 | Art 141 — law declared by SC binds all courts `static-art141` ✗…; Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` ……; Art 142 — SC may pass any decree/order necessary for complete justice (cf. 141, 144, 137) `static-art142` ✓ |
@@ -175,7 +176,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 201 | 16th Presidential Reference answered `ca-20261026-1` ✗✗✗✗✓✓ |
 | Art 215 | SC contempt notice to Kerala Congress (Art 129) `ca-20261110-4` …; Saharanpur mosque demolition contempt plea relegated to Allahabad HC (SC, 23 Nov 2026); 2024 demolition guidelines `ca-20261124-1` · |
 | Art 217 | SC notice on PIL to finalise judges' MoP, collegium under RTI (Lok Prahari, 18 Nov 2026) `ca-20261119-2` … |
-| Art 226 | Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓; Writ of prohibition — stops a lower court/tribunal before decision (certiorari quashes after) `static-writ-prohibition` …; Quo warranto — any person may apply, even if not personally aggrieved; substantive public office `static-quo-warranto` …; ₹30 lakh compensation — jailed 7+ years after acquittal (Devilal Gond v. State of Chhattisgarh, 16 Nov 2026) `ca-20261128-1` ·; Mandamus does not lie against the President or a Governor for official acts (Art 361) `static-mandamus-361` …; Art 227 is supervisory, not appellate — trust-land sale sanction restored (Destini RealPro v. Makhecha, 2026 INSC 1278, 26 Nov 2026) `ca-20261129-2` ·; Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026) `ca-20261203-2` ·; SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` ·; Art 32(3) — Parliament may empower other courts to issue writs within local limits; 32(4) suspension only as Constitution provides `static-art32-3` …; Art 32 — itself a Fundamental Right; 'heart and soul' (Ambedkar); suspendable only via Art 359 in emergency `static-art32-heart` … |
+| Art 226 | Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓…; Writ of prohibition — stops a lower court/tribunal before decision (certiorari quashes after) `static-writ-prohibition` …; Quo warranto — any person may apply, even if not personally aggrieved; substantive public office `static-quo-warranto` …; ₹30 lakh compensation — jailed 7+ years after acquittal (Devilal Gond v. State of Chhattisgarh, 16 Nov 2026) `ca-20261128-1` ·; Mandamus does not lie against the President or a Governor for official acts (Art 361) `static-mandamus-361` …; Art 227 is supervisory, not appellate — trust-land sale sanction restored (Destini RealPro v. Makhecha, 2026 INSC 1278, 26 Nov 2026) `ca-20261129-2` ·; Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026) `ca-20261203-2` ·; SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` ·; Art 32(3) — Parliament may empower other courts to issue writs within local limits; 32(4) suspension only as Constitution provides `static-art32-3` …; Art 32 — itself a Fundamental Right; 'heart and soul' (Ambedkar); suspendable only via Art 359 in emergency `static-art32-heart` … |
 | Art 227 | Art 227 is supervisory, not appellate — trust-land sale sanction restored (Destini RealPro v. Makhecha, 2026 INSC 1278, 26 Nov 2026) `ca-20261129-2` · |
 | Art 233 | Deemed one-year practice benefit not extended to 2026 law graduates (SC, 19 Nov 2026) `ca-20261120-2` ✓; CJI Surya Kant: 'high time' for an All India Judicial Service (10 Dec 2026) — Art 312 `ca-20261211-2` · |
 | Art 234 | Deemed one-year practice benefit not extended to 2026 law graduates (SC, 19 Nov 2026) `ca-20261120-2` ✓; CJI Surya Kant: 'high time' for an All India Judicial Service (10 Dec 2026) — Art 312 `ca-20261211-2` · |
@@ -195,7 +196,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Art 310 | Probationer discharge for unsuitability not stigmatic (G. Srinivasan, Art 311(2)) `ca-20261118-3` … |
 | Art 311 | Custody > 48 hours = deemed suspension (Vishwajeet Singh, 11 Nov 2026) `ca-20261117-1` …; Probationer discharge for unsuitability not stigmatic (G. Srinivasan, Art 311(2)) `ca-20261118-3` … |
 | Art 312 | CJI Surya Kant: 'high time' for an All India Judicial Service (10 Dec 2026) — Art 312 `ca-20261211-2` · |
-| Art 324 | CEC acting without full Commission plea `ca-20261102-4` ✓; Assembly polls 2026 schedule (5 States/UT) `ca-20261108-2` …; SIR: fresh window for excluded voters (ECI, 6 Nov 2026) `ca-20261109-5` …; SC notice on CEC/EC lifelong immunity (s. 16, 2023 Act) `ca-20261110-5` …; Delhi SIR — SC asks EC to verify false Form 7 deletion complaint (Mustafabad, 19 Nov 2026) `ca-20261120-3` ✗; CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` …; Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026) `ca-20261203-2` ·; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` · |
+| Art 324 | CEC acting without full Commission plea `ca-20261102-4` ✓; Assembly polls 2026 schedule (5 States/UT) `ca-20261108-2` …; SIR: fresh window for excluded voters (ECI, 6 Nov 2026) `ca-20261109-5` …; SC notice on CEC/EC lifelong immunity (s. 16, 2023 Act) `ca-20261110-5` …; Delhi SIR — SC asks EC to verify false Form 7 deletion complaint (Mustafabad, 19 Nov 2026) `ca-20261120-3` ✗; CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` …; Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026) `ca-20261203-2` ·; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; CEC Act 2023 — 5-judge Constitution Bench (Sundresh J) rejects recall of 23 Sep split referral; merits hearing 19 Jan 2027 (8 Dec 2026) `ca-20261222-3` · |
 | Art 326 | SIR: fresh window for excluded voters (ECI, 6 Nov 2026) `ca-20261109-5` …; Delhi SIR — SC asks EC to verify false Form 7 deletion complaint (Mustafabad, 19 Nov 2026) `ca-20261120-3` ✗; SC declines plea to lower minimum age for contesting LS/Assembly polls (28 Nov 2026) — withdrawn, no ruling on merits `ca-20261201-2` ·; Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026) `ca-20261203-2` · |
 | Art 329 | Art 329(b): rejected RS nomination only by election petition `ca-20261111-2` …; Delimitation (Second) Act 2026 & UT Laws (Amendment) Second Act 2026 assented (12 Dec); delimitation law challenged in SC (14 Dec 2026) `ca-20261215-2` ·; SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` · |
 | Art 330 | No rotation of SC/ST seats (Delimitation Act) `ca-20261105-4` ✗; No vested right to a reserved panchayat seat — rotation upheld (SC, 16 Nov 2026) `ca-20261117-3` … |
@@ -236,6 +237,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | BNS 82 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | BNS 85 | Piyush — insults not cruelty; FIR quashed `ca-20261106-4` …; s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` …; SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` · |
 | BNS 86 | s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` … |
+| BNSS 144 | Brief association between persons married to others is not marriage — no s.125 CrPC (BNSS 144) maintenance as 'wife' (SC, 18 Dec 2026) `ca-20261222-2` · |
 | BNSS 173 | BNSS 173 zero FIR & preliminary enquiry `ca-20261108-7` ✗✓✓✗✓ |
 | BNSS 175 | BNSS 173 zero FIR & preliminary enquiry `ca-20261108-7` ✗✓✓✗✓ |
 | BNSS 175(3) | Forging records not official duty — no s. 197 sanction (Ashok v Mahesh) `ca-20261118-1` … |
@@ -262,6 +264,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | BSA 72 | Courts must compare signatures themselves; expert only in real doubt — s. 72 BSA (SC, Amanullah & Manmohan JJ, reported 6 Oct 2026) `ca-20261126-1` · |
 | CPC 13 | Foreign divorce no shield to bigamy `ca-20261104-4` ✗ |
 | CPC 148 | Pritam Lal Yadav v Qiyamuddin Ahmed — photocopy of DD is not payment; specific-performance decree rescinded (SC order 2 Dec, reported 11 Dec 2026) `ca-20261214-2` · |
+| CrPC 125 | Brief association between persons married to others is not marriage — no s.125 CrPC (BNSS 144) maintenance as 'wife' (SC, 18 Dec 2026) `ca-20261222-2` · |
 | CrPC 154 | BNSS 173 zero FIR & preliminary enquiry `ca-20261108-7` ✗✓✓✗✓ |
 | CrPC 156(3) | Forging records not official duty — no s. 197 sanction (Ashok v Mahesh) `ca-20261118-1` … |
 | CrPC 161 | Police statement cannot override sworn testimony — contradiction only impeaches credit (Naresh v State of Haryana, 16 Nov 2026) `ca-20261125-1` · |
@@ -309,6 +312,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | 92nd Amendment 2003 | West Bengal to push Rajbanshi for the Eighth Schedule (reported 26 Nov 2026); 22 languages; 92nd Am. 2003 `ca-20261127-3` · |
 | 97th Amendment | DPSP amendment map — 42nd: 39(f), 39A, 43A, 48A; 44th: 38(2); 86th: Art 45; 97th: 43B `static-dpsp-amendments` … |
 | AB PM-JAY | AB PM-JAY crosses 50 crore Ayushman cards (Health Ministry, 6 Dec 2026) `ca-20261208-4` · |
+| AMASR Act 1958 | Cabinet approves National Policy for Heritage PPP (9 Dec 2026) — ticketed monuments 144 → 500; ~₹10,000 cr private investment `ca-20261222-4` · |
 | Administrative Tribunals Act 1985 | Tribunals Reforms Act 2021 struck down in part `ca-20261102-1` ✗ |
 | Advocates Act 1961 | Ankita Sonawale v MNLU — SC invokes Art 15(3), asks BCI with NLU Consortium to examine policy framework for law students (menstrual health/leave per B&B; LiveLaw says mental health) (17 Dec 2026) `ca-20261218-2` · |
 | Airports Authority of India Act 1994 | Cabinet approves ₹2,014-cr greenfield airport at Doloo, Silchar (Assam), AAI-funded (reported 28–29 Nov 2026) `ca-20261130-4` · |
@@ -319,11 +323,11 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Bharatiya Sakshya Adhiniyam 2023 | Courts must compare signatures themselves; expert only in real doubt — s. 72 BSA (SC, Amanullah & Manmohan JJ, reported 6 Oct 2026) `ca-20261126-1` · |
 | Bonded Labour System (Abolition) Act 1976 | Bonded labour SOP (Surendra Manjhi, 2 Nov 2026) `ca-20261111-4` … |
 | CAQM in NCR and Adjoining Areas Act 2021 | CAQM revokes GRAP Stage III in Delhi-NCR (17 Nov 2026) `ca-20261119-4` ✗ |
-| CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act 2023 | CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` · |
+| CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act 2023 | CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; CEC Act 2023 — 5-judge Constitution Bench (Sundresh J) rejects recall of 23 Sep split referral; merits hearing 19 Jan 2027 (8 Dec 2026) `ca-20261222-3` · |
 | CEC and Other ECs Act 2023 | SC notice on CEC/EC lifelong immunity (s. 16, 2023 Act) `ca-20261110-5` …; CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` … |
 | CLND Act 2010 | SHANTI Act 2025 (nuclear) `ca-20261104-1` ✓ |
 | CPCR Act 2005 | NCPCR draft framework for children's online platforms — no algorithmic feeds under 18; chatbots/infinite scroll/likes off 13–15 (reported 19 Dec 2026) `ca-20261220-2` · |
-| Citizenship Act 1955 | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` · |
+| Citizenship Act 1955 | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` … |
 | Commissions of Inquiry Act 1952 | Manipur violence inquiry commission — 7th extension to 20 May 2027 (Justice B. S. Chauhan) `ca-20261116-3` … |
 | Companies Act 2013 | Doctrine of indoor management protects bona fide buyer (Elaine Info Solutions) `ca-20261118-2` …; Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | Constitution (106th Amendment) Act 2023 | Rajya Sabha passes Constitution (132nd Amendment) Bill 177–65 (3 Dec 2026); 242 voting, needed 162; LS cap 850, Assemblies 650, freeze to 2051; next: half the States ratify `ca-20261204-3` · |
@@ -359,6 +363,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Insolvency and Bankruptcy Code 2016 | Fake AI precedents void NCLT/NCLAT orders (Pooja Ramesh Singh, Jul 2026) `ca-20261112-1` …; Rahul Madan named next IBBI Chairperson (announced 23 Nov 2026) `ca-20261127-6` ·; 'IBC at 10' conference, Mumbai (MCA, 16 Dec 2026) — IBC 2016; IBBI 1 Oct 2016; CIRP 180+90, 330 days; ₹1 cr threshold (2020) `ca-20261218-4` · |
 | Inter-State River Water Disputes Act 1956 | Cauvery: SC dismisses Tamil Nadu's pleas for 11 TMC from Karnataka (20 Nov 2026) `ca-20261122-3` … |
 | J&K Reorganisation Act 2019 | J&K LG Manoj Sinha nominates five MLAs (15 Dec 2026) — JKRA 2019 ss.15, 15A, 15B; strength 95, effective 94 `ca-20261220-3` · |
+| Judges (Inquiry) Act 1968 | Art 124(4) — SC judge removal: address by each House, same session, majority of total membership + two-thirds present and voting; 'proved misbehaviour or incapacity' `static-art124-4` … |
 | Karnataka Protection of Right to Freedom of Religion Act 2022 | Karnataka Assembly passes Bill repealing 2022 anti-conversion Act (10 Dec 2026, Belagavi) — Council and Governor pending `ca-20261217-3` · |
 | Labour Codes | Four Labour Codes in force (29 laws) `ca-20261102-2` ✗ |
 | Land Acquisition Act 1894 | Land Acquisition Act 1894 s. 23(1A) 12% additional amount runs from date of local public notice, not Gazette date (SC, reported 29 Nov 2026) `ca-20261130-1` · |
@@ -375,7 +380,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | National Anti-Doping Act 2022 | Winter Session 21–30 Dec 2026 opens — ~7 sittings, shortest since 2004; Corporate Laws (Am.), CGST/IGST/UTGST (Am.), Banking Corporate Governance Reforms, National Anti-Doping (Am.) Bills listed `ca-20261221-3` · |
 | National Highways Act 1956 | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
 | National Highways Fee Rules 2008 | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
-| Negotiable Instruments Act 1881 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman, 2026 INSC 1355 — premature s.138 NI complaint doesn't save limitation for fresh complaint (SC, 11 Dec 2026) `ca-20261217-1` · |
+| Negotiable Instruments Act 1881 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman, 2026 INSC 1355 — premature s.138 NI complaint doesn't save limitation for fresh complaint (SC, 11 Dec 2026) `ca-20261217-1` ·; RMH Control System v Indo Swiss Electricals, 2026 INSC 1322 — complainant can't unilaterally alter a stale cheque's date to revalidate it; accused acquitted (SC, 7 Dec 2026) `ca-20261222-1` · |
 | Official Secrets Act 1923 | Defect in serving grounds of arrest not by itself a bail ground — bail cancelled (State of Rajasthan v Jhabra Ram, SC, 28 Oct 2026) `ca-20261127-2` · |
 | PMLA 2002 | Union of India v Mansukh Shah HUF — PMLA s. 42 limitation runs from communication of Tribunal order, not pronouncement/upload (reported 10 Dec 2026) `ca-20261211-1` · |
 | PMLA 2002 s 45 | Jharkhand HC: PMLA bail conditions cannot override Art 21 (Prayag Group case) `ca-20261122-2` … |
@@ -386,7 +391,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Prevention of Corruption Act 1988 | s. 17A PC Act split verdict `ca-20261106-1` ✓; Custody > 48 hours = deemed suspension (Vishwajeet Singh, 11 Nov 2026) `ca-20261117-1` …; Recovery of tainted money alone cannot prove bribery; trap officer's account of panch = hearsay (Har Parsad Gaur, 17 Nov 2026) `ca-20261125-2` · |
 | Prevention of Insults to National Honour Act 1971 | Vande Mataram six-stanza orders & amended s. 3 National Honour Act — SC refuses interim stay (30 Nov 2026); Bijoe Emmanuel to govern `ca-20261201-L1` … |
 | Protection of Human Rights Act 1993 | Punjab SHRC v Jatt Ram — SHRCs may inquire into private persons' violations where the State failed to protect; not private disputes; s.18 PHRA recommendations recommendatory (SC, 17 Dec 2026) `ca-20261218-1` · |
-| Protection of Women from Domestic Violence Act 2005 | s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` … |
+| Protection of Women from Domestic Violence Act 2005 | s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` …; Brief association between persons married to others is not marriage — no s.125 CrPC (BNSS 144) maintenance as 'wife' (SC, 18 Dec 2026) `ca-20261222-2` · |
 | Punjab Excise Act 1914 | Totu v State of HP, 2026 INSC 1361 — 'stricter the law, stricter the procedure'; seal kept by raiding-party constable → excise acquittal restored (SC, 7 Dec 2026) `ca-20261217-2` · |
 | Punjab Reorganisation Act 1966 s 78 | Bhakra-Beas power arrears to Himachal (SC, 6 Nov 2026) `ca-20261109-4` … |
 | RBI Act 1934 | RBI repo 5.25% (Dec 2025) `ca-20261104-2` ✗; RBI cuts daily CRR maintenance floor 99% → 90% (27 Nov 2026, from fortnight of 1 Dec) `ca-20261128-3` ·; RBI hikes repo 50 bps to 6.00% (MPC 2–4 Dec 2026); SDF 5.75, MSF/Bank Rate 6.25; FY27 GDP 7.5%, CPI 5.3% `ca-20261207-4` …; S&P raises India FY28 growth forecast to 7.2% (from 7%); FY27 kept at 7% (7 Dec 2026) `ca-20261210-4` · |
@@ -421,7 +426,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | A. K. Kraipak v Union of India (1969) | Rule against bias — complainant-side kin as inquiry convenor voids inquiry (Ku. Kiran, 17 Nov 2026) `ca-20261119-L1` … |
 | Amitabh Bachchan v Rajat Nagi | Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` … |
 | Anand Narayan Shukla v Jagat Dhari | Pritam Lal Yadav v Qiyamuddin Ahmed — photocopy of DD is not payment; specific-performance decree rescinded (SC order 2 Dec, reported 11 Dec 2026) `ca-20261214-2` · |
-| Anoop Baranwal v Union of India | CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` …; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` · |
+| Anoop Baranwal v Union of India | CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` …; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; CEC Act 2023 — 5-judge Constitution Bench (Sundresh J) rejects recall of 23 Sep split referral; merits hearing 19 Jan 2027 (8 Dec 2026) `ca-20261222-3` · |
 | Anuradha Bhasin (2020) | Internet access a fundamental right incl. children (Just Rights for Children Alliance v S. Harish, Oct 2026) `ca-20261115-1` … |
 | Arnesh Kumar v. State of Bihar | s. 498-A covers live-in 'relationship in the nature of marriage' (Lokesh B. H., Aug 2026) `ca-20261113-1` … |
 | Arvind Ganpat Sawant v Speaker, Lok Sabha | SC on Shiv Sena (UBT) MPs' merger: 'Tenth Schedule not triggered yet' without a disqualification petition (15 Dec 2026) `ca-20261218-3` · |
@@ -438,9 +443,11 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Bijoe Emmanuel v State of Kerala (1986) | Vande Mataram six-stanza orders & amended s. 3 National Honour Act — SC refuses interim stay (30 Nov 2026); Bijoe Emmanuel to govern `ca-20261201-L1` … |
 | CBI v S. Kannan (2026) | Court-witness power is the trial court's discretion — CBI v. S. Kannan (SC, 7 Dec 2026) `ca-20261208-1` · |
 | CWT v. Chander Sen | No birthright in father's HSA s. 8 share (J. Rajesh, 6 Nov 2026) `ca-20261113-4` … |
+| Chanmuniya v Virendra Kumar Singh Kushwaha | Brief association between persons married to others is not marriage — no s.125 CrPC (BNSS 144) maintenance as 'wife' (SC, 18 Dec 2026) `ca-20261222-2` · |
 | Common Cause (2018) | Harish Rana passive euthanasia `ca-20261108-1` … |
 | D. K. Basu (1997) | Sujit Das — Art 22(2) clock from detention `ca-20261106-7` ✓✓✓ |
 | D. S. Nakara v Union of India | M. C. Singla v UoI — bank pensions to be updated on RBI lines; pension not charity (SC, 11 Dec 2026) `ca-20261214-1` · |
+| D. Velusamy v D. Patchaiammal | Brief association between persons married to others is not marriage — no s.125 CrPC (BNSS 144) maintenance as 'wife' (SC, 18 Dec 2026) `ca-20261222-2` · |
 | Destini RealPro v. Aniruddh Nikhil Makhecha | Art 227 is supervisory, not appellate — trust-land sale sanction restored (Destini RealPro v. Makhecha, 2026 INSC 1278, 26 Nov 2026) `ca-20261129-2` · |
 | Devilal Gond v. State of Chhattisgarh | ₹30 lakh compensation — jailed 7+ years after acquittal (Devilal Gond v. State of Chhattisgarh, 16 Nov 2026) `ca-20261128-1` · |
 | Elaine Info Solutions v J & A Avenues (2026) | Doctrine of indoor management protects bona fide buyer (Elaine Info Solutions) `ca-20261118-2` … |
@@ -462,7 +469,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Jacob Mathew (2005) | Negligence must be proximate cause — school pillar-collapse case quashed (Matin Bhosale, 2 Nov 2026) `ca-20261115-4` … |
 | Janhit Abhiyan (2022) | 103rd Am. 2019 — EWS in Arts 15(6) and 16(6), up to 10% `static-ews-103` … |
 | Javed v. State of Haryana | Two-child norm 'lost relevance' — referred to larger bench (Mangala Ingle, 4 Nov 2026) `ca-20261113-5` … |
-| John Daniel v Union of India | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` · |
+| John Daniel v Union of India | OCI cancelled for preaching without permission (Madras HC, John Daniel, Oct 2026) `ca-20261123-3` … |
 | Just Rights for Children Alliance v S. Harish | Internet access a fundamental right incl. children (Just Rights for Children Alliance v S. Harish, Oct 2026) `ca-20261115-1` … |
 | K S Puttaswamy v Union of India | Delhi HC: child's right to know biological father can outweigh father's privacy (DNA test upheld) `ca-20261122-1` …; Delhi HC final decree — Amitabh Bachchan personality rights (Nov 2026) `ca-20261123-2` … |
 | K. Lakshminarayanan v UoI | J&K LG Manoj Sinha nominates five MLAs (15 Dec 2026) — JKRA 2019 ss.15, 15A, 15B; strength 95, effective 94 `ca-20261220-3` · |
@@ -477,7 +484,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Kihoto Hollohan v Zachillhu (1992) | SC declines to bar MPs facing defection petitions from Delimitation Bill vote; Priya Mishra plea dismissed (3 Dec 2026) `ca-20261204-2` · |
 | Krishnamoorthy v Sivakumar (2015) | Mukesh Malhotra v Ramniwas Rawat — SC upholds voiding of Vijaypur bypoll for non-disclosure of criminal cases (9 Dec 2026) `ca-20261210-1` … |
 | Ku. Kiran v Sudhir Shikshan Sanstha (2026) | Rule against bias — complainant-side kin as inquiry convenor voids inquiry (Ku. Kiran, 17 Nov 2026) `ca-20261119-L1` … |
-| L. Chandra Kumar v Union of India | Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓ |
+| L. Chandra Kumar v Union of India | Art 226 wider than Art 32 ("any other purpose") `static-art226-wider` ✓… |
 | L. Chandra Kumar v. Union of India | Art 227 is supervisory, not appellate — trust-land sale sanction restored (Destini RealPro v. Makhecha, 2026 INSC 1278, 26 Nov 2026) `ca-20261129-2` · |
 | Lalita Kumari (2013) | BNSS 173 zero FIR & preliminary enquiry `ca-20261108-7` ✗✓✓✗✓ |
 | Laxmi v Union of India (2013) | SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` · |
@@ -511,6 +518,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Premwati v State of Uttar Pradesh | Premwati v State of UP, 2026 INSC 1354 — prosecutor must apply own mind on s. 321 CrPC withdrawal even on govt direction (SC, reported 15 Dec 2026) `ca-20261216-1` · |
 | Pritam Lal Yadav v Qiyamuddin Ahmed | Pritam Lal Yadav v Qiyamuddin Ahmed — photocopy of DD is not payment; specific-performance decree rescinded (SC order 2 Dec, reported 11 Dec 2026) `ca-20261214-2` · |
 | Priya Mishra v Union of India (2026) | SC declines to bar MPs facing defection petitions from Delimitation Bill vote; Priya Mishra plea dismissed (3 Dec 2026) `ca-20261204-2` · |
+| RMH Control System v Indo Swiss Electricals | RMH Control System v Indo Swiss Electricals, 2026 INSC 1322 — complainant can't unilaterally alter a stale cheque's date to revalidate it; accused acquitted (SC, 7 Dec 2026) `ca-20261222-1` · |
 | Ramkishan Digambar Jadhav v State of Maharashtra (2026) | s. 106 IEA / s. 109 BSA — failure to explain counts only after prosecution leads evidence sustaining conviction (Kamalbai Waman Patil, SC, 5 Nov 2026) `ca-20261127-L1` · |
 | Ravindra Banthia v Sree Minerals | Ravindra Banthia v Sree Minerals — non-signatory directors not liable under s.138/141 NI Act where offence completed after IRP took over (SC, 14 Dec 2026) `ca-20261220-1` · |
 | Rev. Stainislaus v State of MP (1977) | Karnataka Assembly passes Bill repealing 2022 anti-conversion Act (10 Dec 2026, Belagavi) — Council and Governor pending `ca-20261217-3` · |
@@ -567,11 +575,12 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Airports Authority of India | Cabinet approves ₹2,014-cr greenfield airport at Doloo, Silchar (Assam), AAI-funded (reported 28–29 Nov 2026) `ca-20261130-4` · |
 | All India Judicial Service | CJI Surya Kant: 'high time' for an All India Judicial Service (10 Dec 2026) — Art 312 `ca-20261211-2` · |
 | Appointments Committee of the Cabinet | Jagannath Nayak takes over as DRDO Chairman (2 Dec 2026); post vacant since Samir V. Kamat retired May 2026 `ca-20261204-6` · |
+| Archaeological Survey of India | Cabinet approves National Policy for Heritage PPP (9 Dec 2026) — ticketed monuments 144 → 500; ~₹10,000 cr private investment `ca-20261222-4` ·; UNESCO World Heritage in India — first four sites inscribed 1983 (Ajanta, Ellora, Agra Fort, Taj Mahal); ~45 sites `static-unesco-wh-india` · |
 | Asian Cricket Council | India win record 9th U19 Asia Cup — beat Pakistan by 1 wicket off last ball, Oman (14 Nov 2026) `ca-20261130-6` · |
 | Asian Hockey Federation | India win 6th men's Asian Champions Trophy (hockey) `ca-20261108-6` …; India beat China 3-1 to win record 4th Women's Asian Champions Trophy, Bhopal (28 Nov 2026) — hat-trick 2023/2024/2026 `ca-20261201-6` · |
 | BBMB | Bhakra-Beas power arrears to Himachal (SC, 6 Nov 2026) `ca-20261109-4` … |
 | BIMSTEC | SAARC — Dhaka 8 Dec 1985; Secretariat Kathmandu; 8 members (Afghanistan 2007); last summit 18th Kathmandu 2014 (vs BIMSTEC 1997, Dhaka, 7) `static-saarc` · |
-| BRICS | 12th BRICS Parliamentary Forum `ca-20261102-6` ✓; NDB Shanghai vs AIIB Beijing `static-ndb` ✓ |
+| BRICS | 12th BRICS Parliamentary Forum `ca-20261102-6` ✓; NDB Shanghai vs AIIB Beijing `static-ndb` ✓; India hands BRICS chairship to China — 4th BRICS Sherpa/Sous-Sherpa meeting, Jaipur (18–19 Dec 2026) `ca-20261222-5` · |
 | Bar Council of India | Ankita Sonawale v MNLU — SC invokes Art 15(3), asks BCI with NLU Consortium to examine policy framework for law students (menstrual health/leave per B&B; LiveLaw says mental health) (17 Dec 2026) `ca-20261218-2` · |
 | CAQM | CAQM revokes GRAP Stage III in Delhi-NCR (17 Nov 2026) `ca-20261119-4` ✗ |
 | CBI | CBI inquiry into Arunachal contracts (Art 14) `ca-20261109-1` …; Right to travel abroad under Art 21 extends to foreigners — bail condition relaxed on safeguards (Rajesh Bothra v CBI, 1 Dec 2026) `ca-20261202-L1` …; Court-witness power is the trial court's discretion — CBI v. S. Kannan (SC, 7 Dec 2026) `ca-20261208-1` · |
@@ -600,7 +609,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | ECI | Calcutta HC bars police doorstep verification of documents of West Bengal SIR appellants till 7 Dec (Sneha Khatun v. State of WB, Rai Chattopadhyay J, 1 Dec 2026) `ca-20261203-2` · |
 | EPFO | EPFO 240th CBT eases withdrawals (19 Nov 2026) `ca-20261122-4` … |
 | ESA | BepiColombo (ESA–JAXA) enters Mercury orbit (21 Nov 2026) `ca-20261125-6` · |
-| Election Commission of India | CEC acting without full Commission plea `ca-20261102-4` ✓; Assembly polls 2026 schedule (5 States/UT) `ca-20261108-2` …; SIR: fresh window for excluded voters (ECI, 6 Nov 2026) `ca-20261109-5` …; Delhi SIR — SC asks EC to verify false Form 7 deletion complaint (Mustafabad, 19 Nov 2026) `ca-20261120-3` ✗; SC notice on resign-and-recontest pleas — election expenditure security, Tenth Schedule "side door" (CJI Surya Kant bench, 26–27 Oct 2026) `ca-20261126-2` ·; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` · |
+| Election Commission of India | CEC acting without full Commission plea `ca-20261102-4` ✓; Assembly polls 2026 schedule (5 States/UT) `ca-20261108-2` …; SIR: fresh window for excluded voters (ECI, 6 Nov 2026) `ca-20261109-5` …; Delhi SIR — SC asks EC to verify false Form 7 deletion complaint (Mustafabad, 19 Nov 2026) `ca-20261120-3` ✗; SC notice on resign-and-recontest pleas — election expenditure security, Tenth Schedule "side door" (CJI Surya Kant bench, 26–27 Oct 2026) `ca-20261126-2` ·; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; CEC Act 2023 — 5-judge Constitution Bench (Sundresh J) rejects recall of 23 Sep split referral; merits hearing 19 Jan 2027 (8 Dec 2026) `ca-20261222-3` · |
 | European Central Bank | Pablo Hernández de Cos recommended as next ECB President by euro-area leaders (26 Nov 2026) `ca-20261129-5` ·; Christine Lagarde elected WEF chair (4 Dec 2026); takes over second half of March 2027 `ca-20261209-5` ·; EU basics — Maastricht 1992/93; 27 members after Brexit (31 Jan 2020); Croatia last (2013); ECB Frankfurt, CJEU Luxembourg, EP Strasbourg `static-eu-basics` · |
 | European Commission | India–EU FTA signed, Brussels (16 Dec 2026) — India frees 96.6% of EU imports by value; talks 2007, relaunched 2022, concluded 27 Jan 2026 `ca-20261217-4` · |
 | European Council | European Council, Brussels (16 Dec 2026) backs opening remaining EU accession clusters for Ukraine and Moldova by end-2026; Hungary, Slovakia holdouts `ca-20261218-5` · |
@@ -631,7 +640,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | IRENA | International Solar Alliance HQ Gurugram `static-isa` ✗✓ |
 | IRFC | IRFC becomes India's 15th Maharatna — first Railways CPSE (Dec 2026) `ca-20261214-4` · |
 | IRRPL | AK-203 'SHER' — first 100% indigenous rifle handed to Rajnath Singh, Amethi (12 Dec 2026); IRRPL Korwa `ca-20261215-6` · |
-| ISRO | NVS-03 / NavIC `ca-20261104-6` ✓; ISRO ground-tests upgraded PSLV third stage PS3 (12 Nov 2026) `ca-20261123-6` · |
+| ISRO | NVS-03 / NavIC `ca-20261104-6` ✓; ISRO ground-tests upgraded PSLV third stage PS3 (12 Nov 2026) `ca-20261123-6` … |
 | ISSF | Suruchi wins bronze at ISSF World Cup Final, Rome (reported 4 Dec 2026) `ca-20261207-6` · |
 | ITU | India re-elected to ITU Council 2027–30 (PP-26, Doha) `ca-20261118-5` …; India to host ITU Plenipotentiary Conference 2030 (PP-30) — accepted at PP-26 Doha (closed 27 Nov 2026) `ca-20261130-5` · |
 | Indian Air Force | Wg Cdr Khushboo Gupta — first woman to command an IAF operational flying unit (7 Dec 2026) `ca-20261210-6` · |
@@ -681,6 +690,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | NSDL | FPIs invest record ₹1.54 lakh cr in Indian equities in Nov 2026 (2–27 Nov, NSDL); previous record ₹60,358 cr (Nov 2020) `ca-20261201-4` · |
 | NSO | Forex reserves $717.06 bn (wk to 30 Oct 2026); CPI Sept 5.54% `ca-20261111-5` …; WPI Oct 2026 12.29% (fuel & power 32.84%); PLFS unemployment 4.9% `ca-20261117-4` ·; Q2 FY27 (Jul–Sep 2026) GDP 7.9% (NSO, 30 Nov 2026); Q1 7.8%; GVA 7.8%; RBI FY27 forecast 7.1% `ca-20261202-4` · |
 | National Health Authority | AB PM-JAY crosses 50 crore Ayushman cards (Health Ministry, 6 Dec 2026) `ca-20261208-4` · |
+| New Development Bank | India hands BRICS chairship to China — 4th BRICS Sherpa/Sous-Sherpa meeting, Jaipur (18–19 Dec 2026) `ca-20261222-5` · |
 | New India Foundation | Sam Dalrymple wins Kamaladevi Chattopadhyay NIF Book Prize 2026 for 'Shattered Lands' (announced 27 Nov 2026) `ca-20261129-6` · |
 | Norwegian Nobel Committee | Navi Pillay receives 2026 Nobel Peace Prize, Oslo City Hall (10 Dec 2026) `ca-20261211-5` … |
 | OHCHR | Navi Pillay receives 2026 Nobel Peace Prize, Oslo City Hall (10 Dec 2026) `ca-20261211-5` … |
@@ -703,7 +713,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | SIDBI | Startup India: ~2.62 lakh DPIIT-recognised startups (Nov 2026) `ca-20261112-6` · |
 | SJVN | Arun-3 (900 MW) India–Nepal tripartite direct agreement — IBN, SJVN Arun-3 PDC, lenders (reported 17 Dec 2026) `ca-20261220-5` · |
 | State Human Rights Commission | Punjab SHRC v Jatt Ram — SHRCs may inquire into private persons' violations where the State failed to protect; not private disputes; s.18 PHRA recommendations recommendatory (SC, 17 Dec 2026) `ca-20261218-1` · |
-| Supreme Court | Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` …; Art 136(2) — no special leave against Armed Forces courts/tribunals `static-art136` …; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; Art 143(1) — SC 'may' report its opinion (can decline; Ismail Faruqui 1994); 143(2) 'shall' `static-art143-may` …; Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` · |
+| Supreme Court | Five new SC judges (2 Jun 2026); strength 34→38 `ca-20261111-3` …; Art 136(2) — no special leave against Armed Forces courts/tribunals `static-art136` …; CEC Act 2023 — Constitution Bench (Sundresh J, 5 judges) begins hearing (8 Dec 2026) `ca-20261209-1` ·; Art 143(1) — SC 'may' report its opinion (can decline; Ismail Faruqui 1994); 143(2) 'shall' `static-art143-may` …; Barasha Borah Bordoloi v Diganta Borah, 2026 INSC 1321 — s.197 CrPC (BNSS 218) sanction only for acts with reasonable nexus to official duty; case vs Dhubri SP restored (SC, 7 Dec 2026) `ca-20261221-1` ·; RMH Control System v Indo Swiss Electricals, 2026 INSC 1322 — complainant can't unilaterally alter a stale cheque's date to revalidate it; accused acquitted (SC, 7 Dec 2026) `ca-20261222-1` ·; Brief association between persons married to others is not marriage — no s.125 CrPC (BNSS 144) maintenance as 'wife' (SC, 18 Dec 2026) `ca-20261222-2` ·; CEC Act 2023 — 5-judge Constitution Bench (Sundresh J) rejects recall of 23 Sep split referral; merits hearing 19 Jan 2027 (8 Dec 2026) `ca-20261222-3` · |
 | Supreme Court Collegium | Collegium recommends ASG K. M. Nataraj as SC judge — 12th direct from the Bar (18 Dec 2026) `ca-20261219-6` · |
 | Supreme Court Legal Services Committee | SC dismisses Art 32 "short-cut" plea to quash 498A FIR and grant divorce while matters pending below — ₹10,000 costs to SCLSC (XXX v State (NCT of Delhi), 5 Dec 2026) `ca-20261207-2` · |
 | Supreme Court of India | SC upholds end of Karnataka bike-taxi ban — "better to regulate than ban" (20 Nov 2026) `ca-20261121-1` …; SC: chargesheets by CID/CCB/SIT valid though officers are not SHOs; forwarding s. 173(2) report ministerial; 1,500+ Karnataka cases revived (14 Dec 2026) `ca-20261215-1` · |
@@ -714,7 +724,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | UN Security Council | UNSC backs phased, security-dependent UNIFIL withdrawal from Lebanon during 2027 (French draft, 18 Dec 2026); mandate ends 31 Dec 2026 `ca-20261221-5` ·; UN Security Council — 15 members (5 P + 10 elected for 2 yrs); 9 votes with no P5 veto (Charter Art 27); India 8 terms, latest 2021–22 `static-unsc` · |
 | UN Tourism (Madrid) | Dholavira named UN Tourism Best Tourism Village 2026; Ahobilam in Upgrade Programme (Buenos Aires, 10 Dec 2026) `ca-20261214-6` · |
 | UNDP | UNDP HDR 2026 — India 127/193, HDI 0.700, enters High category for first time (1 Dec 2026) `ca-20261204-5` … |
-| UNESCO | Mahabharata, Arthashastra, Rajatarangini on UNESCO MOWCAP register `ca-20261110-6` … |
+| UNESCO | Mahabharata, Arthashastra, Rajatarangini on UNESCO MOWCAP register `ca-20261110-6` …; UNESCO World Heritage in India — first four sites inscribed 1983 (Ajanta, Ellora, Agra Fort, Taj Mahal); ~45 sites `static-unesco-wh-india` · |
 | UNFCCC | COP31 opens in Antalya (9-20 Nov 2026) `ca-20261109-7` …; COP31 opens in Antalya, Türkiye (9 Nov 2026) `ca-20261112-5` …; COP31 Antalya (9–20 Nov 2026) ends without overarching agreement on fossil-fuel language; COP32 Addis Ababa 2027 `ca-20261124-5` … |
 | UNGA | India votes against UN death-penalty moratorium (reported 16 Nov 2026) `ca-20261117-5` … |
 | UNIFIL | UNSC backs phased, security-dependent UNIFIL withdrawal from Lebanon during 2027 (French draft, 18 Dec 2026); mandate ends 31 Dec 2026 `ca-20261221-5` · |
@@ -811,6 +821,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Rajesh Agrawal | Record merchandise exports Oct 2026 $49.47 bn; goods deficit $39.88 bn `ca-20261116-4` · |
 | Rajnath Singh | AK-203 'SHER' — first 100% indigenous rifle handed to Rajnath Singh, Amethi (12 Dec 2026); IRRPL Korwa `ca-20261215-6` · |
 | Ramit Tandon | India men win maiden bronze at World Squash Team Championships, Cheongju, South Korea — lost 1–2 to France in semi-final (18 Dec 2026) `ca-20261221-6` · |
+| Rudrendra Tandon | India hands BRICS chairship to China — 4th BRICS Sherpa/Sous-Sherpa meeting, Jaipur (18–19 Dec 2026) `ca-20261222-5` · |
 | S. Jaishankar | India–Denmark Joint Action Plan 2027–31 (Jaishankar–Løkke Rasmussen, New Delhi, 28 Nov 2026) under Green Strategic Partnership `ca-20261201-5` · |
 | Sam Dalrymple | Sam Dalrymple wins Kamaladevi Chattopadhyay NIF Book Prize 2026 for 'Shattered Lands' (announced 27 Nov 2026) `ca-20261129-6` · |
 | Sam Manekshaw | 1971 war — Vijay Diwas 16 Dec; Niazi surrendered to Lt Gen J. S. Aurora at Dhaka; ~93,000 POWs; Simla Agreement 2 Jul 1972 `static-1971-war` · |
@@ -826,6 +837,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Shinjiro Koizumi | 4th India-Japan 2+2 Ministerial Dialogue, Tokyo (Nov 2026) `ca-20261119-5` … |
 | Shirley Ayorkor Botchwey | 28th CHOGM, St John's, Antigua and Barbuda (1-4 Nov 2026) `ca-20261115-5` … |
 | Shivraj Singh Chouhan | First indigenous H5N1 poultry vaccine — ICAR-NIHSAD Bhopal (20 Nov 2026) `ca-20261120-4` …… |
+| Srinivasa Ramanujan | National Mathematics Day, 22 Dec — Srinivasa Ramanujan (b. 22 Dec 1887, Erode); declared 2012 `ca-20261222-6` · |
 | Suruchi | Suruchi wins bronze at ISSF World Cup Final, Rome (reported 4 Dec 2026) `ca-20261207-6` · |
 | Surya Kant | Surya Kant 53rd CJI `ca-20261026-2` ✗–…; 7-judge bench closes sales-tax surcharge reference (Arjun Flour Mills, 4 Nov 2026); royalty not a tax (MADA 2024) `ca-20261114-5` …; Proposal to split the SC — Constitutional Court + regional Courts of Appeal (Art 130; 229th LCI Report) `ca-20261116-7` ……; Deemed one-year practice benefit not extended to 2026 law graduates (SC, 19 Nov 2026) `ca-20261120-2` ✓; CEC Act 2023 — Constitution Bench reference (23 Sep 2026, 1:1 split); recall plea not listed (20 Nov) `ca-20261121-3` …; Saharanpur mosque demolition contempt plea relegated to Allahabad HC (SC, 23 Nov 2026); 2024 demolition guidelines `ca-20261124-1` ·; SC notice on resign-and-recontest pleas — election expenditure security, Tenth Schedule "side door" (CJI Surya Kant bench, 26–27 Oct 2026) `ca-20261126-2` ·; SC proposes complete ban on retail sale of acid by private persons; buyer vicarious liability (Shaheen Malik v UoI, order 23 Nov 2026) `ca-20261201-1` ·; CJI Surya Kant: 'high time' for an All India Judicial Service (10 Dec 2026) — Art 312 `ca-20261211-2` ·; SC lists challenge to 107th Amendment & Delimitation Act 2026 for 6 Jan 2027; 'our role is limited', 'not the third chamber of parliament' (15 Dec 2026) `ca-20261216-2` ·; SC notice on Madras HC order upholding resignations of 6 AIADMK MLAs who joined TVK — scope of Speaker's inquiry, Art 190(3)(b) (17 Dec 2026) `ca-20261219-3` · |
 | Suvendu Adhikari | West Bengal cabinet approves renaming the State 'Paschim Banga' (23 Nov 2026) — Art 3 `ca-20261125-3` · |
@@ -887,6 +899,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Simla Agreement | 1971 war — Vijay Diwas 16 Dec; Niazi surrendered to Lt Gen J. S. Aurora at Dhaka; ~93,000 POWs; Simla Agreement 2 Jul 1972 `static-1971-war` · |
 | UN Charter | UN Security Council — 15 members (5 P + 10 elected for 2 yrs); 9 votes with no P5 veto (Charter Art 27); India 8 terms, latest 2021–22 `static-unsc` · |
 | Vienna Convention (1985) | 2026 Antarctic ozone hole largest in about a decade; 7th largest in 48 years (NASA/NOAA, Nov 2026); recovery on track `ca-20261202-5` · |
+| World Heritage Convention 1972 | UNESCO World Heritage in India — first four sites inscribed 1983 (Ajanta, Ellora, Agra Fort, Taj Mahal); ~45 sites `static-unesco-wh-india` · |
 
 ## Events
 
@@ -894,6 +907,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 |---|---|
 | 106th Amendment Act 2023 | 132nd Amendment Bill crosses 14-State ratification threshold (10 Dec 2026); Kerala rejects; assent awaited `ca-20261214-3` · |
 | 132nd Amendment Bill | Maharashtra 6th State to ratify Constitution (132nd Amendment) Bill — both Houses, voice vote (8 Dec 2026) `ca-20261210-3` ·; 132nd Amendment Bill crosses 14-State ratification threshold (10 Dec 2026); Kerala rejects; assent awaited `ca-20261214-3` · |
+| 18th BRICS Summit | India hands BRICS chairship to China — 4th BRICS Sherpa/Sous-Sherpa meeting, Jaipur (18–19 Dec 2026) `ca-20261222-5` · |
 | 1971 war | 1971 war — Vijay Diwas 16 Dec; Niazi surrendered to Lt Gen J. S. Aurora at Dhaka; ~93,000 POWs; Simla Agreement 2 Jul 1972 `static-1971-war` · |
 | 2036 Olympics | India presents 2036 Olympics roadmap (Ahmedabad) to IOC Future Host Commission (26 Nov 2026) `ca-20261128-6` · |
 | 24th Amendment 1971 | 132nd Amendment Bill crosses 14-State ratification threshold (10 Dec 2026); Kerala rejects; assent awaited `ca-20261214-3` · |
@@ -962,6 +976,7 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | Modi visit to Brussels | India–EU FTA to be signed 16 Dec 2026 in Brussels during PM Modi's visit (EU envoy Jean-Eric Paquet, 27 Nov 2026) `ca-20261129-4` · |
 | Montagu-Chelmsford reforms | GoI Act 1919 introduced provincial dyarchy; GoI Act 1935 replaced it with provincial autonomy and proposed dyarchy at the Centre (never operative) `static-goi-1919-dyarchy` … |
 | NH-44 Pathankot-Udhampur tolls | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
+| National Mathematics Day | National Mathematics Day, 22 Dec — Srinivasa Ramanujan (b. 22 Dec 1887, Erode); declared 2012 `ca-20261222-6` · |
 | National Quantum Mission | 23 more UG quantum teaching labs → 46 (National Quantum Mission, 5 Dec 2026) `ca-20261209-4` · |
 | National Water Awards | 7th National Water Awards (2025) — UP (WRM), Tamil Nadu (JJM), Andhra Pradesh (JSJB) first; President to confer 28 Dec 2026 `ca-20261216-6` · |
 | Nobel Peace Prize 2026 | Navi Pillay receives 2026 Nobel Peace Prize, Oslo City Hall (10 Dec 2026) `ca-20261211-5` … |
@@ -1048,8 +1063,9 @@ Never tested first (oldest first), then items whose last attempt was wrong or bl
 | NDPS 50 | Totu v State of HP, 2026 INSC 1361 — 'stricter the law, stricter the procedure'; seal kept by raiding-party constable → excise acquittal restored (SC, 7 Dec 2026) `ca-20261217-2` · |
 | NH Fee Rules 2008 r 8(2) | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
 | NHA 1956 s 7 | NHAI v Sugandha Sawhney, 2026 INSC 1397 — no full toll on incomplete/poorly maintained highways; Rule 8(2) one plaza per 60 km (SC, 18 Dec 2026) `ca-20261219-1` · |
-| NI 138 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman, 2026 INSC 1355 — premature s.138 NI complaint doesn't save limitation for fresh complaint (SC, 11 Dec 2026) `ca-20261217-1` · |
+| NI 138 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman, 2026 INSC 1355 — premature s.138 NI complaint doesn't save limitation for fresh complaint (SC, 11 Dec 2026) `ca-20261217-1` ·; RMH Control System v Indo Swiss Electricals, 2026 INSC 1322 — complainant can't unilaterally alter a stale cheque's date to revalidate it; accused acquitted (SC, 7 Dec 2026) `ca-20261222-1` · |
 | NI 142 | Ghulam Nabi Kaboo v Sheikh Abdul Rehman, 2026 INSC 1355 — premature s.138 NI complaint doesn't save limitation for fresh complaint (SC, 11 Dec 2026) `ca-20261217-1` · |
+| NI 87 | RMH Control System v Indo Swiss Electricals, 2026 INSC 1322 — complainant can't unilaterally alter a stale cheque's date to revalidate it; accused acquitted (SC, 7 Dec 2026) `ca-20261222-1` · |
 | NI Act 138 | Ravindra Banthia v Sree Minerals — non-signatory directors not liable under s.138/141 NI Act where offence completed after IRP took over (SC, 14 Dec 2026) `ca-20261220-1` · |
 | NI Act 141 | Ravindra Banthia v Sree Minerals — non-signatory directors not liable under s.138/141 NI Act where offence completed after IRP took over (SC, 14 Dec 2026) `ca-20261220-1` · |
 | Ninth Schedule | I. R. Coelho (2007, 9 judges) — Ninth Schedule laws inserted after 24 Apr 1973 reviewable on basic structure `static-coelho` … |
