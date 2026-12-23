@@ -53,3 +53,5 @@
 | 2026-12-18 | 60 | normal | CUET | LR-ANA (coding-decoding) | missed | — | No answers received (fifth unanswered set in a row after 14–17 Dec); unit 20 capsule repeated 19 Dec; streak 0 |
 | 2026-12-19 | 61 | surprise | NLSAT | MIXED | missed | — | No answers received (sixth unanswered set in a row after 14–18 Dec); unit 21 capsule next; streak 0 |
 | 2026-12-20 | 62 | writing | NLSAT | WRIT-LEGAL | missed | — | No answer received (seventh unanswered set in a row after 14–19 Dec); unit 21 capsule repeated 21 Dec; streak 0 |
+| 2026-12-21 | 63 | normal | CUET | LR-ANA (syllogisms) | missed | — | No answers received (eighth unanswered set in a row after 14–20 Dec); unit 22 capsule next (unit 21 already repeated); streak 0 |
+| 2026-12-22 | 64 | normal | CUET | LR-ANA (number & letter series) | missed | — | No answers received (ninth unanswered set in a row after 14–21 Dec); unit 22 capsule repeated 23 Dec; streak 0 |

@@ -4629,7 +4629,13 @@
    ],
    "fact": "23 Nov 2026: CJI Surya Kant, Joymalya Bagchi, V. Mohana JJ refused contempt plea (Imran Ahmad) alleging demolition of 100-yr-old Saharanpur mosque in breach of 13 Nov 2024 bulldozer judgment; record sent to Allahabad HC. 2024 judgment: no demolition merely because accused/convicted; show-cause notice, 15 days (or local-law period, whichever later), personal hearing, time to challenge; exceptions public places / court orders; guidelines under Art 142.",
    "sources": "https://www.livelaw.in/top-stories/supreme-court-saharanpur-mosque-demolition-contempt-bulldozer-judgment-plea-rejected-petitioner-to-approach-high-court-559688",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261124-2",
@@ -4667,7 +4673,13 @@
    ],
    "fact": "Reported 23 Nov 2026: both Houses adjourned sine die on 13 Aug 2026 after Monsoon Session (20 Jul–13 Aug) and not prorogued; Speaker can recall a House not prorogued; reports link it to a possible constitutional amendment. Art 85: President summons/prorogues Houses, dissolves LS; gap between sessions < 6 months. NCRWC (2002) recommended 120 sitting days.",
    "sources": "https://www.legacyias.com/current-affairs-23-november-2026/ ; https://www.nextias.com/ca/current-affairs/23-11-2026/news-in-brief-23-11-2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261124-4",
@@ -8948,6 +8960,190 @@
     {
      "date": "2026-12-22",
      "q": 8,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261223-1",
+   "logged": "2026-12-23",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Javed Rehman Shaikh v State of Maharashtra, 2026 INSC 1328 — DNA report is corroborative opinion evidence; no conviction on it alone; acquitted (SC, 8 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "IEA 45",
+    "BSA 39",
+    "Case: Javed Rehman Shaikh v State of Maharashtra",
+    "Case: Sharad Birdhichand Sarda v State of Maharashtra",
+    "Body: Supreme Court"
+   ],
+   "fact": "8 Dec 2026, Aravind Kumar & Vipul M. Pancholi JJ: 2010 rape-murder of 8-yr-old; convicted IPC 364, 376(2)(f), 302, Bombay HC affirmed. DNA report = opinion evidence, mainly corroborative; conviction cannot rest on it alone; sample-handling doubts; TIP discredited (photo in media); circumstantial chain broken; acquitted.",
+   "sources": "https://www.verdictum.in/supreme-court/javed-rehman-shaikh-v-the-state-of-maharashtra-2026-insc-1328-conviction-dna-evidence-1627357",
+   "tests": []
+  },
+  {
+   "id": "ca-20261223-2",
+   "logged": "2026-12-23",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "CBI v S. Kannan, 2026 INSC 1319 — leave under s.311 CrPC (BNSS 348) does not oblige prosecution to examine every witness (SC, 7 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "CrPC 311",
+    "BNSS 348",
+    "Case: CBI v S. Kannan",
+    "Body: CBI",
+    "Body: Supreme Court"
+   ],
+   "fact": "7 Dec 2026, K. V. Viswanathan & Arun Palli JJ: BSNL exchange case (Dayanidhi Maran, S. Kannan); permission to examine witnesses under s.311 CrPC does not oblige prosecution to examine all; Madras HC order set aside, trial court restored.",
+   "sources": "Verdictum weekly overview 7-11 Dec 2026 https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-december-7-december-11-2026-1627779",
+   "tests": []
+  },
+  {
+   "id": "ca-20261223-3",
+   "logged": "2026-12-23",
+   "kind": "brief",
+   "category": "polity",
+   "label": "Punjab SHRC v Jatt Ram, 2026 INSC 1377 — SHRC cannot decide private disputes; may examine private violations disclosing State inaction; s.18 recommendations not binding (SC, 17 Dec 2026)",
+   "topics": [
+    "GK-POL",
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: Protection of Human Rights Act 1993",
+    "PHRA 18",
+    "PHRA 12",
+    "Body: NHRC",
+    "Body: SHRC",
+    "Case: Punjab SHRC v Jatt Ram"
+   ],
+   "fact": "17 Dec 2026, J. B. Pardiwala & Manmohan JJ: SHRC not a parallel civil court (title, contract, matrimonial, service disputes out); can examine private-person violations where State inaction (bonded labour, trafficking, caste atrocities, mob violence, honour killings); s.18 recommendations recommendatory but deserve utmost consideration; may approach SC/HC under s.18(b); interim relief since 2006 amendment; s.17(ii) independent of 17(i); appeals partly allowed.",
+   "sources": "https://www.verdictum.in/supreme-court/punjab-state-human-rights-commission-v-jatt-ram-human-rights-commission-recommendations-are-not-binding-1628024 ; https://lawyerenews.com/legal_detail/human-rights-commission-can-probe-private-violations-disclosing-state-inaction-recommendations-not-binding-but-enforceable-via-section-18b-writs-supreme-court",
+   "tests": []
+  },
+  {
+   "id": "ca-20261223-4",
+   "logged": "2026-12-23",
+   "kind": "brief",
+   "category": "economy/schemes",
+   "label": "Cabinet approves PM-DevINE 2.0 (9 Dec 2026) — PM-DevINE + NESIDS (Roads, OTRI) merged; ₹20,000 cr initial, 2026-27 to 2030-31, fully Centre-funded",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: Ministry of DoNER",
+    "Body: North Eastern Council",
+    "Act: North Eastern Council Act 1971",
+    "Report: 16th Finance Commission"
+   ],
+   "fact": "9 Dec 2026 Cabinet: PM-DevINE, NESIDS (Roads) and NESIDS (Other Than Roads Infrastructure) amalgamated into PM-DevINE 2.0; initial outlay Rs 20,000 cr for 2026-27 to 2030-31 (16th FC cycle), ~Rs 10,000 cr more in year 3 subject to expenditure; 100% central funding (Piyush Goyal briefing).",
+   "sources": "https://newsonair.gov.in/cabinet-approves-continuation-of-central-sector-schemes-of-ministry-of-doner-during-16th-finance-commission-cycle/",
+   "tests": []
+  },
+  {
+   "id": "ca-20261223-5",
+   "logged": "2026-12-23",
+   "kind": "brief",
+   "category": "international",
+   "label": "UNSC recommends Catherine Pollard (Guyana) as caretaker UN Secretary-General to end-Feb 2027 after 11 straw polls fail (21 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: UN Security Council",
+    "Body: UN General Assembly",
+    "Treaty: UN Charter Art 97",
+    "Person: Antonio Guterres",
+    "Person: Catherine Pollard"
+   ],
+   "fact": "Guterres' term ends 31 Dec 2026; 11 informal straw polls failed (Grynspan reached 9 votes but two P5 blocked; Nusseibeh other front-runner); Council recommended Pollard, USG for Management Strategy, Policy and Compliance, as caretaker for ~2 months (to end Feb), precluded from permanent job; Charter silent on vacancy. Art 97: GA appoints on SC recommendation; 9 votes + no P5 veto.",
+   "sources": "https://www.thestar.com.my/news/world/2026/12/19/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says ; https://english.aawsat.com/world/5355727-troubled-un-faces-uncertain-future-after-succession-crisis",
+   "tests": []
+  },
+  {
+   "id": "ca-20261223-6",
+   "logged": "2026-12-23",
+   "kind": "brief",
+   "category": "appointments",
+   "label": "Sunil Kumar takes charge as ONGC Chairman (effective 7 Dec 2026) — joined 1991, ex-Mehsana asset head",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: ONGC",
+    "Person: Sunil Kumar",
+    "Body: PESB"
+   ],
+   "fact": "ONGC board approved; effective 7 Dec 2026 following 22 Oct MoPNG letter; joined ONGC 1991; led Mehsana asset (highest-producing onshore); worked on first deepwater project (Vasistha/S1); tenure to retirement 31 Dec 2028 then contractual, total 3 years or until further orders.",
+   "sources": "https://freepressjournal.in/business/ongc-appoints-sunil-kumar-as-chairman-mehsana-asset-chief-takes-the-helm",
+   "tests": []
+  },
+  {
+   "id": "static-kisan-diwas",
+   "logged": "2026-12-23",
+   "kind": "static",
+   "category": "static/days",
+   "label": "Kisan Diwas 23 Dec — Chaudhary Charan Singh (b. 1902), 5th PM (Jul 1979–Jan 1980), never faced Parliament as PM; Bharat Ratna 2024",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Person: Chaudhary Charan Singh",
+    "Event: Kisan Diwas"
+   ],
+   "fact": "National Farmers' Day 23 Dec (observed since 2001) marks Charan Singh's birth (23 Dec 1902); 5th PM 28 Jul 1979–14 Jan 1980; memorial Kisan Ghat; Bharat Ratna 2024. Not World Food Day (16 Oct).",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "static-art129",
+   "logged": "2026-12-23",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 129 — SC a court of record with power to punish for contempt of itself (215 = HC); SCBA v UoI 1998",
+   "topics": [
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Art 129",
+    "Art 215",
+    "Case: Supreme Court Bar Association v Union of India",
+    "Act: Contempt of Courts Act 1971"
+   ],
+   "fact": "Art 129: SC is a court of record, all powers incl. contempt of itself; Art 215 HC twin; SCBA v UoI (1998, 5 judges): contempt power cannot suspend advocate's licence (Bar Council under Advocates Act 1961). Arts 125 salaries, 126 acting CJI, 127 ad hoc (sitting HC judge), 128 retired judges, 130 seat.",
+   "sources": "Constitution of India, Arts 125-130, 215",
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art75-5",
+   "logged": "2026-12-23",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 75(5) — non-member Minister ceases at end of six consecutive months",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 75"
+   ],
+   "fact": "Art 75(5): a Minister who for any period of six consecutive months is not a member of either House ceases to be a Minister at the end of that period. State twin: Art 164(4).",
+   "sources": "Constitution of India, Art 75",
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "q": 9,
      "result": "pending"
     }
    ]
