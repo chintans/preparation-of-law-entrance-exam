@@ -4655,7 +4655,13 @@
    ],
    "fact": "SC bench Aravind Kumar & Vipul M. Pancholi JJ (order 20 Nov 2026) stayed Madras HC observations but allowed Karthigai Deepam lamp on the Deepathoon atop Thiruparankundram hill, Madurai (near a dargah) on 24 Nov 2026 as a one-time measure, not a final endorsement of the custom; only authorised representatives, no procession; Collector compliance report in 3 days. TN HR&CE Commissioner filed review petition (reported 22 Nov).",
    "sources": "https://www.livelaw.in/top-stories/tamil-nadu-files-review-petition-against-supreme-court-order-allowing-karthigai-lamp-lighting-at-thiruparankundram-deepathoon-559492",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-24",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261124-3",
@@ -4807,7 +4813,13 @@
    ],
    "fact": "16 Nov 2026, Satish Chandra Sharma & N. Kotiswar Singh JJ, 2026 INSC 1220: double-murder conviction set aside; court cannot prefer a witness's police statement (s. 161 CrPC / s. 180 BNSS) over sworn testimony; s. 162 CrPC / s. 181 BNSS statement usable only to contradict; proved contradiction only impeaches credit.",
    "sources": "Verdictum weekly overview 16–20 Nov 2026 (24 Nov)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-24",
+     "q": 7,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-25"
   },
   {
@@ -9143,6 +9155,213 @@
    "tests": [
     {
      "date": "2026-12-23",
+     "q": 9,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261224-1",
+   "logged": "2026-12-24",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Sarita Devi Jain v Dyotikana Medhi, 2026 INSC 1339 — no status-quo protection for possession seized by force during a pending suit (SC, 8 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "CPC O39 R1-2",
+    "Act: Specific Relief Act 1963 s.6",
+    "Case: Sarita Devi Jain v Dyotikana Medhi (2026)"
+   ],
+   "fact": "8 Dec 2026, Ujjal Bhuyan & Atul S. Chandurkar JJ: plaintiffs who forcibly dispossessed the prima facie possessor (2nd defendant) during the suit cannot get status quo; Gauhati HC status-quo direction set aside; trial court's temporary injunction (Order XXXIX Rules 1–2 CPC) continues; 2nd defendant barred from alienating. Hook: SRA s.6 suit within 6 months of dispossession.",
+   "sources": "Verdictum weekly overview 7–11 Dec 2026 https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-december-7-december-11-2026-1627779 · SCC Times 21 Dec 2026 https://www.scconline.com/blog/post/2026/12/21/weekly-legal-developments-india-14-20-dec-2026/",
+   "tests": []
+  },
+  {
+   "id": "ca-20261224-2",
+   "logged": "2026-12-24",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "B.N. Singh v Hindustan Antibiotics, 2026 INSC 1326 — waiver needs conscious consent; ₹25 lakh in lieu of back wages no waiver of retiral benefits (SC, 8 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: B.N. Singh v Hindustan Antibiotics (2026)",
+    "BSA 121",
+    "IEA 115"
+   ],
+   "fact": "8 Dec 2026, Bhuyan & Chandurkar JJ: superannuation while defending a Labour Court award doesn't confine relief to money; notional reinstatement with continuity and retiral benefits (misconduct unproved after two inquiries); accepting ₹25 lakh in lieu of back wages not a waiver — waiver requires conscious consent with awareness of consequences. Estoppel = BSA s.121 / IEA s.115.",
+   "sources": "Verdictum weekly overview 7–11 Dec 2026 https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-december-7-december-11-2026-1627779",
+   "tests": []
+  },
+  {
+   "id": "ca-20261224-3",
+   "logged": "2026-12-24",
+   "kind": "brief",
+   "category": "polity/judiciary",
+   "label": "Centre clears Justice Ashwani Kumar Mishra (CJ, P&H HC) and ASG K. M. Nataraj as SC judges (announced 21 Dec 2026)",
+   "topics": [
+    "GK-POL",
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Art 124",
+    "Person: Ashwani Kumar Mishra",
+    "Person: K. M. Nataraj",
+    "Body: Supreme Court Collegium"
+   ],
+   "fact": "Law Minister Arjun Ram Meghwal announced 21 Dec 2026. Collegium (CJI Surya Kant) recommended Mishra 16 Dec, Nataraj 18 Dec. Mishra: Allahabad HC 2014, P&H HC July 2025, then CJ. Nataraj: ASG since Jan 2019 (third term), direct from the Bar. Art 124(2) appointment; 124(3) 10 yrs HC advocate; sanctioned strength 34 (2019 Act).",
+   "sources": "https://www.newkerala.com/news/a/centre-clears-appointment-justice-ashwani-kumar-mishra-asg-505.htm",
+   "tests": []
+  },
+  {
+   "id": "ca-20261224-4",
+   "logged": "2026-12-24",
+   "kind": "brief",
+   "category": "economy/legislation",
+   "label": "CGST/IGST/UTGST (Amendment) Bills 2026 (Winter Session) — implement 57th GST Council (8 Oct 2026): arrest provisions removed, prosecution threshold raised, ITC/refund changes",
+   "topics": [
+    "GK-ECO",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 279A",
+    "Body: GST Council",
+    "Act: CGST Act 2017",
+    "Case: Union of India v Mohit Minerals (2022)"
+   ],
+   "fact": "Listed for introduction and passing in Winter Session 21–30 Dec 2026 (PRS, AIR 18 Dec). GST Council: Art 279A (101st Am. 2016), chaired by Union FM; ¾ weighted majority (Centre 1/3, States 2/3); GST from 1 July 2017; Mohit Minerals (2022) — recommendations not binding.",
+   "sources": "https://prsindia.org/sessiontrack/winter-session-2026/session-alert · https://newsonair.gov.in/govt-lists-6-new-bills-including-stricter-anti-doping-law-for-winter-session-of-parliament-beginning-dec-21/",
+   "tests": []
+  },
+  {
+   "id": "ca-20261224-5",
+   "logged": "2026-12-24",
+   "kind": "brief",
+   "category": "international",
+   "label": "Lebanese judge indicts former senior officials over 4 Aug 2020 Beirut port blast (21 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: Beirut port explosion 2020"
+   ],
+   "fact": "21 Dec 2026: investigating judge indicted senior former officials over the 2020 Beirut port explosion (>220 killed), caused by ammonium nitrate (~2,750 t) stored at the port.",
+   "sources": "https://www.reuters.com/world/middle-east/lebanese-judge-issues-new-arrest-warrants-over-2020-port-blast-including-former-2026-12-21/ (via https://www.fdd.org/overnight-brief/december-22-2026/)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261224-6",
+   "logged": "2026-12-24",
+   "kind": "brief",
+   "category": "appointments",
+   "label": "Pavan Kapoor named Foreign Secretary (ACC, 9 Dec 2026); takes charge 30 Dec, succeeds Vikram Misri",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Pavan Kapoor",
+    "Person: Vikram Misri",
+    "Body: Appointments Committee of the Cabinet"
+   ],
+   "fact": "ACC 9 Dec 2026: Deputy NSA Pavan Kapoor (1990-batch IFS; ambassador Israel 2016–19, UAE 2019–21, Russia 2021–24) appointed OSD in MEA, to take over as Foreign Secretary on 30 Dec, succeeding Vikram Misri (tenure to July 2027 cut short); service extended to 29 Dec 2028 under FR 56(d). ACC = PM + Home Minister.",
+   "sources": "https://www.gktoday.in/pavan-kapoor-appointed-indias-next-foreign-secretary/",
+   "tests": []
+  },
+  {
+   "id": "static-consumer-day",
+   "logged": "2026-12-24",
+   "kind": "static",
+   "category": "static/days",
+   "label": "National Consumer Day 24 Dec — Consumer Protection Act 1986 assent; CPA 2019 (in force 20 Jul 2020, CCPA); World Consumer Rights Day 15 Mar",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Act: Consumer Protection Act 2019",
+    "Act: Consumer Protection Act 1986",
+    "Body: CCPA",
+    "Body: NCDRC"
+   ],
+   "fact": "24 Dec = National Consumer Day (CPA 1986 assented 24 Dec 1986). CPA 2019 in force 20 July 2020: CCPA, e-commerce, product liability; three-tier Consumer Commissions (District, State, National/NCDRC). World Consumer Rights Day 15 March (JFK 1962).",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "lesson-20261224-govind",
+   "logged": "2026-12-24",
+   "kind": "lesson",
+   "category": "legal/judgments",
+   "label": "Govind v State of MP, 2026 INSC 1349 — sole testimony must be 'sterling'; court can't stitch one strand of a rejected version to convict (SC, 11 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-PRIN"
+   ],
+   "hooks": [
+    "Case: Govind v State of MP (2026)",
+    "BSA 139",
+    "IEA 134",
+    "Case: Rai Sandeep v State (NCT of Delhi) (2012)",
+    "Case: State of Punjab v Gurmit Singh (1996)"
+   ],
+   "fact": "11 Dec 2026, Sanjay Kumar & Sanjeev Sachdeva JJ: abetment conviction (1992 rape case) set aside; prosecutrix's account of the appellant's role kept shifting, so not sterling (consistent first statement to deposition, firm in cross, fits other evidence); Sessions Court couldn't disbelieve rape yet accept 'held her/guarded room'; DLSA to inform non-appealing co-accused. IEA 134 = BSA 139 (no particular number of witnesses).",
+   "sources": "Verdictum weekly overview 7–11 Dec 2026 https://www.verdictum.in/weekly-summary/weekly-overview-supreme-court-judgments-december-7-december-11-2026-1627779",
+   "tests": [
+    {
+     "date": "2026-12-24",
+     "q": 1,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art217",
+   "logged": "2026-12-24",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 217 — HC judges appointed by President after consulting CJI, Governor and (except CJ) HC CJ; retire at 62; 217(2) 10 yrs judicial office/HC advocate",
+   "topics": [
+    "LEG-CONST",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 217",
+    "Art 222",
+    "Art 124",
+    "Art 214",
+    "Art 231"
+   ],
+   "fact": "Art 217(1): appointment by President after consultation with CJI, Governor and (for judges other than CJ) HC Chief Justice; office till 62 (SC 65); removal as SC judge. 217(2): 10 yrs judicial office or 10 yrs HC advocate (no jurist route). Art 222 transfer by President after consulting CJI. Art 214 one HC per State; 231 common HC.",
+   "sources": "Constitution of India, Arts 214–231",
+   "tests": [
+    {
+     "date": "2026-12-24",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art141-not-sc",
+   "logged": "2026-12-24",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 141 — SC's law binds all courts in India but not the SC itself (Bengal Immunity 1955)",
+   "topics": [
+    "GK-POL",
+    "LEG-CONST"
+   ],
+   "hooks": [
+    "Art 141",
+    "Case: Bengal Immunity Co v State of Bihar (1955)"
+   ],
+   "fact": "Art 141: law declared by the SC binding on all courts within the territory of India; SC not bound by its own earlier decisions and may overrule them (Bengal Immunity, 1955, 7 judges).",
+   "sources": "Constitution of India, Art 141",
+   "tests": [
+    {
+     "date": "2026-12-24",
      "q": 9,
      "result": "pending"
     }
