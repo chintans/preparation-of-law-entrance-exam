@@ -4840,7 +4840,13 @@
    ],
    "fact": "17 Nov 2026, Ujjal Bhuyan & Atul S. Chandurkar JJ, 2026 INSC 1230: Delhi tehsildar acquitted; complainant and panch witness did not testify; trap officer's account of what panch told him is hearsay; demand unproved, recovery alone insufficient. Neeraj Dutta (2022, 5 judges): demand and acceptance must be proved (circumstantial evidence allowed); s. 20 presumption only after acceptance proved.",
    "sources": "SC judgment PDF (api.sci.gov.in, 17 Nov 2026); Verdictum; LawChakra",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-25",
+     "q": 6,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-25"
   },
   {
@@ -4858,7 +4864,13 @@
    ],
    "fact": "23 Nov 2026: West Bengal cabinet (CM Suvendu Adhikari) approved proposal to rename the State Paschim Banga; to go to the Assembly 9 Dec 2026; earlier attempts 2011 (Paschim Banga), 2018 (Bangla) failed. Art 3: Parliament by law, Bill only on President's recommendation, referred to State Legislature for views (not binding), simple majority; Art 4: not an Art 368 amendment.",
    "sources": "Bankersadda 24 Nov 2026; Outlook (BJP plan); Business Today (Adhikari govt May 2026)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-25",
+     "q": 7,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-25"
   },
   {
@@ -9362,6 +9374,222 @@
    "tests": [
     {
      "date": "2026-12-24",
+     "q": 9,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261225-1",
+   "logged": "2026-12-25",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Dashrath v State of Maharashtra, 2026 INSC 1383 — acts of acquitted co-assailants can't be aggregated to convict the sole accused of murder; s.302 → s.304 Part I (SC, 17 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Dashrath v State of Maharashtra (2026)",
+    "IPC 302",
+    "BNS 103",
+    "IPC 304",
+    "BNS 105",
+    "IPC 34",
+    "BNS 3(5)"
+   ],
+   "fact": "17 Dec 2026, Augustine George Masih & Sunita Agarwal JJ: collective assault, other participants acquitted; their acts cannot be aggregated against the sole convict; conviction altered s.302 → s.304 Part I IPC; life sentence reduced to period undergone.",
+   "sources": "Verdictum weekly overview 14–18 Dec 2026 https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269",
+   "tests": []
+  },
+  {
+   "id": "ca-20261225-2",
+   "logged": "2026-12-25",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Bajaj Hindusthan v UoI, 2026 INSC 1389 — EC (Amendment & Validation) Act 2009 ss.2(a), 3 and Sugarcane (Control) Amendment Order 2010 cl. 3-B struck down as colourable; validation must cure the defect (SC, 17 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Case: Bajaj Hindusthan Ltd v Union of India (2026)",
+    "Act: Essential Commodities Act 1955",
+    "Case: Madan Mohan Pathak v UoI (1978)",
+    "Case: Indian Aluminium Co v State of Kerala (1996)"
+   ],
+   "fact": "17 Dec 2026, Vikram Nath & Sandeep Mehta JJ: ss.2(a) and 3 of the Essential Commodities (Amendment and Validation) Act 2009 and cl. 3-B of the Sugarcane (Control) Amendment Order 2010 struck down as arbitrary and a colourable exercise of power; legislature cannot annul a judgment without curing the defect (separation of powers).",
+   "sources": "Verdictum weekly overview 14–18 Dec 2026 https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269",
+   "tests": []
+  },
+  {
+   "id": "ca-20261225-3",
+   "logged": "2026-12-25",
+   "kind": "brief",
+   "category": "polity",
+   "label": "NCT of Delhi Laws (Special Provisions) Second (Amendment) Bill 2026 — protection for unauthorised development extended 31 Dec 2026 → 31 Dec 2030 (Winter Session)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 239AA",
+    "Act: NCT of Delhi Laws (Special Provisions) Second Act 2011",
+    "Case: GNCTD v Union of India (2023)"
+   ],
+   "fact": "Winter Session 2026 Bill (Urban Development) extends the 2011 Act from 31 Dec 2026 to 31 Dec 2030, protecting unauthorised development in Delhi from punitive action (protection since 2006). Art 239AA (69th Am. 1991): Assembly; police, public order, land excluded; Parliament may legislate on any matter (239AA(3)(b)).",
+   "sources": "PRS Session Alert WS 2026 https://prsindia.org/sessiontrack/winter-session-2026/session-alert · The Quint 22 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261225-4",
+   "logged": "2026-12-25",
+   "kind": "brief",
+   "category": "economy",
+   "label": "Banking Corporate Governance Reforms Bill 2026 (circulated 21 Dec) — PSB foreign-investment cap 20% → up to 49%; RBI approval for ≥5%; amends SBI Act 1955, Bank Nationalisation Acts 1970/1980",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Act: State Bank of India Act 1955",
+    "Act: Banking Companies (Acquisition and Transfer of Undertakings) Act 1970",
+    "Act: Banking Regulation Act 1949",
+    "Body: RBI"
+   ],
+   "fact": "Circulated to LS members 21 Dec 2026, not yet introduced (DH 21 Dec); FDI ceiling in PSBs 20% → up to 49% (Centre notifies); prior RBI approval to hold ≥5% shares/voting rights; boards: up to 5 independent directors (≥1 woman), RBI nominee; SBI Local Boards abolished; Opposition seeks Standing Committee on Finance. Nationalisation 14 banks 1969, 6 in 1980.",
+   "sources": "ThePrint 22 Dec 2026 https://theprint.in/economy/modi-govt-proposes-raising-fdi-ceiling-for-public-sector-banks-up-to-49-overhaul-of-boards/3133541/ · FPJ · Deccan Herald 21 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261225-5",
+   "logged": "2026-12-25",
+   "kind": "brief",
+   "category": "international",
+   "label": "UNSC 2027–28 entrants Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe take seats 1 Jan 2027 (elected 3 Jun 2026); Guterres term ends 31 Dec 2026",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: UN Security Council",
+    "Treaty: UN Charter Art 23",
+    "Person: António Guterres",
+    "Event: 2026 UNSC election"
+   ],
+   "fact": "Elected by UNGA 3 Jun 2026 for 2027–28; replace Denmark, Greece, Pakistan, Panama, Somalia; continuing to end-2027: Bahrain, Colombia, DR Congo, Latvia, Liberia. 15 members (5 P + 10 elected, 2 yrs, 2/3 GA, no immediate re-election). India last 2021–22 (8th term). Guterres's 2nd term ends 31 Dec 2026; no successor recommended as of 21 Dec page.",
+   "sources": "Wikipedia 2026 UNSC election; 2026 UNSG selection (stored 21 Dec 2026)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261225-6",
+   "logged": "2026-12-25",
+   "kind": "brief",
+   "category": "sports",
+   "label": "National Anti-Doping (Amendment) Bill 2026 — penal provisions (reported up to 5 yrs for supplying banned substances); aligns with WADA Code 2027 (in force 1 Jan 2027)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Act: National Anti-Doping Act 2022",
+    "Body: NADA",
+    "Body: WADA"
+   ],
+   "fact": "Winter Session 2026 Bill amends National Anti-Doping Act 2022 to add penal provisions and align with revised World Anti-Doping Code 2027 (effective 1 Jan 2027); Quint: supply of banned PEDs criminalised, up to 5 years, fine up to ₹2 lakh. WADA founded 1999, HQ Montreal.",
+   "sources": "PRS Session Alert WS 2026 · The Quint 22 Dec 2026 (figures single-source)",
+   "tests": []
+  },
+  {
+   "id": "static-good-governance-day",
+   "logged": "2026-12-25",
+   "kind": "static",
+   "category": "static/days",
+   "label": "Good Governance Day 25 Dec — Vajpayee (b. 25 Dec 1924, Gwalior); Madan Mohan Malaviya b. 25 Dec 1861 (BHU 1916); both Bharat Ratna 2015",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Person: Atal Bihari Vajpayee",
+    "Person: Madan Mohan Malaviya",
+    "Event: Good Governance Day"
+   ],
+   "fact": "Good Governance Day (since 2014) on Vajpayee's birth anniversary (b. 25 Dec 1924, Gwalior; PM 1996, 1998–2004). Malaviya b. 25 Dec 1861, founded BHU 1916. Both Bharat Ratna 2015 (Malaviya posthumous). National Unity Day 31 Oct (Patel).",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "lesson-20261225-shyamlal",
+   "logged": "2026-12-25",
+   "kind": "lesson",
+   "category": "legal/judgments",
+   "label": "Shyam Lal v State of MP (now Chhattisgarh), 2026 INSC 1382 — private defence of a standing crop against attempted robbery extended to causing death; murder convictions set aside (SC, 17 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-PRIN"
+   ],
+   "hooks": [
+    "Case: Shyam Lal v State of MP (2026)",
+    "IPC 103",
+    "BNS 41",
+    "IPC 99",
+    "BNS 37",
+    "IPC 105",
+    "BNS 43",
+    "IPC 390",
+    "BNS 309"
+   ],
+   "fact": "17 Dec 2026, Sandeep Mehta & Devendra Kumar Upadhyaya JJ: right of private defence of property may extend to causing death while protecting a standing crop against attempted robbery; murder convictions set aside, release directed. Scheme BNS 34–44 = IPC 96–106; death for property only for listed offences (BNS 41 = IPC 103); no right if time to approach authorities (BNS 37 = IPC 99); not weighed in golden scales.",
+   "sources": "Verdictum weekly overview 14–18 Dec 2026 https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269",
+   "tests": [
+    {
+     "date": "2026-12-25",
+     "q": 1,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art227",
+   "logged": "2026-12-25",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 226 vs 227 — 226 writs for FRs 'and any other purpose'; 227 superintendence over courts/tribunals (not military); Radhey Shyam 2015",
+   "topics": [
+    "LEG-CONST",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 226",
+    "Art 227",
+    "Art 32",
+    "Case: Radhey Shyam v Chhabi Nath (2015)"
+   ],
+   "fact": "Art 226: HC writs for FRs and any other purpose, against any person/authority; not itself an FR (32 is). Art 227: superintendence over all courts and tribunals in territory; 227(4) excludes armed-forces tribunals. Radhey Shyam v Chhabi Nath (2015, 3 judges): civil courts' judicial orders challengeable under 227, not certiorari under 226.",
+   "sources": "Constitution of India, Arts 226–227; (2015) 5 SCC 423",
+   "tests": [
+    {
+     "date": "2026-12-25",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art74-2",
+   "logged": "2026-12-25",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 74(2) — whether and what advice ministers tendered to the President cannot be inquired into in any court",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 74",
+    "Art 75",
+    "Art 143"
+   ],
+   "fact": "Art 74(1): Council of Ministers with PM to aid and advise; President shall act on advice (42nd Am.), may require reconsideration once (44th Am.). Art 74(2): question whether any, and if so what, advice was tendered shall not be inquired into in any court.",
+   "sources": "Constitution of India, Art 74",
+   "tests": [
+    {
+     "date": "2026-12-25",
      "q": 9,
      "result": "pending"
     }

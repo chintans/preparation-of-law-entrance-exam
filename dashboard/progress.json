@@ -1,19 +1,19 @@
 {
  "summary": [
   {
-   "as_of": "2026-12-24",
-   "day": 66,
+   "as_of": "2026-12-25",
+   "day": 67,
    "streak": 0,
    "sessions_graded": 28,
    "reading_level": 1,
    "target_wpm": 180,
-   "days_clat": -18,
+   "days_clat": -19,
    "level_clat": "Not ready",
-   "days_ailet": -11,
+   "days_ailet": -12,
    "level_ailet": "Not ready",
-   "days_cuet": 68,
+   "days_cuet": 67,
    "level_cuet": "Not ready",
-   "days_nlsat": 122,
+   "days_nlsat": 121,
    "level_nlsat": "Not ready",
    "clat_indicative": 0.7182
   }
@@ -591,7 +591,7 @@
    "attempts": 3,
    "correct": 3,
    "next_review": "2026-12-25",
-   "due": false
+   "due": true
   },
   {
    "topic": "LR-ANA",
