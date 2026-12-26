@@ -57,3 +57,4 @@
 | 2026-12-22 | 64 | normal | CUET | LR-ANA (number & letter series) | missed | — | No answers received (ninth unanswered set in a row after 14–21 Dec); unit 22 capsule repeated 23 Dec; streak 0 |
 | 2026-12-23 | 65 | normal | CUET | LR-ANA (calendars & clocks) | missed | — | No answers received (tenth unanswered set in a row after 14–22 Dec); unit 22 already repeated → unit 23 next; streak 0 |
 | 2026-12-24 | 66 | normal | NLSAT | LEG-NEW (sterling witness) | missed | — | No answers received (eleventh unanswered set in a row after 14–23 Dec); unit 23 capsule repeated 25 Dec; streak 0 |
+| 2026-12-25 | 67 | normal | NLSAT | LEG-NEW (private defence of property) | missed | — | No answers received (twelfth unanswered set in a row after 14–24 Dec); unit 23 already repeated → unit 24 next; streak 0 |

@@ -1350,6 +1350,11 @@
      "date": "2026-12-16",
      "q": 9,
      "result": "pending"
+    },
+    {
+     "date": "2026-12-26",
+     "q": 9,
+     "result": "pending"
     }
    ]
   },
@@ -4888,7 +4893,13 @@
    ],
    "fact": "23 Nov 2026: RBI draft Digital Payment rules, seven safeguards: emergency stop switch, customer-set transaction/beneficiary/daily limits, channel controls, digital channels off by default for new customers, trusted-person mechanism, wider bank-negligence definition; covers payments banks; negligence provisions from 1 Jan 2027, rest 1 Jul 2027. Follows April 2026 discussion paper (1-hour lag for transfers > ₹10,000, kill switch). RBI regulates payment systems under PSS Act 2007; NPCI (2008) runs UPI.",
    "sources": "Bankersadda 24 Nov 2026; Business Today & News On AIR (Apr 2026 paper)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-26",
+     "q": 6,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-25"
   },
   {
@@ -4907,7 +4918,13 @@
    ],
    "fact": "23 Nov 2026, virtual Extraordinary FIFA Congress: 2031 Women's World Cup to USA, Mexico, Costa Rica, Jamaica (first 48 teams, 104 matches); 2035 to UK (England, Scotland, Wales, Northern Ireland); unanimous. FIFA HQ Zurich, president Infantino; 2027 edition in Brazil.",
    "sources": "Bankersadda 24 Nov 2026; The Star 12 Nov 2026 (FIFA clears joint bids)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-26",
+     "q": 7,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-25"
   },
   {
@@ -9594,6 +9611,200 @@
      "result": "pending"
     }
    ]
+  },
+  {
+   "id": "ca-20261226-1",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Karanartham Viramah Foundation v UoI (Vantara), 2026 INSC 1400 — 9-member Special Commission under Justice J. Chelameswar; NDAs can't penalise good-faith disclosure (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Karanartham Viramah Foundation v UoI (2026)",
+    "Act: Wild Life (Protection) Act 1972",
+    "Person: Jasti Chelameswar",
+    "Art 51A(g)",
+    "Event: Vantara inquiry"
+   ],
+   "fact": "18 Dec 2026, P.K. Mishra, Vijay Bishnoi, Shree Chandrashekhar JJ: nine-member Special Commission headed by Justice Jasti Chelameswar to inquire into events after 15 Sep 2025; no NDA/confidentiality term may penalise truthful good-faith disclosure to it; WLPA s.49-J(2) in issue.",
+   "sources": "https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269 ; https://www.scconline.com/blog/post/2026/12/21/weekly-legal-developments-india-14-20-dec-2026/",
+   "tests": [],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "ca-20261226-2",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Prajwala v UoI, 2026 INSC 1418 — contempt notices to Chief Secretaries not complying with trafficking Victim Protection Plan; NJA to revise threshold-inquiry protocol (SC, reported 24 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Prajwala v UoI",
+    "Act: Immoral Traffic (Prevention) Act 1956",
+    "Art 23",
+    "Art 21",
+    "BNS 143",
+    "IPC 370",
+    "Body: National Judicial Academy"
+   ],
+   "fact": "Pardiwala & Mahadevan JJ: contempt notices to Chief Secretaries of non-compliant States on Victim Protection Plan; NJA to revise draft threshold-inquiry protocol; ITPA ss.13(3)(b), 15(6A), 17, 17A; next hearing 31 Mar 2027.",
+   "sources": "https://www.verdictum.in/supreme-court/2026-insc-1418-prajwala-v-union-of-india-1628387",
+   "tests": [],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "ca-20261226-3",
+   "kind": "brief",
+   "category": "polity",
+   "label": "National PESA Day 24 Dec 2026 — PESA 1996 at 30; Art 243M(4)(b); 10 Fifth Schedule States; Odisha yet to notify final rules",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Act: PESA 1996",
+    "Art 243M",
+    "Art 244",
+    "Fifth Schedule",
+    "Report: Bhuria Committee",
+    "Body: Ministry of Panchayati Raj",
+    "73rd Amendment"
+   ],
+   "fact": "24 Dec 2026, New Delhi: MoPR (Lalan Singh) marks 30 yrs of PESA — stamp, PESA app, compendium; PESA in 10 States (AP, CG, GJ, HP, JH, MP, MH, OD, RJ, TG); Odisha only State without final rules (draft 2023; CM 22 Dec: to Cabinet soon). Extends Part IX via Art 243M(4)(b); Bhuria Committee 1994-95.",
+   "sources": "https://www.cavalier.in/cds-ota-current-affairs/2026-12-23/pesa-30-years-gram-sabha-scheduled-areas-2026",
+   "tests": [],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "ca-20261226-4",
+   "kind": "brief",
+   "category": "national/schemes",
+   "label": "VB-G RAM G — 50 extra days for drought-notified areas of KA, AP, RJ, TG, MH → 175 days in 2026-27 (MoRD, 24 Dec 2026)",
+   "topics": [
+    "GK-CA",
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Act: VB-G RAM G Act 2025",
+    "Act: MGNREGA 2005",
+    "Art 41",
+    "Body: Ministry of Rural Development"
+   ],
+   "fact": "24 Dec 2026: 50 additional days of wage employment for notified drought areas of Karnataka, Andhra Pradesh, Rajasthan, Telangana, Maharashtra; total 175 days in 2026-27 vs 125 normal.",
+   "sources": "https://www.bookofexams.in/current-affairs/today-current-affairs-24-december-2026/ (PIB PRID 2354713)",
+   "tests": [],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "ca-20261226-5",
+   "kind": "brief",
+   "category": "international",
+   "label": "UNGA tribute resolution honours Guterres (14 Dec 2026) — tabled by Türkiye for WEOG; term ends 31 Dec 2026",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: UN General Assembly",
+    "Person: António Guterres",
+    "Treaty: UN Charter Art 97"
+   ],
+   "fact": "14 Dec 2026: GA adopts resolution praising Guterres (Portugal, 9th SG, 2017–2026), introduced by Türkiye on behalf of WEOG; term ends 31 Dec 2026; caretaker Catherine Pollard from 1 Jan 2027 (see 23 Dec brief). SG appointed by GA on UNSC recommendation (Art 97).",
+   "sources": "https://kuwaittimes.com/article/55575/world/un-general-assembly-honors-guterres-as-his-term-nears-end/",
+   "tests": [],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "ca-20261226-6",
+   "kind": "brief",
+   "category": "science",
+   "label": "Gaganyaan uncrewed G1 targeted Q1 2027; G2, G3 then crewed H1 by 2028 (Dept of Space LS reply, 23 Dec 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: Gaganyaan",
+    "Body: ISRO",
+    "Body: HSFC"
+   ],
+   "fact": "23 Dec 2026 Lok Sabha reply: G1 uncrewed targeted Q1 2027; G2, G3 precede crewed H1 due by 2028. HLVM3 launcher; Vyommitra humanoid on uncrewed flights.",
+   "sources": "https://www.bookofexams.in/current-affairs/today-current-affairs-24-december-2026/ (PIB PRID 2353829)",
+   "tests": [],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "ca-20261226-7",
+   "kind": "static",
+   "category": "static/history",
+   "label": "Veer Baal Diwas 26 Dec — Sahibzadas Zorawar Singh & Fateh Singh (Sirhind, 1704/05); announced 9 Jan 2022",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Event: Veer Baal Diwas",
+    "Person: Guru Gobind Singh"
+   ],
+   "fact": "26 Dec: martyrdom of the younger sahibzadas of Guru Gobind Singh (Khalsa 1699) at Sirhind; elder sons Ajit Singh & Jujhar Singh fell at Chamkaur. Day announced by PM 9 Jan 2022.",
+   "sources": "standard reference",
+   "tests": [],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "lesson-20261226-a-v-up",
+   "kind": "lesson",
+   "category": "legal/judgments",
+   "label": "A v State of UP, 2026 INSC 1398 — for 498-A/304-B it is enough that the couple lived together as husband and wife (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CRIM"
+   ],
+   "hooks": [
+    "Case: A v State of UP (2026)",
+    "IPC 304B",
+    "BNS 80",
+    "IPC 498A",
+    "BNS 85",
+    "BNS 86",
+    "IEA 113B",
+    "BSA 118",
+    "Act: Dowry Prohibition Act 1961",
+    "Case: Reema Aggarwal v Anupam (2004)"
+   ],
+   "fact": "18 Dec 2026, Ujjal Bhuyan & Atul S. Chandurkar JJ: for cruelty and dowry death it suffices that the couple lived together as husband and wife; validity of marriage not the test (Reema Aggarwal 2004). BNS 80 ingredients: unnatural death within 7 yrs, cruelty soon before death, dowry link; min 7 yrs to life.",
+   "sources": "https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269",
+   "tests": [
+    {
+     "date": "2026-12-26",
+     "q": 1,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-26"
+  },
+  {
+   "id": "static-art249",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 249 — RS resolution (2/3 present & voting) lets Parliament legislate on State List in national interest; 1 yr, renewable; law lapses 6 months after",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 249",
+    "Art 246",
+    "Art 252",
+    "Seventh Schedule"
+   ],
+   "fact": "Art 249: Rajya Sabha resolution supported by two-thirds of members present and voting; in force up to one year, renewable; law ceases six months after resolution lapses. Contrast 250 (Emergency), 252 (two+ States request), 253 (treaties).",
+   "sources": "Constitution of India, Arts 246–254",
+   "tests": [
+    {
+     "date": "2026-12-26",
+     "q": 8,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-26"
   }
  ]
 }
