@@ -4942,7 +4942,13 @@
    ],
    "fact": "21 Nov 2026: ESA–JAXA BepiColombo entered Mercury orbit (launched Oct 2018, Ariane 5, Kourou; orbiters MPO (ESA) and Mio (JAXA)); 22 Nov ESA reported a software-related thruster glitch that shortened the insertion burn, spacecraft safe. Earlier only NASA MESSENGER (2011–15) orbited Mercury.",
    "sources": "Bankersadda 24 Nov 2026; launch/MESSENGER standard reference",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-27",
+     "q": 1,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-25"
   },
   {
@@ -5035,7 +5041,13 @@
    ],
    "fact": "SC (Ahsanuddin Amanullah, Manmohan JJ), Will dispute from MP HC Gwalior: HC held expert opinion under s. 39 BSA essential — untenable; court must compare signatures itself (s. 72 BSA); expert only where writing smudged/vague/faint; expert opinion not binding; trial court order declining expert restored.",
    "sources": "LiveLaw 6 Oct 2026",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-27",
+     "q": 2,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-26"
   },
   {
@@ -5058,7 +5070,13 @@
    ],
    "fact": "CJI Surya Kant, Joymalya Bagchi, V. Mohana JJ issued notice to Union, ECI, TN CEO on appeals from Madras HC after AIADMK MLAs resigned, joined TVK and re-contested by-polls; plea seeks pre-deposit equal to by-election cost (regulatory like RPA ss. 34/158 deposit, not Art 191 disqualification) and 5-year bar; another plea: resignation evades Tenth Schedule.",
    "sources": "LiveLaw 27 Oct 2026; Siasat 26 Oct 2026",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-27",
+     "q": 3,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-26"
   },
   {
@@ -5075,7 +5093,13 @@
    ],
    "fact": "Constitution adopted 26 Nov 1949, in force 26 Jan 1950; Constitution Day observed since 2015 (Ambedkar 125th birth anniversary; earlier Law Day); Art 394 — citizenship, elections, provisional Parliament etc. in force from 26 Nov 1949; 2025 theme \"Hamara Samvidhan, Hamara Swabhiman\".",
    "sources": "News On AIR (25 Nov 2025); Vision IAS; Constitution of India",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-27",
+     "q": 4,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-26"
   },
   {
@@ -5127,7 +5151,13 @@
    ],
    "fact": "IASST Guwahati (DST autonomous; Prof. Ashis K. Mukherjee) equine F(ab')2 bivalent antivenom against red-tailed bamboo pit viper and Pope's pit viper (Mizoram, Meghalaya); better preclinical protection than Indian polyvalent (Big Four) antivenom.",
    "sources": "Cracktarget 26 Nov 2026 (single source)",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-27",
+     "q": 5,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-11-26"
   },
   {
@@ -7135,6 +7165,11 @@
     {
      "date": "2026-12-18",
      "q": 9,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-27",
+     "q": 7,
      "result": "pending"
     }
    ]
@@ -9805,6 +9840,171 @@
     }
    ],
    "logged": "2026-12-26"
+  },
+  {
+   "id": "ca-20261227-1",
+   "kind": "brief",
+   "category": "legal",
+   "label": "Pramod Yadav v State of UP, 2026 INSC 1356 — related witnesses not \"interested\" if presence natural; doubtful chance witnesses + medical contradiction (11 injuries) → acquittal",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "BNS 103",
+    "IPC 302",
+    "BNS 3(5)",
+    "IPC 34",
+    "BSA 23",
+    "IEA 27",
+    "Case: Pramod Yadav v State of UP (2026)",
+    "Person: J.B. Pardiwala"
+   ],
+   "fact": "SC (J.B. Pardiwala, K. Vinod Chandran JJ), reported 15-16 Dec 2026: related witnesses are not always interested witnesses if presence is natural; PW1 (shop 1.5 km away) and PW2 (arrived after injuries) were chance witnesses whose presence was doubtful; medical evidence of 11 injuries contradicted two-blow version; no independent witness in busy commercial area; disbelieving alibi cannot substitute for prosecution proof; A1, A2 acquitted; appeals against acquittal of A3, A4 dismissed.",
+   "sources": "Verdictum 16 Dec 2026; LawTrend 15 Dec 2026",
+   "logged": "2026-12-27",
+   "tests": []
+  },
+  {
+   "id": "ca-20261227-2",
+   "kind": "brief",
+   "category": "legal",
+   "label": "Hotel Appolo & Tours v IPRS, 2026 INSC 1368 (16 Dec) — interim injunction upheld; cable/broadcaster licence excludes hotel rooms; Copyright Act ss.14, 33, 51",
+   "topics": [
+    "LEG-NEW",
+    "LEG-OTH"
+   ],
+   "hooks": [
+    "Act: Copyright Act 1957",
+    "Copyright Act 14",
+    "Copyright Act 33",
+    "Copyright Act 51",
+    "Body: IPRS",
+    "Case: Hotel Appolo v IPRS (2026)"
+   ],
+   "fact": "SC (K.V. Viswanathan, Arun Palli JJ; Palli J author), 16 Dec 2026: upheld Calcutta HC (4 Aug 2026) interim injunction against a 46-room Siliguri hotel playing IPRS repertoire on in-room cable TVs; cable operator had no licence (conceded); broadcaster licence clause 2.2(b) excludes commercial premises incl. hotel rooms; findings provisional; broadcaster/MSO/LCO proper parties; trial within one year.",
+   "sources": "LawStreet 16 Dec 2026; Medianews4u 17 Dec 2026; A&P commentary",
+   "logged": "2026-12-27",
+   "tests": []
+  },
+  {
+   "id": "ca-20261227-3",
+   "kind": "brief",
+   "category": "polity",
+   "label": "First supplementary demands 2026-27 — gross ~₹1.58 lakh cr, net cash ₹1.10 lakh cr; Appropriation (No. 4) Bill 2026 (LS 22 Dec, RS returned 23 Dec); Art 115",
+   "topics": [
+    "GK-POL",
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Art 115",
+    "Art 114",
+    "Art 116",
+    "Art 109",
+    "Art 110",
+    "Body: Public Accounts Committee",
+    "Event: Winter Session 2026"
+   ],
+   "fact": "Gross additional expenditure ₹1,57,702.19 cr; savings/recoveries ₹47,274.71 cr; net cash outgo ₹1,10,426.60 cr. Major: ~₹30,000 cr MNRE (PM Surya Ghar ₹27,455 cr), fertiliser subsidy ~₹21,800 cr, PMGKAY ~₹12,600 cr, defence ~₹13,600 cr. Appropriation (No. 4) Bill passed LS 22 Dec 2026, returned by RS 23 Dec (Money Bill). Art 115 supplementary/additional/excess grants; excess grants via PAC.",
+   "sources": "News On AIR 23 Dec 2026; Deccan Herald; Republic World 23 Dec 2026",
+   "logged": "2026-12-27",
+   "tests": []
+  },
+  {
+   "id": "ca-20261227-4",
+   "kind": "brief",
+   "category": "economy",
+   "label": "SEBI board (22 Dec 2026) — SME IPO overhaul (₹1 lakh min application, 500 allottees, market-cap bands ₹1,000/4,000 cr, ₹3 cr avg profit); FPI additional disclosure framework scrapped",
+   "topics": [
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Body: SEBI",
+    "Act: SEBI Act 1992",
+    "Person: Tuhin Kanta Pandey"
+   ],
+   "fact": "SEBI board 22 Dec 2026: SME IPO minimum application ₹2 lakh → ₹1 lakh (4 lots of ₹25,000); minimum allottees 200 → 500; eligibility by market cap: < ₹1,000 cr SME, ₹1,000-4,000 cr either, > ₹4,000 cr main board; operating profit avg ₹3 cr over 3 yrs (was ₹1 cr in 2 of 3); 100% underwriting removed, min subscription 90%; FPI ADF removed; tighter MD tenure at MIIs; AIF consent 75%. SEBI 1988, statutory 1992, HQ Mumbai.",
+   "sources": "Deccan Herald/PTI 22 Dec 2026; Vinod Kothari 24 Dec 2026",
+   "logged": "2026-12-27",
+   "tests": []
+  },
+  {
+   "id": "ca-20261227-5",
+   "kind": "brief",
+   "category": "international",
+   "label": "India set to become 25th non-EU associated country of Horizon Europe (€93.5 bn, 2021-27) — Pillar II, from 1 Jan 2027",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Treaty: Horizon Europe association",
+    "Body: European Union",
+    "Event: India-EU FTA"
+   ],
+   "fact": "EEAS (11 Dec 2026): India to be 25th non-EU associated country to Horizon Europe Pillar II (Global Challenges and Industrial Competitiveness) of €93.5 bn programme; signing due 16 Dec 2026; effective expected 1 Jan 2027; Indian entities apply on same terms, can lead consortia; India pays contribution. Other associates: UK, Switzerland, Norway, Japan, Canada, Republic of Korea, Ukraine. Signing not independently confirmed.",
+   "sources": "Lovguiden/EEAS 11 Dec 2026; Innovation News Network 18 Dec 2026",
+   "logged": "2026-12-27",
+   "tests": []
+  },
+  {
+   "id": "ca-20261227-6",
+   "kind": "brief",
+   "category": "awards",
+   "label": "Azim Premji selected for Indira Gandhi Prize for Peace, Disarmament and Development 2026 (22 Dec; jury chair Shivshankar Menon)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Azim Premji",
+    "Person: Shivshankar Menon",
+    "Body: Indira Gandhi Memorial Trust",
+    "Event: Indira Gandhi Peace Prize"
+   ],
+   "fact": "22 Dec 2026: international jury chaired by former NSA Shivshankar Menon selected Azim Premji for the 2026 Indira Gandhi Prize for Peace, Disarmament and Development (Indira Gandhi Memorial Trust; instituted 1986) for ethical enterprise, philanthropy and nation-building (Wipro; Azim Premji Foundation 2001). Not the Gandhi Peace Prize (Government of India).",
+   "sources": "GKToday 23 Dec 2026; Business Today 23 Dec 2026; UNI",
+   "logged": "2026-12-27",
+   "tests": []
+  },
+  {
+   "id": "ca-20261227-7",
+   "kind": "static",
+   "category": "static/history",
+   "label": "27 Dec 1911 — Jana Gana Mana first sung at the Calcutta INC session; adopted as National Anthem 24 Jan 1950; ~52 s",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Person: Rabindranath Tagore",
+    "Event: INC Calcutta session 1911",
+    "Art 51A"
+   ],
+   "fact": "Jana Gana Mana (first stanza of Tagore's Bengali Bharoto Bhagyo Bidhata) first sung 27 Dec 1911 at the Calcutta session of the INC; adopted by the Constituent Assembly as National Anthem on 24 Jan 1950 (same day as Vande Mataram as National Song); playing time ~52 s; respect for anthem is Fundamental Duty Art 51A(a).",
+   "sources": "Standard reference",
+   "logged": "2026-12-27",
+   "tests": []
+  },
+  {
+   "id": "static-art254-2",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 254(2) — reserved State law with Presidential assent prevails in that State on a Concurrent subject; Parliament may later override (proviso)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 254",
+    "Art 246",
+    "Seventh Schedule"
+   ],
+   "fact": "Art 254(1): on Concurrent List, repugnant State law yields to Union law. Art 254(2): State law reserved for the President and assented to prevails in that State; proviso: Parliament may later add to, amend, vary or repeal it. Contrast Art 249 (RS resolution), 252 (two+ States).",
+   "sources": "Constitution of India, Arts 245-254",
+   "tests": [
+    {
+     "date": "2026-12-27",
+     "q": 6,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-27"
   }
  ]
 }

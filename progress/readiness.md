@@ -1,5 +1,22 @@
 # Readiness report
 
+## Sunday refresh — 2026-12-27 (no new graded data since 13 Dec)
+
+**NLSAT readiness: Not ready** (Part B untested; Part A CA/GK Red 43.9%). **CUET readiness: Not ready** (GK Red 41.0%; Reasoning Amber 48.9%; coverage thin).
+Thirteen sets in a row (14–26 Dec) are unanswered, so every figure below is still the 13 Dec one. It is now two weeks stale and says less each day about where you actually are.
+
+| Exam | Date | Days left | Level |
+|---|---|---|---|
+| CUET PG LLB | from 2 Mar 2027 (registration open, closes 11 Jan) | 65 | Not ready (GK Red; Reasoning Amber; Aptitude/Reasoning coverage 1/2) |
+| NLSAT-LLB | 25 Apr 2027 | 119 | Not ready (Part B untested; CA/GK Red) |
+
+Reading (weekly check): no drill since 11 Dec (225 wpm on 368 words, target 180). Level 1 held.
+
+**What would change the verdict fastest**
+1. **Part B data.** Today's essay, or the 20 Dec legal problem answered late, moves Part B from "Untested" to a real band.
+2. **CA/GK retention.** Red in both remaining exams; about 60 recall items now sit pending across the unanswered sets, and any of them can still be graded.
+3. **CUET registration.** Closes 11 Jan; without it the CUET row is moot.
+
 ## Sunday refresh — 2026-12-20 (no new graded data since 13 Dec)
 
 **NLSAT readiness: Not ready** (Part B untested; Part A CA/GK Red 43.9%). **CUET readiness: Not ready** (GK Red 41.0%; Reasoning Amber 48.9%; coverage thin).
