@@ -59,3 +59,4 @@
 | 2026-12-24 | 66 | normal | NLSAT | LEG-NEW (sterling witness) | missed | — | No answers received (eleventh unanswered set in a row after 14–23 Dec); unit 23 capsule repeated 25 Dec; streak 0 |
 | 2026-12-25 | 67 | normal | NLSAT | LEG-NEW (private defence of property) | missed | — | No answers received (twelfth unanswered set in a row after 14–24 Dec); unit 23 already repeated → unit 24 next; streak 0 |
 | 2026-12-26 | 68 | normal | NLSAT | LEG-NEW (dowry death) | missed | — | No answers received (thirteenth unanswered set in a row after 14–25 Dec); unit 24 repeated 27 Dec; streak 0 |
+| 2026-12-27 | 69 | writing | NLSAT | WRIT-ESSAY (first essay) | missed | — | No answers received (fourteenth unanswered set in a row after 14–26 Dec); unit 24 already repeated → unit 25 next; streak 0 |

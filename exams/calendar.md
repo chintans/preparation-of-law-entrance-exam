@@ -1,6 +1,6 @@
 # Exam calendar
 
-Last verified: **2026-12-22** (web search; official sites to be re-checked each Monday)
+Last verified: **2026-12-28** (web search; official sites to be re-checked each Monday)
 
 Status key: **Confirmed** = stated in official notice or consistently reported from it · **Announced** =
 exam date published, other dates pending · **Tentative** = expected from past cycles.
@@ -20,7 +20,7 @@ exam date published, other dates pending · **Tentative** = expected from past c
 | CLAT 2027 | **Result + final answer key** | **Declared Fri 2026-12-18 (afternoon)** at consortiumofnlus.ac.in/clat-2027; UG key: 4 answers changed, none dropped; grievance portal to 5 PM 24 Dec (login only) | Reported | Careers360 live (upd. 19 Dec 01:05), findmycollege, CareerIndia (18 Dec) |
 | AILET 2027 | Counselling registration | **6 PM 18 Dec → 11 AM Mon 28 Dec 2026**; ₹30,000 Gen / ₹20,000 reserved; first merit list 6 PM 8 Jan 2027, fee deposit to 11 AM 15 Jan; 2nd list 22 Jan, 3rd 5 Feb, 4th 5 May (BA LLB) | Reported | Shiksha (18 & 21 Dec 2026) |
 | CLAT 2027 | Counselling registration | **6 PM 18 Dec → 10 PM Mon 28 Dec 2026**; ₹30,000 Gen / ₹20,000 SC/ST/OBC/BC/EWS/PwD; ≥15 NLU prefs (UG); **first allotment 10 AM 7 Jan 2027**; round-1 freeze/float fee to 1 PM 15 Jan; five rounds, final list 29 Mar 2027 | Reported | Careers360 news (upd. 18 Dec 6:25 PM, citing CLAT 2027 instructions); AglaSem (18 Dec) |
-| CUET PG 2027 | **Registration** | **OPENED Mon 2026-12-21; last date Mon 2027-01-11, 11:50 PM**; late fee ₹500 window 12–15 Jan (ICBSE) vs Shiksha reading 12–15 Jan as the fee-payment window — conflict, pay by 11 Jan; correction 16–18 Jan; city slip 10 Feb; admit card 23 Feb; fee ₹1,400 Gen for two papers, ₹700 each extra; apply exams.nta.gov.in | Reported | Shiksha live (mod. 22 Dec 09:02 IST), ICBSE (21 Dec 22:53 IST); NTA notice not fetched |
+| CUET PG 2027 | **Registration** | **OPENED Mon 2026-12-21; last date Mon 2027-01-11, 11:50 PM (fee also by 11 Jan)**; **12–15 Jan = late-fee window (₹500 extra)** — confirmed by Deccan Herald (22 Dec) and Careers360 news (24 Dec), resolving the earlier ICBSE/Shiksha conflict; correction 16–18 Jan; city slip 10 Feb; admit card 23 Feb; fee ₹1,400 Gen for two papers, ₹700 each extra; NTA discontinued 43 low-registration non-language papers; DH reports new paper code **COQP23** for 3-year LLB (confirm in NTA bulletin); apply exams.nta.gov.in | Reported | Deccan Herald (22 Dec 2026), Careers360 news (24 Dec), Business Standard (22 Dec), Shiksha, ICBSE; NTA notice not fetched |
 | CUET PG 2027 | **Exam window** | **2–31 Mar 2027 on 17 days: 2–5, 8–9, 12, 15–19, 24–25, 29–31 (revised 26 Oct, buffer dates removed)** | Tentative | Careers360, PW, findmycollege (26–27 Oct 2026; NTA notice not seen; LLB paper day not announced) |
 | NLSAT-LLB 2027 | Application opens | **Open (seen 6 Nov 2026)** | Confirmed | nlsatadmissions.nls.ac.in ("NLSAT Admissions 2027 Now Open!"); nls.ac.in notice (mod. 29 Oct) |
 | NLSAT-LLB 2027 | Application closes | 2027-03-23 | Reported | Careers360 |
@@ -28,8 +28,8 @@ exam date published, other dates pending · **Tentative** = expected from past c
 | NLSAT-LLB 2027 | Offers | end May 2027 | Reported | Careers360 |
 | LSAT India | — | Discontinued after May 2024 | Confirmed | LSAC notice (via AglaSem) |
 
-## Days to exam (as of 2026-12-22)
-CLAT done (counselling registration to 10 PM 28 Dec, first list 7 Jan) · AILET done (counselling registration to 11 AM 28 Dec, first list 8 Jan) · CUET PG 70 (to 2 Mar; **registration open, closes 11 Jan**) · NLSAT 124
+## Days to exam (as of 2026-12-28)
+CLAT done (counselling registration closes **10 PM today 28 Dec**, first list 7 Jan) · AILET done (counselling registration closes **11 AM today 28 Dec**, first list 8 Jan) · CUET PG 64 (to 2 Mar; **registration closes 11 Jan**, late fee 12–15 Jan) · NLSAT 118
 
 ## Change log
 
@@ -94,3 +94,4 @@ CLAT done (counselling registration to 10 PM 28 Dec, first list 7 Jan) · AILET 
 - 2026-12-20 (Day 62 run, Sunday) — CUET PG registration due within 30 days. Shiksha CUET PG 2027 live (mod. 20 Dec 08:34 IST): registration 'expected to commence … anytime soon' — not open; Careers360 live (upd. 15 Dec): 'anytime soon', last date expected 2nd week Jan 2027 (estimate). Exam window 2–31 Mar unchanged (Shiksha omits 15–19 Mar); LLB day not announced. CLAT counselling (to 28 Dec) and grievance (to 24 Dec) as logged 19 Dec. No changes.
 - 2026-12-21 (Day 63 run, Monday) — Careers360 CUET PG 2027 live (upd. 15 Dec) and explainer (upd. 18 Dec 3:55 PM): registration still not open, last date expected January 2027; window 2–31 Mar unchanged. Careers360 news (upd. 18 Dec 6:25 PM): CLAT 2027 counselling schedule confirmed — registration to 10 PM 28 Dec, first allotment 10 AM 7 Jan 2027, five rounds to 29 Mar (resolves the 18 Dec conflict). Careers360 AILET counselling (upd. 17 Dec): dates not published. NLSAT not re-searched. Alert: CLAT counselling registration closes in 7 days.
 - 2026-12-22 (Day 64 run) — CUET PG registration was Tentative and due within 30 days. Shiksha CUET PG live (mod. 22 Dec 09:02 IST), ICBSE (21 Dec 22:53 IST), Careers360 application page: **CUET PG 2027 registration opened 21 Dec 2026, last date 11 Jan 2027 (11:50 PM)**; correction 16–18 Jan; city slip 10 Feb; admit card 23 Feb; exam from 2 Mar (phase dates differ by source); fee ₹1,400/₹700. Shiksha (18 & 21 Dec): **AILET counselling registration 6 PM 18 Dec – 11 AM 28 Dec**, first list 8 Jan 2027. CLAT/NLSAT unchanged. Changes: CUET PG registration open; AILET counselling dated. Alert.
+- 2026-12-28 (Day 70 run, Monday) — Careers360 news, SelfStudys (CLAT counselling to 10 PM 28 Dec), Studycaller and Lexibal (AILET counselling to 11 AM 28 Dec): no extension found. Deccan Herald (22 Dec), Careers360 news (24 Dec), Business Standard: CUET PG last date 11 Jan 11:50 PM; 12–15 Jan is a late-fee window (₹500) — conflict resolved; 43 low-registration papers discontinued; DH: new code COQP23 for 3-year LLB. NLSAT not re-searched. Change: CUET late-fee window clarified, paper code. Alert: AILET/CLAT counselling close today.

@@ -5253,7 +5253,13 @@
    "fact": "28 Oct 2026, M. M. Sundresh & Prasanna B. Varale JJ (2026 INSC 1169): espionage case; procedural defect in how grounds of arrest were served is not by itself a ground for bail absent demonstrable prejudice or denial of opportunity to defend; bail cancelled.",
    "sources": "Verdictum weekly overview 26–30 Oct 2026 https://www.verdictum.in/app-lite/weekly-summary/weekly-overview-supreme-court-judgments-october-26-october-30-2026-1625041",
    "logged": "2026-11-27",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-28",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261127-3",
@@ -5310,7 +5316,13 @@
    "fact": "27 countries; US 78.9, China 73.6 (gap 5.3, lowest since 2018); India 3rd at 40.5 (+0.5); major power since 2025 edition.",
    "sources": "NextIAS News in Brief 26-11-2026 (single 2026 source); Lowy India profile https://power.lowyinstitute.org/countries/india",
    "logged": "2026-11-27",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-28",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261127-6",
@@ -7349,6 +7361,11 @@
      "date": "2026-12-11",
      "q": 19,
      "result": "right"
+    },
+    {
+     "date": "2026-12-28",
+     "q": 9,
+     "result": "pending"
     }
    ]
   },
@@ -9276,7 +9293,7 @@
     "Person: K. M. Nataraj",
     "Body: Supreme Court Collegium"
    ],
-   "fact": "Law Minister Arjun Ram Meghwal announced 21 Dec 2026. Collegium (CJI Surya Kant) recommended Mishra 16 Dec, Nataraj 18 Dec. Mishra: Allahabad HC 2014, P&H HC July 2025, then CJ. Nataraj: ASG since Jan 2019 (third term), direct from the Bar. Art 124(2) appointment; 124(3) 10 yrs HC advocate; sanctioned strength 34 (2019 Act).",
+   "fact": "Law Minister Arjun Ram Meghwal announced 21 Dec 2026. Collegium (CJI Surya Kant) recommended Mishra 16 Dec, Nataraj 18 Dec. Mishra: Allahabad HC 2014, P&H HC July 2025, then CJ. Nataraj: ASG since Jan 2019 (third term), direct from the Bar. Art 124(2) appointment; 124(3) 10 yrs HC advocate; sanctioned strength 38 incl. CJI (2026 amendment; see ca-20261228-3 — earlier \"34 (2019 Act)\" was out of date).",
    "sources": "https://www.newkerala.com/news/a/centre-clears-appointment-justice-ashwani-kumar-mishra-asg-505.htm",
    "tests": []
   },
@@ -10005,6 +10022,213 @@
     }
    ],
    "logged": "2026-12-27"
+  },
+  {
+   "id": "ca-20261228-1",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Rajneesh Kumar Pandey v UoI, 2026 INSC 1369 — general TET cannot be mandatory for Special Educators holding the RCI qualification; uniform all-India (SC, 16 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: Rehabilitation Council of India Act 1992",
+    "Act: NCTE Act 1993",
+    "Act: RTE Act 2009",
+    "Body: Rehabilitation Council of India",
+    "Body: NCTE",
+    "Art 21A",
+    "Case: Rajneesh Kumar Pandey v Union of India (2026)",
+    "Case: State of Tripura v Sajal Deb (2026)"
+   ],
+   "fact": "16 Dec 2026, Dipankar Datta & Sheel Nagu JJ, WP(C) 132/2016: general TET cannot be made a mandatory extra qualification for Special Educators over the RCI-prescribed qualification; declaration applies uniformly throughout India; arose from MP recruitment; States with distinct frameworks may seek clarification; pending recruitment no ground for exemption. NCTE–RCI MoU 8 Apr 2015; RCI Model Recruitment Rules 2021.",
+   "sources": "https://www.verdictum.in/supreme-court/rajneesh-kumar-pandey-v-union-of-india-2026-insc-1369-general-tet-special-educators-1627925 ; https://organiser.org/2026/12/18/433331/bharat/special-educator-recruitment-2026-supreme-court-says-general-tet-not-mandatory-for-rci-qualified-candidates/",
+   "tests": [],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "ca-20261228-2",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Gitesh Bhaskar v State of Chhattisgarh, 2026 INSC 1379 — confessional disclosure memo to police \"ought to have been eschewed completely\"; forensic mismatch; acquitted (SC, Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CRIM"
+   ],
+   "hooks": [
+    "BSA 23",
+    "IEA 25",
+    "IEA 26",
+    "IEA 27",
+    "Case: Gitesh Bhaskar v State of Chhattisgarh (2026)"
+   ],
+   "fact": "Pardiwala & K. Vinod Chandran JJ (reported 17–18 Dec 2026): circumstantial murder (decomposed body in newly built room); memorandum of confession before police to be eschewed; blood on accused's clothes did not match deceased, semen on deceased's clothes did not match accused; child witness's examination recorded as cross-examination impermissible; trial court and HC set aside, acquitted. Hooks: BSA 23(1) = IEA 25; 23(2) = 26; 23(2) proviso = 27 (discovery).",
+   "sources": "https://www.verdictum.in/supreme-court/gitesh-bhaskar-v-state-of-chhattisgarh-blood-semen-samples-match-accused-1628021 ; https://lawtrend.in/supreme-court-disclosure-statement-confession-police-acquits-murder-accused/",
+   "tests": [],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "ca-20261228-3",
+   "kind": "brief",
+   "category": "polity/judiciary",
+   "label": "Supreme Court at full sanctioned strength of 38 (incl. CJI) — Justices Ashwani Kumar Mishra & K. M. Nataraj sworn in by CJI Surya Kant (22 Dec 2026)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 124",
+    "Act: Supreme Court (Number of Judges) Act 1956",
+    "Person: Ashwani Kumar Mishra",
+    "Person: K. M. Nataraj",
+    "Person: Surya Kant"
+   ],
+   "fact": "22 Dec 2026 oath by CJI Surya Kant; Court reaches full sanctioned strength 38 incl. CJI. Supreme Court (Number of Judges) Amendment Ordinance 2026 (May 2026) raised 33+CJI to 37+CJI; Bill passed by Parliament Aug 2026. Art 124(1): Parliament fixes number by law; 1950 strength 8. New development of ca-20261224-3 (whose \"34 (2019 Act)\" is superseded).",
+   "sources": "https://www.deccanherald.com/india/supreme-court-reaches-full-strength-of-38-judges-after-swearing-in-of-justice-ashwani-mishra-k-m-nataraj-4263310 ; https://www.scconline.com/blog/post/2026/12/22/ash-wani-kumar-mishra-km-nataraj-sworn-in-supreme-court-judges-december-2026/ ; https://www.barandbench.com/news/lok-sabha-passes-bill-to-increase-supreme-court-judge-strength-to-38",
+   "tests": [],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "ca-20261228-4",
+   "kind": "brief",
+   "category": "national/culture",
+   "label": "Barabar & Nagarjuni Hills rock-cut caves (Jehanabad, Bihar) added to India's UNESCO Tentative List — total 82 (announced 21 Dec 2026)",
+   "topics": [
+    "GK-CA",
+    "GK-STA"
+   ],
+   "hooks": [
+    "Body: UNESCO",
+    "Event: World Heritage Tentative List",
+    "Person: Ashoka",
+    "Person: Dasharatha Maurya"
+   ],
+   "fact": "Ministry of Culture announced 21 Dec 2026 (UNESCO recorded submission 8 Dec): seven granite caves, 4 on Barabar, 3 on Nagarjuni; Mauryan, 3rd c. BCE; Barabar under Ashoka (dedicated to Ajivikas, Sudama cave inscription), Nagarjuni under Dasharatha; Lomas Rishi cave timber-style horseshoe-arch entrance with elephant frieze; India's Tentative List now 82.",
+   "sources": "https://www.deccanherald.com/india/barabar-nagarjuni-hills-rock-cut-caves-added-to-indias-tentative-unesco-heritage-list-4262967 ; https://www.gktoday.in/barabar-and-nagarjuni-caves-added-to-indias-world-heritage-tentative-list/",
+   "tests": [],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "ca-20261228-5",
+   "kind": "brief",
+   "category": "international/defence",
+   "label": "India–US navies sign MoA on Mutual Submarine Rescue Support and Cooperation (announced 18 Dec 2026) — under 2025 Major Defense Partnership framework",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Treaty: India–US MoA on Mutual Submarine Rescue Support (2026)",
+    "Treaty: Framework for the US–India Major Defense Partnership (2025)",
+    "Body: Indian Navy"
+   ],
+   "fact": "Announced 18 Dec 2026 (MoD/PIB): Indian Navy and US Navy MoA — each may use the other's submarine rescue assets for distressed submarines; under Framework for US–India Major Defense Partnership signed 31 Oct 2025. One digest says signed 22 Dec at Pentagon for 10 years (unconfirmed). Foundational pacts LEMOA 2016, COMCASA 2018, BECA 2020.",
+   "sources": "https://newsonair.gov.in/indian-navy-us-navy-sign-moa-on-mutual-submarine-rescue-support-cooperation/ ; https://thedefensepost.com/2026/12/19/india-us-sign-pact-to-aid-each-others-stricken-submarines/",
+   "tests": [],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "ca-20261228-6",
+   "kind": "brief",
+   "category": "sports",
+   "label": "8th Khelo India Youth Games, Hyderabad (11–22 Dec 2026) — Maharashtra 4th straight title (58G 35S 50B = 143); Haryana 2nd, Rajasthan 3rd; host Telangana 10th",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: Khelo India Youth Games 2026",
+    "Body: Ministry of Youth Affairs & Sports"
+   ],
+   "fact": "8th KIYG, Hyderabad (Gachibowli), 11–22 Dec 2026; Maharashtra 4th consecutive (6th of 8) title, 58-35-50 = 143; Haryana 49 gold; Rajasthan 3rd; Telangana 10th (12-13-27); President Murmu at closing 22 Dec; softball debut; >5,000 athletes, 27 disciplines.",
+   "sources": "https://www.deccanchronicle.com/sports/maharashtra-clinches-fourth-straight-khelo-india-youth-games-title-2016464 ; https://www.siasat.com/kiyg-2026-president-at-closing-ceremony-maharashtra-tops-tally-3606304/",
+   "tests": [],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "ca-20261228-7",
+   "kind": "static",
+   "category": "static/history",
+   "label": "28 Dec 1885 — INC founded at Gokuldas Tejpal Sanskrit College, Bombay; 72 delegates; W. C. Bonnerjee president; A. O. Hume; moved from Poona (cholera)",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Event: INC founding 1885",
+    "Person: W. C. Bonnerjee",
+    "Person: A. O. Hume"
+   ],
+   "fact": "First INC session 28–31 Dec 1885, Bombay, 72 delegates, president W. C. Bonnerjee, organiser A. O. Hume, Viceroy Dufferin; venue shifted from Poona due to cholera; 2nd session Calcutta 1886 (Dadabhai Naoroji); first woman president Annie Besant 1917, first Indian woman Sarojini Naidu 1925.",
+   "sources": "Standard reference",
+   "tests": [],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "lesson-20261228-raj-singh",
+   "kind": "lesson",
+   "category": "legal/judgments",
+   "label": "Raj Singh v State of Haryana, 2026 INSC 1409 — circumstances (eyewitnesses, post-mortem, motive) not put to accused under s.313 CrPC (BNSS 351): prejudicial; life convictions set aside (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-PRIN",
+    "LEG-CRIM"
+   ],
+   "hooks": [
+    "CrPC 313",
+    "BNSS 351",
+    "Case: Raj Singh v State of Haryana (2026)",
+    "Case: Shivaji Sahabrao Bobade (1973)",
+    "Case: Raj Kumar v State (NCT of Delhi) (2023)",
+    "Art 136"
+   ],
+   "fact": "18 Dec 2026, Dipankar Datta & Sheel Nagu JJ: 2000 knife attack (two deaths); accused confronted only with FIR and recoveries; eyewitness evidence, post-mortem and motive never put; omission not automatically fatal (Bobade) but prejudicial here as it was the foundation of conviction; point allowed first time under Art 136 as pure question of law; recoveries unreliable; acquitted. Trial courts advised to use s.313(5)/BNSS 351(5) help of counsel (Raj Kumar 2023). s.351(2) no oath, (3) no punishment, (4) answers may be considered.",
+   "sources": "https://www.verdictum.in/supreme-court/raj-singh-anr-v-state-of-haryana-2026-insc-1409-trial-court-section-313-crpc-1628094 ; https://lexibal.com/raj-singh-section-313-questioning/",
+   "tests": [
+    {
+     "date": "2026-12-28",
+     "q": 1,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-28",
+     "q": 2,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-28",
+     "q": 3,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-28",
+     "q": 4,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-28"
+  },
+  {
+   "id": "static-art279a",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 279A GST Council — chaired by Union FM; Centre 1/3 vote weight, States 2/3; decisions need 3/4 weighted votes; recommendations persuasive (Mohit Minerals 2022)",
+   "topics": [
+    "GK-ECO",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 279A",
+    "Art 246A",
+    "Body: GST Council",
+    "Case: Union of India v Mohit Minerals (2022)"
+   ],
+   "fact": "101st Am. 2016: Art 279A GST Council — Union FM chair, Union MoS Revenue/Finance, State FMs; decisions by 3/4 of weighted votes (Centre 1/3, States 2/3); Mohit Minerals (2022, 3 judges) — recommendations persuasive, not binding; Art 246A simultaneous power. Contrast Art 280 Finance Commission.",
+   "sources": "Constitution of India; Union of India v Mohit Minerals (2022) 10 SCC 700",
+   "tests": [
+    {
+     "date": "2026-12-28",
+     "q": 8,
+     "result": "pending"
+    }
+   ],
+   "logged": "2026-12-28"
   }
  ]
 }
