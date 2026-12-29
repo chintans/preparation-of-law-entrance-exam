@@ -1355,6 +1355,11 @@
      "date": "2026-12-26",
      "q": 9,
      "result": "pending"
+    },
+    {
+     "date": "2026-12-29",
+     "q": 20,
+     "result": "pending"
     }
    ]
   },
@@ -7420,6 +7425,11 @@
      "date": "2026-12-17",
      "q": 19,
      "result": "pending"
+    },
+    {
+     "date": "2026-12-29",
+     "q": 19,
+     "result": "pending"
     }
    ]
   },
@@ -7523,7 +7533,13 @@
    ],
    "fact": "Indian Railway Finance Corporation granted Maharatna status (reported 11–12 Dec 2026): 15th Maharatna, first under Ministry of Railways; PAT ₹7,009 cr FY26. Maharatna scheme 2010 (DPE, MoF): Navratna + listed + 3-yr avg turnover > ₹25,000 cr, net worth > ₹15,000 cr, net profit > ₹5,000 cr; board may invest up to ₹5,000 cr.",
    "sources": "BankersAdda 12 Dec 2026; InsightsonIndia 12 Dec 2026",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-29",
+     "q": 6,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-12-14"
   },
   {
@@ -7788,7 +7804,13 @@
    "fact": "Raniganj (WB, oldest, from 1774), Jharia (JH, coking coal, fires), Bokaro/Karanpura (JH), Talcher (OD), Korba (CG), Singrauli (MP/UP), Singareni (TG, SCCL), Neyveli (TN, lignite, NLC India). Coal India HQ Kolkata; ECL Sanctoria, BCCL Dhanbad, CCL Ranchi. Peg: Chinakuri No. 3 colliery blast near Asansol, 13 Dec 2026.",
    "sources": "static; peg https://cracktarget.com/current-affairs-14-december-2026/",
    "logged": "2026-12-15",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-29",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "static-art100-quorum",
@@ -8237,7 +8259,13 @@
    ],
    "fact": "15 Dec 2026, Narasimha & Aradhe JJ: Arvind Sawant's plea vs Speaker Om Birla's recognition (LS Secretariat circular 18 July) of 6 Shiv Sena (UBT) MPs merging with Shinde-led Shiv Sena (Shinde 7->13; UBT 9->3 per SCO); bench: 'Then it's not a Tenth Schedule issue' as no disqualification complaint filed. Petition relies on para 4 (merger of original party) and para 6. SG Mehta: 'internal arrangement'. Para 4: two-thirds of legislature party.",
    "sources": "LiveLaw, Deccan Herald, SC Observer 15 Dec 2026",
-   "tests": [],
+   "tests": [
+    {
+     "date": "2026-12-29",
+     "q": 5,
+     "result": "pending"
+    }
+   ],
    "logged": "2026-12-18"
   },
   {
@@ -8997,7 +9025,13 @@
    ],
    "fact": "Jaipur 18-19 Dec 2026, chaired by Secretary (East) Rudrendra Tandon (India's Sherpa): culmination of India's 2026 chairship and formal handover to China (2027 chair, 19th summit). India's theme 'Building for Resilience, Innovation, Cooperation and Sustainability'; 18th summit New Delhi, Bharat Mandapam, Sept 2026. First BRIC summit 2009 Yekaterinburg; South Africa 2010; NDB HQ Shanghai.",
    "sources": "News on AIR 19 Dec 2026; UNI 19 Dec; Tribune/ANI 13 Sep 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-29",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261222-6",
@@ -10229,6 +10263,141 @@
     }
    ],
    "logged": "2026-12-28"
+  },
+  {
+   "id": "ca-20261229-1",
+   "logged": "2026-12-29",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Committee of Management, Jami Masjid, Sambhal v Hari Shankar Jain, 2026 INSC 1406 — O.XXVI r.9 CPC commission may issue without prior notice; report 'not, as yet, evidence' (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Jami Masjid Sambhal v Hari Shankar Jain",
+    "CPC O.XXVI r.9",
+    "CPC O.XXVI r.10",
+    "Act: Places of Worship (Special Provisions) Act 1991",
+    "Act: Ancient Monuments and Archaeological Sites and Remains Act 1958",
+    "Person: P. S. Narasimha"
+   ],
+   "fact": "18 Dec 2026, Narasimha & Aradhe JJ: upheld Advocate Commissioner appointed on day of suit (19 Nov 2024); prior notice not a condition precedent under O.XXVI r.9 where subject matter may be altered / state must be recorded; inspection itself with notice (r.18); report 'not, as yet, evidence' — objections under r.10, examine Commissioner, rebuttal evidence; PoW Act ss.3-4 validity pending in separate batch; O.VII r.11 maintainability for trial court; suit relies on AMASR Act 1958 s.18. Appeals failed.",
+   "sources": "https://www.verdictum.in/supreme-court/2026-insc-1406-committee-of-management-jami-masjid-sambhal-v-hari-shankar-jain-1628036 ; https://lawbeat.in/supreme-court-judgments/shahi-jama-masjid-sambhal-supreme-court-upholds-ex-parte-survey-says-prior-notice-not-mandatory-1662176",
+   "tests": []
+  },
+  {
+   "id": "ca-20261229-2",
+   "logged": "2026-12-29",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Nem Chand Ghiya v DCIT, 2026 INSC 1359 — written request for VC hearing in faceless assessment can't be refused for not clicking 'Seek Video Conferencing' (SC, 15 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Nem Chand Ghiya v DCIT",
+    "Act: Income-tax Act 1961",
+    "ITA 144B",
+    "Act: Income-tax Act 2025",
+    "Person: Manmohan"
+   ],
+   "fact": "15 Dec 2026, Manoj Misra & Manmohan JJ: once a request for personal hearing is received where variation in income is proposed, s.144B(6)(viii) leaves no discretion; SOP cannot waive statutory right; assessment set aside. Faceless assessment s.144B from 1 Apr 2021; 1961 Act replaced by Income-tax Act 2025 from 1 Apr 2026.",
+   "sources": "https://www.verdictum.in/supreme-court/weekly-overview-supreme-court-judgments-december-14-december-18-2026-1628269 ; https://www.taxscan.in/income-tax/personal-hearing-cannot-be-denied-merely-because-income-taxpayer-failed-to-click-seek-video-conferencing-button-supreme-court",
+   "tests": []
+  },
+  {
+   "id": "ca-20261229-3",
+   "logged": "2026-12-29",
+   "kind": "brief",
+   "category": "polity/legislation",
+   "label": "Rajya Sabha passes National Anti-Doping (Amendment) Bill 2026 by voice vote (23 Dec 2026) — up to 5 yrs/₹2 lakh; minors up to 10 yrs/₹5 lakh; no criminal action against athletes",
+   "topics": [
+    "GK-POL",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Act: National Anti-Doping Act 2022",
+    "Body: NADA",
+    "Body: WADA",
+    "Art 107",
+    "Person: Mansukh Mandaviya"
+   ],
+   "fact": "23 Dec 2026 RS voice vote; select-committee amendments rejected. Trafficking/selling/prescribing for doping: up to 5 yrs and/or ₹2 lakh; athlete under 18: up to 10 yrs and/or ₹5 lakh; cognisable, non-bailable, Sessions Court. Mandaviya: no criminal action against athletes (sporting bans only). Aligns with revised WADA Code 2027. LS passage not reported in sources read. New development of ca-20261225-6.",
+   "sources": "https://newsonair.gov.in/rs-passes-bill-to-align-penal-provisions-for-doping-with-revised-world-anti-doping-code/ ; https://deccanherald.com/india/anti-doping-bill-passed-in-rajya-sabha-mandaviya-says-no-criminal-action-against-athletes-4265603",
+   "tests": []
+  },
+  {
+   "id": "ca-20261229-4",
+   "logged": "2026-12-29",
+   "kind": "brief",
+   "category": "national/governance",
+   "label": "6th National Conference of Chief Secretaries, New Delhi (26–27 Dec 2026), chaired by PM — cooperative federalism; first held Dharamshala June 2022",
+   "topics": [
+    "GK-CA",
+    "GK-POL"
+   ],
+   "hooks": [
+    "Event: National Conference of Chief Secretaries",
+    "Art 263",
+    "Body: NITI Aayog",
+    "Person: Narendra Modi"
+   ],
+   "fact": "26-27 Dec 2026, New Delhi, PM chairs; theme cooperative federalism; core themes Viksit Rajya for Viksit Bharat 2047, mining, technology in governance, linear infrastructure; special session on States leveraging FTAs. 1st Dharamshala June 2022; 2nd New Delhi Jan 2023; Delhi since.",
+   "sources": "https://avenuemail.in/pm-modi-sixth-national-conference-chief-secretaries-delhi/ ; https://cracktarget.com/current-affairs-26-december-2026/",
+   "tests": []
+  },
+  {
+   "id": "ca-20261229-5",
+   "logged": "2026-12-29",
+   "kind": "brief",
+   "category": "economy/international",
+   "label": "Cabinet approves revamped Model Bilateral Investment Treaty (Thu 24 Dec 2026) — local remedies first retained, shorter wait before arbitration than 2015 model's 5 years",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Treaty: Model BIT 2015",
+    "Event: Model BIT 2026",
+    "Case: White Industries v India"
+   ],
+   "fact": "Reuters via Business Recorder 25 Dec 2026: India 'on Thursday' (24 Dec) approved new BIT model retaining requirement to first pursue local courts but reducing time limit before international arbitration. 2015 model: 5 years local remedies. Exact new period unconfirmed (one headline: one year). White Industries v India (2011) first BIT award vs India (India–Australia BIT).",
+   "sources": "https://www.brecorder.com/news/40455239 ; https://www.theweek.in/wire-updates/business/2026/12/25/cabinet-approves-revamped-model-bilateral-investment-treaty-to-boost-foreign-investment.html",
+   "tests": []
+  },
+  {
+   "id": "ca-20261229-6",
+   "logged": "2026-12-29",
+   "kind": "brief",
+   "category": "sports",
+   "label": "India tops Asian Youth Archery Championships, Sharjah (Dec 2026) for the first time — 19 medals (10G 7S 2B)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Event: Asian Youth Archery Championships 2026",
+    "Body: World Archery"
+   ],
+   "fact": "Sharjah, reported 24 Dec 2026: 19 medals (10 gold, 7 silver, 2 bronze), half of 20 titles; clean sweep of five compound U18 golds; 8 of 10 U18 recurve/compound titles; first time atop the table; previous best 7 golds (2024). World Archery HQ Lausanne.",
+   "sources": "https://newsonair.gov.in/india-win-19-medals-including-10-gold-to-top-medals-tally-at-asian-youth-archery-championships-in-sharjah/",
+   "tests": []
+  },
+  {
+   "id": "ca-20261229-7",
+   "logged": "2026-12-29",
+   "kind": "static",
+   "category": "static/culture",
+   "label": "Kuvempu (K. V. Puttappa), b. 29 Dec 1904 — first Kannada Jnanpith (1967, Sri Ramayana Darshanam, shared with Umashankar Joshi); State song; Padma Vibhushan 1988",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Person: Kuvempu",
+    "Award: Jnanpith"
+   ],
+   "fact": "Born 29 Dec 1904, Hirekodige; Jnanpith 1967 (Sri Ramayana Darshanam) shared with Umashankar Joshi; wrote 'Jaya Bharata Jananiya Tanujate' (Karnataka State song); Rashtrakavi; Padma Vibhushan 1988; 29 Dec Vishwa Manava Dina in Karnataka. First Jnanpith 1965: G. Sankara Kurup.",
+   "sources": "standard reference",
+   "tests": []
   }
  ]
 }
