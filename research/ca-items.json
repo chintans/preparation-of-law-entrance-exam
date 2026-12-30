@@ -6476,7 +6476,13 @@
    ],
    "fact": "3 Dec 2026: RS passed the Constitution (132nd Amendment) Bill 177–65 (242 present and voting; 2/3 = 162), plus Delimitation (Second) Bill and UT Laws (Amendment) Second Bill. LS passed it 363–166 on 1 Dec. LS max 850; State Assembly cap 500 → 650; inter-State LS seat freeze extended to 2051; operationalises 33% women's reservation (106th Am. 2023, Arts 330A/332A/334A) aimed at 2029. 131st Amendment Bill had failed Apr 2026 (298–230). Next: ratification by ≥ half the States (Art 368(2) proviso — representation of States in Parliament), then President 'shall' assent (24th Am. 1971)",
    "sources": "LiveLaw 3 Dec 2026; The Week 3 Dec 2026; Daily Pioneer",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-30",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261204-4",
@@ -6884,6 +6890,11 @@
     {
      "date": "2026-12-08",
      "q": 18,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-30",
+     "q": 9,
      "result": "pending"
     }
    ]
@@ -9191,7 +9202,13 @@
    ],
    "fact": "Guterres' term ends 31 Dec 2026; 11 informal straw polls failed (Grynspan reached 9 votes but two P5 blocked; Nusseibeh other front-runner); Council recommended Pollard, USG for Management Strategy, Policy and Compliance, as caretaker for ~2 months (to end Feb), precluded from permanent job; Charter silent on vacancy. Art 97: GA appoints on SC recommendation; 9 votes + no P5 veto.",
    "sources": "https://www.thestar.com.my/news/world/2026/12/19/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says ; https://english.aawsat.com/world/5355727-troubled-un-faces-uncertain-future-after-succession-crisis",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-30",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261223-6",
@@ -10398,6 +10415,214 @@
    "fact": "Born 29 Dec 1904, Hirekodige; Jnanpith 1967 (Sri Ramayana Darshanam) shared with Umashankar Joshi; wrote 'Jaya Bharata Jananiya Tanujate' (Karnataka State song); Rashtrakavi; Padma Vibhushan 1988; 29 Dec Vishwa Manava Dina in Karnataka. First Jnanpith 1965: G. Sankara Kurup.",
    "sources": "standard reference",
    "tests": []
+  },
+  {
+   "id": "ca-20261230-1",
+   "logged": "2026-12-30",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Gajju @ Gajanand Tiwari v State of Chhattisgarh, 2026 INSC 1347 — life till natural death reduced to 25 years' actual incarceration for POCSO convict aged 21 (SC, reported 13 Dec 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-CRIM"
+   ],
+   "hooks": [
+    "IPC 376AB",
+    "BNS 65(2)",
+    "Act: POCSO Act 2012",
+    "Case: Union of India v V. Sriharan (2015)",
+    "Body: Supreme Court"
+   ],
+   "fact": "Amanullah & Manmohan JJ: rape of 8-year-old (s.376AB IPC / BNS 65(2), s.10 POCSO); trial court + Chhattisgarh HC: life for remainder of natural life; SC upheld conviction, substituted 25 years' actual incarceration; offender 21 at offence, ~7.5 yrs served; 'life till death may be on the harsher side'. Sriharan (2015): fixed term without remission permissible.",
+   "sources": "https://www.livelaw.in/supreme-court/supreme-court-reduces-pocso-convict-sentence-life-imprisonment-562349 ; https://www.verdictum.in/supreme-court/gajju-gajanand-tiwari-v-state-of-chhattisgarh-2026-insc-1347-posco-convict-sentence-1628209",
+   "tests": []
+  },
+  {
+   "id": "ca-20261230-2",
+   "logged": "2026-12-30",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Union of India v Aritra Nandi, 2026 INSC 1297 — compassionate allowance under Rule 65 Railway Services (Pension) Rules 1993 is discretion, not a right; two-step test (SC, reported 22 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Act: Railway Services (Pension) Rules 1993",
+    "Case: Union of India v Aritra Nandi (2026)",
+    "Case: Mahinder Dutt Sharma v Union of India (2014)",
+    "Body: Central Administrative Tribunal"
+   ],
+   "fact": "Masih & Sunita Agarwal JJ: sports-quota clerk removed 2016 for unauthorised absence (unchallenged); 2019 claim for compassionate allowance granted by CAT/Calcutta HC; SC reversed — step 1 disqualifying misconduct? step 2 genuine compassionate factors? 'Absence of disqualification is not presence of qualification'; 'Compassion presupposes candour'; no recovery of sums paid.",
+   "sources": "https://www.verdictum.in/supreme-court/2026-insc-1297-union-of-india-v-aritra-nandi-1628256",
+   "tests": []
+  },
+  {
+   "id": "ca-20261230-3",
+   "logged": "2026-12-30",
+   "kind": "brief",
+   "category": "polity/legislation",
+   "label": "Railways (Amendment) Bill 2026 passed by Parliament (RS 28 Dec, LS 29 Dec 2026, voice votes) — amends Railways Act 1989 + NIA Act 2008; stone-pelting penalties; high-speed rail framework",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Act: Railways (Amendment) Bill 2026",
+    "Act: Railways Act 1989",
+    "Act: NIA Act 2008",
+    "Body: NIA",
+    "Body: RPF",
+    "Person: Ashwini Vaishnaw",
+    "Art 111"
+   ],
+   "fact": "Piloted by Ashwini Vaishnaw; stone-pelting Rs 3,000 fine, injury/damage up to 1 yr and/or Rs 5,000, repeat up to 3 yrs and/or Rs 10,000; s.150(2) malicious wrecking added to NIA Act Schedule; legal framework for high-speed rail (construction, operation, safety, dispute resolution; Oneindia adds maglev/hyperloop); RPF enforces specified civil penalties; s.168 age below 12 -> below 18; 'no question of privatisation'. Railways = List I entry 22.",
+   "sources": "https://www.deccanherald.com/india/ls-railway-bill-pass-4271746 ; https://www.oneindia.com/india/railways-amendment-bill-2026-passed-from-rs-3-000-fine-to-3-years-in-jail-heres-what-the-bill-sta-8303667.html",
+   "tests": []
+  },
+  {
+   "id": "ca-20261230-4",
+   "logged": "2026-12-30",
+   "kind": "brief",
+   "category": "economy/schemes",
+   "label": "Cabinet continues Central Sector Scheme 'Postal Operations' — Rs 1,141 cr, FY 2026-27 to 2030-31 (16th FC cycle) (PIB, 25 Nov 2026)",
+   "topics": [
+    "GK-ECO",
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: Department of Posts",
+    "Body: India Post",
+    "Act: Post Office Act 2023",
+    "Report: 16th Finance Commission"
+   ],
+   "fact": "Six sub-schemes: Mail Network Optimisation Rs 575 cr, Parcel Network Optimisation Rs 278 cr, Rural Business & Access Rs 120 cr, Marketing/QoS Rs 100 cr, Philately Rs 60 cr, International Mails Rs 8 cr; 1.65 lakh post offices, 1,49,655 rural. Central Sector = 100% Union-funded.",
+   "sources": "https://www.pib.gov.in/PressReleasepage.aspx?PRID=2341179&reg=48&lang=1",
+   "tests": []
+  },
+  {
+   "id": "ca-20261230-5",
+   "logged": "2026-12-30",
+   "kind": "brief",
+   "category": "international",
+   "label": "Serbia presidential election 27 Dec 2026 — student-backed chemistry professor Radomir Saičić wins ~85% (commission, ~98% counted); turnout ~33%; SNS boycott",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Radomir Saičić",
+    "Person: Aleksandar Vučić",
+    "Event: Serbia presidential election 2026"
+   ],
+   "fact": "Saičić, 65, chemistry professor, SASA member, Student List; 84.75% with ~98% counted (86.6% per students; 83.7% projection); rivals Ivica Dačić ~9%, Bogoljub Karić ~4%; turnout ~33% (Oct parliamentary ~70%); Vučić's SNS boycotted; Vučić had cut short presidency to run for PM and lost 25 Oct 2026 parliamentary election to Student List. Capital Belgrade; EU candidate, not NATO.",
+   "sources": "https://www.freemalaysiatoday.com/category/world/2026/12/28/student-backed-professor-radomir-saicic-wins-serbia-presidential-vote ; https://scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+   "tests": []
+  },
+  {
+   "id": "ca-20261230-6",
+   "logged": "2026-12-30",
+   "kind": "brief",
+   "category": "sports",
+   "label": "Hockey Punjab win 16th Hockey India Senior Women National Championship, Kolkata (27 Dec 2026) — 1-0 v Odisha; Maharashtra bronze",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: Hockey India",
+    "Event: Hockey India Senior Women National Championship 2026"
+   ],
+   "fact": "Final at Vivekananda Yuba Bharati Krirangan, Salt Lake, Kolkata, Sun 27 Dec 2026; Rajwinder Kaur 38'; bronze Maharashtra 3-0 MP; Odisha beat defending champions Jharkhand in QF.",
+   "sources": "https://ianslive.in/punjab-crowned-champions-of-16th-hockey-india-sr-women-national-cship-2026--20261227215639",
+   "tests": []
+  },
+  {
+   "id": "ca-20261230-7",
+   "logged": "2026-12-30",
+   "kind": "static",
+   "category": "static/history",
+   "label": "30 Dec 1906 — All-India Muslim League founded at Dacca (Muhammadan Educational Conference; host Nawab Salimullah; chair Viqar-ul-Mulk; Aga Khan III first president)",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Event: Muslim League founded 1906",
+    "Event: Simla Deputation 1906",
+    "Act: Indian Councils Act 1909"
+   ],
+   "fact": "Founded 30 Dec 1906 at Dacca at the All-India Muhammadan Educational Conference; host Nawab Salimullah Khan; chaired by Nawab Viqar-ul-Mulk; Aga Khan III first president; after Partition of Bengal 1905 and Simla Deputation to Minto (Oct 1906); separate electorates came with Morley-Minto Reforms 1909. Also 30 Dec 1943 Netaji hoisted tricolour at Port Blair.",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "lesson-20261230-gurkirpal",
+   "logged": "2026-12-30",
+   "kind": "lesson",
+   "category": "legal/judgments",
+   "label": "Gurkirpal Singh Chawla (D) v Deepa Duggal, 2026 INSC 1366 — s.195(1)(b)(ii) CrPC (BNSS 215) bar only for forgery in custodia legis (Iqbal Singh Marwah); court may still start s.340 (BNSS 379) inquiry; not expedient where earlier complaint rejected with finality (SC, 30 Nov 2026)",
+   "topics": [
+    "LEG-NEW",
+    "LEG-PRIN",
+    "LEG-CRIM"
+   ],
+   "hooks": [
+    "CrPC 195",
+    "BNSS 215",
+    "CrPC 340",
+    "BNSS 379",
+    "IPC 463",
+    "BNS 336",
+    "Case: Iqbal Singh Marwah v Meenakshi Marwah (2005)",
+    "Case: Sachida Nand Singh v State of Bihar (1998)",
+    "Case: Gurkirpal Singh Chawla v Deepa Duggal (2026)"
+   ],
+   "fact": "Pardiwala & K. Vinod Chandran JJ, 30 Nov 2026: Chandigarh property specific-performance dispute; alleged forged family settlement used for bank loan; FAC directed s.340, HC upheld; SC: s.195(1)(b)(ii) bar covers only offences on a document in custodia legis (Marwah, 5 judges; Sachida Nand Singh, 3 judges), but court may still initiate s.340 inquiry where production affects administration of justice; here set aside as earlier s.340 complaint rejected (CJM 11.02.2016, revision dismissed 05.07.2017) and attained finality, trial court did not think it necessary; CBI final report quashed vs widow and son (no clear allegation).",
+   "sources": "https://www.verdictum.in/supreme-court/gurkirpal-singh-chawla-d-v-deepa-duggal-cbi-chargesheet-inquiry-us-340-crpc-1628273 ; https://www.shadesofknife.in/gurkirpal-singh-chawla-and-ors-vs-deepa-duggal-and-anr-on-30-nov-2026/",
+   "tests": [
+    {
+     "date": "2026-12-30",
+     "q": 1,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-30",
+     "q": 2,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-30",
+     "q": 3,
+     "result": "pending"
+    },
+    {
+     "date": "2026-12-30",
+     "q": 4,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art324-5",
+   "logged": "2026-12-30",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 324(5) — CEC removable only like an SC judge; other ECs removable only on CEC's recommendation; 2023 Act panel PM + Union Cabinet Minister + LoP (LS)",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 324",
+    "Act: CEC and Other ECs (Appointment, Conditions of Service and Term of Office) Act 2023",
+    "Case: Anoop Baranwal v Union of India",
+    "Body: Election Commission of India",
+    "Art 243K"
+   ],
+   "fact": "ECI superintends elections to Parliament, State legislatures, President and VP; panchayat/municipal polls by SECs (243K/243ZA). 324(5): CEC removal like SC judge; ECs only on CEC recommendation. Anoop Baranwal (2023): PM+LoP+CJI interim; 2023 Act replaced CJI with Union Cabinet Minister.",
+   "sources": "standard reference",
+   "tests": [
+    {
+     "date": "2026-12-30",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
   }
  ]
 }
