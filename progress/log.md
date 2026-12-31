@@ -61,3 +61,5 @@
 | 2026-12-26 | 68 | normal | NLSAT | LEG-NEW (dowry death) | missed | — | No answers received (thirteenth unanswered set in a row after 14–25 Dec); unit 24 repeated 27 Dec; streak 0 |
 | 2026-12-27 | 69 | writing | NLSAT | WRIT-ESSAY (first essay) | missed | — | No answers received (fourteenth unanswered set in a row after 14–26 Dec); unit 24 already repeated → unit 25 next; streak 0 |
 | 2026-12-28 | 70 | normal | NLSAT | LEG-NEW (examination of accused) | missed | — | No answers received (fifteenth unanswered set in a row after 14–27 Dec); unit 25 capsule repeated 29 Dec; streak 0 |
+| 2026-12-29 | 71 | surprise | CUET | MIXED (CUET surprise) | missed | — | No answers received (sixteenth unanswered set in a row after 14–28 Dec); unit 25 already repeated → unit 26 next; streak 0 |
+| 2026-12-30 | 72 | normal | NLSAT | LEG-NEW (s.195/340 forgery bar) | missed | — | No answers received (seventeenth unanswered set in a row after 14–29 Dec); unit 26 capsule repeated 31 Dec; streak 0 |

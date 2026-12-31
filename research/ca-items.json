@@ -8130,7 +8130,13 @@
    ],
    "fact": "16 Dec 2026, EU–India Leaders' meeting, Brussels: FTA signed. India: 93% full + 3.6% partial liberalisation of EU imports by value; EU: 91.4% full, ~99% incl. partial; phasing 3/5/7 years; ~EUR 4 bn/yr savings for EU exporters. Launched 2007, suspended 2013, relaunched June 2022, politically concluded 27 Jan 2026 (16th EU–India Summit). Next: EP consent, Council conclusion. Investment protection and GI agreements negotiated separately.",
    "sources": "Council of the EU press release 9 Dec 2026; European Commission IP/26/2838",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-31",
+     "q": 6,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261217-5",
@@ -8853,7 +8859,13 @@
    ],
    "fact": "18 Dec 2026: 15-member UNSC adopted French-drafted terms for drawdown through 2027; UNIFIL keeps demining south of the Litani, Lebanese navy support, aid escorts, liaison; Council to decide by 31 Mar 2027 on any further UN role. UNIFIL created 1978 (Res 425) after Israel's invasion; ~7,500 peacekeepers; India contributes a battalion.",
    "sources": "Al-Monitor/Reuters 18 Dec 2026; Al Jazeera 18 Dec 2026",
-   "tests": []
+   "tests": [
+    {
+     "date": "2026-12-31",
+     "q": 7,
+     "result": "pending"
+    }
+   ]
   },
   {
    "id": "ca-20261221-6",
@@ -10620,6 +10632,215 @@
     {
      "date": "2026-12-30",
      "q": 8,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "ca-20261231-1",
+   "logged": "2026-12-31",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Praveen Kumar v State of Bihar, 2026 INSC 1396 — SDJM jailed accused despite SC bail direction; Rs 1 lakh compensation recovered from magistrate's salary; off criminal work until trained (SC, 18 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Praveen Kumar v State of Bihar",
+    "Art 141",
+    "Art 144",
+    "CrPC 437",
+    "BNSS 480",
+    "Person: J.B. Pardiwala"
+   ],
+   "fact": "18 Dec 2026, Pardiwala & K. Vinod Chandran JJ: SC had on 28 Oct 2026 directed release on bail on return/surrender (498A IPC/DP Act complaint); SDJM Sitamarhi refused bail 19 Nov citing Patna HC anticipatory-bail refusal; 6 days in jail till Sessions Judge released him 25 Nov. State of Bihar to pay Rs 1 lakh, recovered from magistrate's salary in 10 instalments; removed from criminal jurisdiction until trained; matter to Patna HC CJ; no contempt.",
+   "sources": "Deccan Herald; LawChakra; CourtBook; SCC Online Dec 2026 roundup",
+   "tests": []
+  },
+  {
+   "id": "ca-20261231-2",
+   "logged": "2026-12-31",
+   "kind": "brief",
+   "category": "legal/judgments",
+   "label": "Jaya Thakur v Government of India, 2026 INSC 1417 — menstrual hygiene in schools: DEOs to surprise-check States' '0' data; gaps must fall; next listing 31 Mar 2027 (order 14 Dec 2026)",
+   "topics": [
+    "LEG-NEW"
+   ],
+   "hooks": [
+    "Case: Jaya Thakur v Government of India",
+    "Art 21A",
+    "Act: RTE Act 2009",
+    "Person: J.B. Pardiwala"
+   ],
+   "fact": "Order 14 Dec 2026 (reported 24 Dec), Pardiwala & R. Mahadevan JJ, compliance on 30 Jan 2026 judgment (2026 INSC 97, quarterly data). Of ~14.3 lakh schools: 32,983 lack functional gender-segregated toilets; 7.21 lakh don't provide sanitary napkins; 5.8 lakh lack CwSN toilets. District Education Officers to surprise-inspect '0' entries; next quarter gaps 'demonstrably lower'; next listing 31 Mar 2027.",
+   "sources": "Verdictum 24 Dec 2026; LiveLaw",
+   "tests": []
+  },
+  {
+   "id": "ca-20261231-3",
+   "logged": "2026-12-31",
+   "kind": "brief",
+   "category": "polity/legislation",
+   "label": "Winter Session 2026 adjourned sine die 30 Dec — 7 sittings (21–30 Dec); LS ~141%, RS ~119%; 7 Bills passed by both Houses; GI (Amendment) Bill passed RS only; record 154 private members' Bills in LS on 24 Dec",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 85",
+    "Body: Lok Sabha",
+    "Body: Rajya Sabha",
+    "Act: Geographical Indications of Goods (Registration and Protection) Act 1999",
+    "Event: Winter Session 2026"
+   ],
+   "fact": "PIB 30 Dec 2026: 7 sittings over 10 days; LS ~141%, RS ~119%; introduced LS 8 / RS 6; passed LS 7, RS 8, both 7 (Delhi Laws Second Am., Appropriation No.4, CGST/IGST/UTGST Am., National Anti-Doping Am., Railways Am.); RS also passed GI of Goods Amendment Bill 2026; Banking Corporate Governance Reforms, Trade Marks (Am.), Designs (Am.) Bills to Standing Committees. Speaker Om Birla: 154 private members' Bills introduced 24 Dec, a single-day record. Sine die by presiding officer; prorogation by President (Art 85(2)(a)).",
+   "sources": "PIB PRID 2357125 (30 Dec 2026); Millennium Post",
+   "tests": []
+  },
+  {
+   "id": "ca-20261231-4",
+   "logged": "2026-12-31",
+   "kind": "brief",
+   "category": "economy",
+   "label": "RBI Report on Trend and Progress of Banking in India 2025-26 (28 Dec 2026) — banks' GNPA 1.5% at end-Sept 2026, multi-decadal low; CRAR 17.6%",
+   "topics": [
+    "GK-ECO"
+   ],
+   "hooks": [
+    "Body: RBI",
+    "Report: Trend and Progress of Banking in India",
+    "Act: Banking Regulation Act 1949"
+   ],
+   "fact": "Released 28 Dec 2026: commercial banks' GNPA 1.5% end-Sept 2026 (SCBs 1.7% end-Mar 2026); CRAR 17.7% (Mar 2026), 17.6% (Sept 2026); RoA 1.4%, RoE 13.2% in 2025-26; NBFC double-digit credit growth. Statutory annual report (s. 36(2) BR Act); distinct from the half-yearly Financial Stability Report.",
+   "sources": "Free Press Journal / PTI 28 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261231-5",
+   "logged": "2026-12-31",
+   "kind": "brief",
+   "category": "international",
+   "label": "Spain: King Felipe VI holds consultations (from 28 Dec 2026) after 29 Nov election; PP leader Alberto Núñez Feijóo put forward to form government (PP 132/350, Vox 52); investiture needs 176 in round 1",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Person: Alberto Núñez Feijóo",
+    "Person: Felipe VI",
+    "Body: Cortes Generales",
+    "Event: Spain general election 2026"
+   ],
+   "fact": "29 Nov 2026 Spanish general election; Sánchez (PSOE) defeated. King Felipe VI began consultations 28 Dec; Morning Star (29 Dec) reports Feijóo nominated, SCMP says likely. PP 132 of 350, Vox 52. Investiture expected mid-Jan 2027; absolute majority 176 in first vote, simple majority 48 h later. Congress of Deputies 350; EU since 1986.",
+   "sources": "Morning Star 29 Dec 2026; SCMP 29 Dec 2026; Demócrata 15 Dec 2026",
+   "tests": []
+  },
+  {
+   "id": "ca-20261231-6",
+   "logged": "2026-12-31",
+   "kind": "brief",
+   "category": "science",
+   "label": "NVS-03 operational 3 Dec 2026 — NavIC services restored with four satellites (new development of ca-20261104-6); Vikram-I first private Indian rocket in orbit (July 2026)",
+   "topics": [
+    "GK-CA"
+   ],
+   "hooks": [
+    "Body: ISRO",
+    "Event: NavIC",
+    "Body: Skyroot Aerospace"
+   ],
+   "fact": "DoS Year-End Review (17 Dec 2026): NVS-03 (GSLV-F18, 30 Oct 2026) operational 3 Dec 2026, restoring NavIC PNT with four satellites. NavIC = IRNSS; design 7 (3 GEO + 4 IGSO); NVS = 2nd generation with indigenous atomic clock. Skyroot's Vikram-I reached orbit July 2026.",
+   "sources": "The Policy Edge 17 Dec 2026 (DoS year-end review)",
+   "tests": []
+  },
+  {
+   "id": "ca-20261231-7",
+   "logged": "2026-12-31",
+   "kind": "static",
+   "category": "static/history",
+   "label": "31 Dec 1929 — Nehru hoists tricolour on the Ravi, Lahore INC session; Purna Swaraj resolution; 26 Jan 1930 first 'Independence Day'",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Event: Lahore Session 1929",
+    "Person: Jawaharlal Nehru",
+    "Event: Purna Swaraj"
+   ],
+   "fact": "Lahore INC session (president Jawaharlal Nehru): Purna Swaraj resolution; tricolour hoisted at midnight 31 Dec 1929 on the Ravi; 26 Jan 1930 observed as Independence Day -> Constitution in force 26 Jan 1950. Nehru Report 1928 (Motilal) sought dominion status. Dandi March 12 Mar–6 Apr 1930.",
+   "sources": "standard reference",
+   "tests": []
+  },
+  {
+   "id": "static-eic-1600",
+   "logged": "2026-12-31",
+   "kind": "static",
+   "category": "static/history",
+   "label": "East India Company charter 31 Dec 1600 (Elizabeth I; 15-yr monopoly east of Cape of Good Hope); Lancaster 1601; Hawkins at Jahangir's court 1609; Swally 1612; Surat factory 1613; Roe 1615–19; Dutch VOC 1602",
+   "topics": [
+    "GK-STA"
+   ],
+   "hooks": [
+    "Body: East India Company",
+    "Person: Jahangir",
+    "Person: Thomas Roe",
+    "Event: Battle of Swally"
+   ],
+   "fact": "Charter 31 Dec 1600 to the Governor and Company of Merchants of London trading into the East Indies; 15-year monopoly east of the Cape; first voyage 1601 (James Lancaster) to Indonesian spice ports; William Hawkins at Jahangir's court 1609; Battle of Swally 1612; Surat factory 1613; Sir Thomas Roe (James I) 1615-19; VOC 1602; territorial power after Plassey 1757.",
+   "sources": "standard reference",
+   "tests": [
+    {
+     "date": "2026-12-31",
+     "q": 5,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art320",
+   "logged": "2026-12-31",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 320 — UPSC must be consulted (recruitment, promotion, discipline) but advice not binding; 320(3) directory (Manbodhan Lal Srivastava 1957); Art 319 UPSC chairman barred from further govt office",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 320",
+    "Art 319",
+    "Art 316",
+    "Art 317",
+    "Body: UPSC",
+    "Case: State of UP v Manbodhan Lal Srivastava"
+   ],
+   "fact": "Art 316: President appoints UPSC chairman/members (Governor for SPSC). Art 317: removal by President after SC inquiry. Art 319: UPSC chairman ineligible for further govt employment; SPSC chairman may become UPSC chairman/member. Art 320: consultation required, advice not binding; Manbodhan Lal (1957): 320(3) directory.",
+   "sources": "standard reference (Constitution of India)",
+   "tests": [
+    {
+     "date": "2026-12-31",
+     "q": 8,
+     "result": "pending"
+    }
+   ]
+  },
+  {
+   "id": "static-art75-1b",
+   "logged": "2026-12-31",
+   "kind": "static",
+   "category": "static/constitution",
+   "label": "Art 75(1B) — MP disqualified under Tenth Schedule can't be a Minister until his term would have ended or he is re-elected, whichever earlier (91st Am. 2003; State: 164(1B))",
+   "topics": [
+    "GK-POL"
+   ],
+   "hooks": [
+    "Art 75",
+    "Art 164",
+    "Tenth Schedule"
+   ],
+   "fact": "Art 75(1B) (91st Am. 2003): a member of either House disqualified under para 2 of the Tenth Schedule is also disqualified to be appointed a Minister from disqualification till his term would expire or, if he contests, till declared elected, whichever earlier. Art 164(1B) for States; 361B bars remunerative political posts.",
+   "sources": "Constitution of India, Arts 75(1B), 164(1B), 361B",
+   "tests": [
+    {
+     "date": "2026-12-31",
+     "q": 9,
      "result": "pending"
     }
    ]
