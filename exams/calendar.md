@@ -28,8 +28,8 @@ exam date published, other dates pending · **Tentative** = expected from past c
 | NLSAT-LLB 2027 | Offers | end May 2027 | Reported | Careers360 |
 | LSAT India | — | Discontinued after May 2024 | Confirmed | LSAC notice (via AglaSem) |
 
-## Days to exam (as of 2026-12-28)
-CLAT done (counselling registration closes **10 PM today 28 Dec**, first list 7 Jan) · AILET done (counselling registration closes **11 AM today 28 Dec**, first list 8 Jan) · CUET PG 64 (to 2 Mar; **registration closes 11 Jan**, late fee 12–15 Jan) · NLSAT 118
+## Days to exam (as of 2027-01-01)
+CLAT done (first allotment 10 AM 7 Jan) · AILET done (first merit list 6 PM 8 Jan) · CUET PG 60 (to 2 Mar; **registration closes 11 Jan — 10 days**, late fee 12–15 Jan) · NLSAT 114
 
 ## Change log
 
@@ -95,3 +95,4 @@ CLAT done (counselling registration closes **10 PM today 28 Dec**, first list 7 
 - 2026-12-21 (Day 63 run, Monday) — Careers360 CUET PG 2027 live (upd. 15 Dec) and explainer (upd. 18 Dec 3:55 PM): registration still not open, last date expected January 2027; window 2–31 Mar unchanged. Careers360 news (upd. 18 Dec 6:25 PM): CLAT 2027 counselling schedule confirmed — registration to 10 PM 28 Dec, first allotment 10 AM 7 Jan 2027, five rounds to 29 Mar (resolves the 18 Dec conflict). Careers360 AILET counselling (upd. 17 Dec): dates not published. NLSAT not re-searched. Alert: CLAT counselling registration closes in 7 days.
 - 2026-12-22 (Day 64 run) — CUET PG registration was Tentative and due within 30 days. Shiksha CUET PG live (mod. 22 Dec 09:02 IST), ICBSE (21 Dec 22:53 IST), Careers360 application page: **CUET PG 2027 registration opened 21 Dec 2026, last date 11 Jan 2027 (11:50 PM)**; correction 16–18 Jan; city slip 10 Feb; admit card 23 Feb; exam from 2 Mar (phase dates differ by source); fee ₹1,400/₹700. Shiksha (18 & 21 Dec): **AILET counselling registration 6 PM 18 Dec – 11 AM 28 Dec**, first list 8 Jan 2027. CLAT/NLSAT unchanged. Changes: CUET PG registration open; AILET counselling dated. Alert.
 - 2026-12-28 (Day 70 run, Monday) — Careers360 news, SelfStudys (CLAT counselling to 10 PM 28 Dec), Studycaller and Lexibal (AILET counselling to 11 AM 28 Dec): no extension found. Deccan Herald (22 Dec), Careers360 news (24 Dec), Business Standard: CUET PG last date 11 Jan 11:50 PM; 12–15 Jan is a late-fee window (₹500) — conflict resolved; 43 low-registration papers discontinued; DH: new code COQP23 for 3-year LLB. NLSAT not re-searched. Change: CUET late-fee window clarified, paper code. Alert: AILET/CLAT counselling close today.
+- 2027-01-01 (Day 74 run, Friday; courtesy check, full re-check due Mon 4 Jan) — CUET PG registration now closes within 10 days. Deccan Herald (22 Dec), Collegedunia, CareerIndia (search results): last date still Mon 11 Jan 2027 11:50 PM, late-fee window 12–15 Jan; no extension reported. No date changes; calendar_last_verified left at 28 Dec. Alert: CUET PG registration closes in 10 days.

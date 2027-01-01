@@ -63,3 +63,4 @@
 | 2026-12-28 | 70 | normal | NLSAT | LEG-NEW (examination of accused) | missed | — | No answers received (fifteenth unanswered set in a row after 14–27 Dec); unit 25 capsule repeated 29 Dec; streak 0 |
 | 2026-12-29 | 71 | surprise | CUET | MIXED (CUET surprise) | missed | — | No answers received (sixteenth unanswered set in a row after 14–28 Dec); unit 25 already repeated → unit 26 next; streak 0 |
 | 2026-12-30 | 72 | normal | NLSAT | LEG-NEW (s.195/340 forgery bar) | missed | — | No answers received (seventeenth unanswered set in a row after 14–29 Dec); unit 26 capsule repeated 31 Dec; streak 0 |
+| 2026-12-31 | 73 | normal | CUET | LR-ANA (floor puzzles) | missed | — | No answers received (eighteenth unanswered set in a row after 14–30 Dec); unit 26 already repeated → unit 27 next; streak 0 |
