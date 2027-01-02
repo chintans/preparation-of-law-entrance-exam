@@ -7035,6 +7035,11 @@
           "date": "2026-12-09",
           "q": "surprise Q19",
           "result": "pending"
+        },
+        {
+          "date": "2027-01-02",
+          "q": 12,
+          "result": "pending"
         }
       ]
     },
@@ -8596,7 +8601,13 @@
       ],
       "fact": "14 Dec 2026, 2026 LiveLaw (SC) 1302, Vikram Nath, Sandeep Mehta (author), Aparesh Kumar Singh JJ. IRP appointed 17 Dec 2018; cheque dishonoured Aug 2019. s.138 offence complete only on failure to pay within 15 days of demand notice; by then management vested in IRP (IBC s.17). s.14 moratorium alone does not shield natural persons (P. Mohanraj) but complaint must aver person in charge at time of offence (s.141; SMS Pharmaceuticals); unserved notices; no adverse inference from non-production of MoA/AoA. Proceedings quashed.",
       "sources": "LiveLaw 16 Dec 2026; LawTrend 17 Dec; TaxGuru",
-      "tests": []
+      "tests": [
+        {
+          "date": "2027-01-02",
+          "q": 9,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261220-2",
@@ -8641,7 +8652,13 @@
       ],
       "fact": "15 Dec 2026: LG nominated 2 women (s.15), 2 Kashmiri migrants incl >=1 woman (s.15A, 2023 amendment), 1 PoJK displaced person (s.15B, 2023) — Sham Lal Choudhary, Rechata Tikoo, Rajinder Koul Premi, Neelam Devi, Chiter Rekha Katoch. Strength 95 (90 elected + 5), effective 94 (vacancy after death of Peerzada Mohammad Sayeed); 24 PoK seats vacant. Govt not consulted - aid & advice question; HC case pending (sub judice per Congress). Puducherry analogy: K. Lakshminarayanan (SC 2018).",
       "sources": "News On AIR 16 Dec 2026; GKToday 16 Dec; Daily Guardian 15 Dec; Legacy IAS 19 Dec",
-      "tests": []
+      "tests": [
+        {
+          "date": "2027-01-02",
+          "q": 10,
+          "result": "pending"
+        }
+      ]
     },
     {
       "id": "ca-20261220-4",
@@ -11058,6 +11075,204 @@
           "result": "pending"
         }
       ]
+    },
+    {
+      "id": "ca-20270102-1",
+      "kind": "brief",
+      "category": "legal/judgments",
+      "label": "State of Karnataka v M. G. Gopal, 2026 INSC 1353 — forwarding final report is ministerial; non-SHO (CID/CCB/SIT) officer may forward; defect curable absent prejudice; victim has independent revision right (SC, 14 Dec 2026)",
+      "topics": [
+        "LEG-NEW"
+      ],
+      "hooks": [
+        "CrPC 173",
+        "BNSS 193",
+        "CrPC 465",
+        "BNSS 511",
+        "CrPC 397",
+        "BNSS 438",
+        "CrPC 401",
+        "BNSS 442",
+        "Case: State of Karnataka v M. G. Gopal"
+      ],
+      "fact": "14 Dec 2026 (2026 INSC 1353): forwarding of the s.173(2) CrPC report is a ministerial act; an officer other than the SHO may forward it; any defect is curable under s.465 CrPC unless prejudice shown; a victim has an independent right of revision (ss.397/401) even if the State's revision is pending. Bench not stated in source.",
+      "sources": "https://section1.in/december-2026-monthly-digest/",
+      "logged": "2027-01-02",
+      "tests": []
+    },
+    {
+      "id": "ca-20270102-2",
+      "kind": "brief",
+      "category": "legal/legislation",
+      "label": "National Anti-Doping (Amendment) Bill 2026 passed by Lok Sabha 29 Dec 2026 — through Parliament; AIR (1 Jan 2027) reports Presidential assent; athletes not criminally liable",
+      "topics": [
+        "LEG-NEW",
+        "GK-POL"
+      ],
+      "hooks": [
+        "Act: National Anti-Doping Act 2022",
+        "Body: NADA",
+        "Body: WADA",
+        "Art 111",
+        "Event: World Anti-Doping Code 2027"
+      ],
+      "fact": "RS 23 Dec, LS 29 Dec 2026. Supply/trafficking/prescribing: up to 5 yrs and/or Rs 2 lakh; minors up to 10 yrs and/or Rs 5 lakh; cognisable, non-bailable, Court of Session; companies liable; extraterritorial. Exempt: valid TUE, licensed sale, urgent bona fide treatment. Athletes not criminally liable for self-use. Aligns with revised WADA Code in force 1 Jan 2027. PIB 29 Dec: to be submitted for assent; AIR 1 Jan: assent given (no date). New development of ca-20261229-3.",
+      "sources": "https://pib.gov.in/PressReleasePage.aspx?PRID=2356667 ; https://www.manoramayearbook.in/current-affairs/india/2026/12/30/parliament-passes-national-anti-doping-amendment-bill.html ; https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf",
+      "logged": "2027-01-02",
+      "tests": []
+    },
+    {
+      "id": "ca-20270102-3",
+      "kind": "brief",
+      "category": "polity/judiciary",
+      "label": "Five HC Chief Justices notified 31 Dec 2026 — Pathak (Gujarat), P. Sam Koshy (Delhi), Tapabrata Chakraborty (Telangana), Sudhir Singh (Uttarakhand), Vivek Singh Thakur (Tripura); Art 217(1), acting CJ Art 223",
+      "topics": [
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 217",
+        "Art 223",
+        "Body: Supreme Court collegium",
+        "Person: Manash Ranjan Pathak",
+        "Person: P. Sam Koshy",
+        "Person: Tapabrata Chakraborty",
+        "Person: Sudhir Singh",
+        "Person: Vivek Singh Thakur",
+        "Person: Sunita Agarwal"
+      ],
+      "fact": "Law Ministry notification 31 Dec 2026 on collegium recommendations of 26 Oct and 24 Nov 2026. Pathak (b. 1965, Guwahati; Gauhati HC 2013, Orissa HC 2025, Gujarat HC Sept 2026) had been Acting CJ (Art 223) since Sunita Agarwal's elevation to SC (Oct 2026). HC judges retire at 62.",
+      "sources": "https://indianmasterminds.com/news/judiciary/justice-manash-ranjan-pathak-gujarat-high-court-chief-justice-263127/ ; https://cracktarget.com/current-affairs-1-january-2027/",
+      "logged": "2027-01-02",
+      "tests": []
+    },
+    {
+      "id": "ca-20270102-4",
+      "kind": "brief",
+      "category": "national/schemes",
+      "label": "PM Matru Vandana Yojana completes 10 years (launched 1 Jan 2017, MWCD) — Rs 5,000 first child; Rs 6,000 second girl child (Mission Shakti 2022); NFSA s.4(b)",
+      "topics": [
+        "GK-CA",
+        "GK-ECO"
+      ],
+      "hooks": [
+        "Body: MWCD",
+        "Act: National Food Security Act 2013",
+        "NFSA 4",
+        "Event: Mission Shakti"
+      ],
+      "fact": "PMMVY launched 1 Jan 2017; Rs 5,000 for first child; since 2022 Rs 6,000 for second child if girl; DBT; Rs 22,148 cr to 4.76 cr beneficiaries by 15 Dec 2026. Implements NFSA 2013 s.4(b) maternity benefit of at least Rs 6,000.",
+      "sources": "https://cracktarget.com/current-affairs-1-january-2027/ ; https://www.nextias.com/ca/current-affairs/01-01-2027/news-in-short-01-01-2027",
+      "logged": "2027-01-02",
+      "tests": []
+    },
+    {
+      "id": "ca-20270102-5",
+      "kind": "brief",
+      "category": "international/trade",
+      "label": "India–UK CETA year-two tariff cuts from 1 Jan 2027 — Scotch/gin 75% → 71.1% (MFN 150%; 40% by year 10); in force 15 Jul 2026, signed 24 Jul 2025",
+      "topics": [
+        "GK-CA",
+        "GK-ECO"
+      ],
+      "hooks": [
+        "Treaty: India–UK CETA",
+        "Treaty: India–EFTA TEPA",
+        "Person: Keir Starmer"
+      ],
+      "fact": "CETA in force 15 Jul 2026 (whisky 150% → 75%); second-phase cuts 1 Jan 2027: all eight spirit lines to 71.1%; UK car quota raised; later cuts each 1 Jan; schedule to 40% by year ten. Signed 24 Jul 2025.",
+      "sources": "https://www.nextias.com/ca/current-affairs/01-01-2027/news-in-short-01-01-2027 (citing Indian Express) ; https://www.aljazeera.com/news/2026/7/15/india-uk-trade-deal-comes-into-effect-whats-cheaper-in-each-country-now",
+      "logged": "2027-01-02",
+      "tests": []
+    },
+    {
+      "id": "ca-20270102-6",
+      "kind": "brief",
+      "category": "sports",
+      "label": "India's men's and women's teams qualify directly for LA28 Olympic cricket (ICC T20I rankings cut-off 31 Dec 2026) — six teams each, T20, Pomona 12–29 Jul 2028; Pakistan to qualifier",
+      "topics": [
+        "GK-CA"
+      ],
+      "hooks": [
+        "Event: LA 2028 Olympics",
+        "Body: ICC",
+        "Body: IOC",
+        "Event: Paris 1900 Olympics"
+      ],
+      "fact": "Men's direct: India, Australia, South Africa, Great Britain, USA (host); sixth place via qualifier in Bangladesh, 5-13 Feb 2028 (Pakistan must play). Women's: India, Australia, GB, South Africa qualified; fifth by rankings 1 Mar 2027; qualifier Feb-Mar 2028. Fairgrounds Cricket Stadium, Pomona, 12-29 Jul 2028. IOC approved cricket at Mumbai session Oct 2023; only previous Olympic cricket Paris 1900.",
+      "sources": "https://thesportstak.com/cricket/story/five-teams-including-india-seal-la28-mens-cricket-spots-pakistan-miss-automatic-cut-abste-3574495-2026-12-31 ; https://newsonair.gov.in/wp-content/uploads/2027/01/kohiam-text-1920.pdf",
+      "logged": "2027-01-02",
+      "tests": []
+    },
+    {
+      "id": "static-bharat-ratna-1954",
+      "kind": "static",
+      "category": "static/awards",
+      "label": "Bharat Ratna & Padma Vibhushan instituted 2 Jan 1954 — first awardees Rajagopalachari, Radhakrishnan, C. V. Raman; Padma tiers renamed 1955; max 3 Bharat Ratnas a year; not Art 18 titles",
+      "topics": [
+        "GK-STA"
+      ],
+      "hooks": [
+        "Art 18",
+        "Case: Balaji Raghavan v UoI"
+      ],
+      "fact": "Instituted 2 Jan 1954. First Bharat Ratna (1954): C. Rajagopalachari, S. Radhakrishnan, C. V. Raman. Padma Vibhushan's three classes renamed 1955 as Padma Vibhushan, Padma Bhushan, Padma Shri. Max three Bharat Ratnas per year. Not titles under Art 18 (Balaji Raghavan 1996); not to be used as prefix/suffix.",
+      "sources": "standard reference",
+      "logged": "2027-01-02",
+      "tests": []
+    },
+    {
+      "id": "lesson-20270102-kodeeswaran",
+      "kind": "lesson",
+      "category": "legal/judgments",
+      "label": "G. Kodeeswaran v State of TN (Madras HC Madurai Bench, 22 Dec 2026) — 10 Christian-community BC entries in Sch. I TN Govt Servants Act 2016 quashed: no quantifiable data, fail Art 16(4) twin tests; denomination as such can't be listed; past appointments protected",
+      "topics": [
+        "LEG-NEW",
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 16(4)",
+        "Art 15(4)",
+        "Art 342A",
+        "Case: G. Kodeeswaran v State of Tamil Nadu",
+        "Case: Indra Sawhney (1992)",
+        "Person: G. R. Swaminathan",
+        "Person: M. D. Sumathi",
+        "Act: TN Government Servants (Conditions of Service) Act 2016"
+      ],
+      "fact": "22 Dec 2026, W.P.(MD) 32363/2026 with W.P. 46799/2026, G.R. Swaminathan & M.D. Sumathi JJ. Ten entries (incl. CSI members in Kanniyakumari/Shencottah, Latin Catholics, convert groups) quashed: made 'without any quantifiable data', 'fail the twin tests governing the application of Article 16(4)' (backwardness + inadequate representation); wholesale inclusion of a religious denomination not permitted. Existing appointments undisturbed but no further State-list BC claim; Central OBC list untouched; TNPSC corrigendum. TN reportedly appealed to SC 30 Dec (Anglican Ink, single source).",
+      "sources": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-backward-class-community-reservation-christian-quashed-563742 ; https://www.thenewsminute.com/tamil-nadu/madras-hc-quashes-bc-mbc-status-for-several-christian-converts-in-tamil-nadu ; https://lawchakra.in/high-court/madras-high-court/christian-bc-mbc-quota/ ; https://anglican.ink/2027/01/01/indian-state-appeals-ruling-that-ended-job-quotas-for-christians/",
+      "tests": [
+        {
+          "date": "2027-01-02",
+          "q": 1,
+          "result": "pending"
+        }
+      ],
+      "logged": "2027-01-02"
+    },
+    {
+      "id": "static-art243zd",
+      "kind": "static",
+      "category": "static/constitution",
+      "label": "Art 243ZD — District Planning Committee consolidates panchayat & municipal plans (243ZE Metropolitan Planning Committee, 10 lakh+)",
+      "topics": [
+        "GK-POL"
+      ],
+      "hooks": [
+        "Art 243ZD",
+        "Art 243ZE",
+        "74th Amendment"
+      ],
+      "fact": "Art 243ZD: DPC in every district to consolidate plans of panchayats and municipalities and prepare a draft district development plan; 243ZE: Metropolitan Planning Committee for each metropolitan area (population 10 lakh or more, Art 243P(c)).",
+      "sources": "Constitution of India, Arts 243P, 243ZD, 243ZE",
+      "tests": [
+        {
+          "date": "2027-01-02",
+          "q": 11,
+          "result": "pending"
+        }
+      ],
+      "logged": "2027-01-02"
     }
   ]
 }
